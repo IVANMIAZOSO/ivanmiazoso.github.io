@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dividir la cuenta del restaurante: calculadora gratis con propina</title>
+<meta name="description" content="Divide la cuenta del restaurante entre amigos: a partes iguales o cada uno lo suyo, con o sin propina. Te dice cuánto pone cada persona y quién debe dinero a quién. Gratis.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Dividir la cuenta del restaurante: calculadora gratis con propina">
+<meta property="og:description" content="Divide la cuenta del restaurante entre amigos: a partes iguales o cada uno lo suyo, con o sin propina. Te dice cuánto pone cada persona y quién debe dinero a quién. Gratis.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Divide la cuenta del restaurante", "url": "https://ivanmiazoso.github.io/dividir-cuenta-restaurante/", "description": "Calculadora para dividir la cuenta del restaurante", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se divide la cuenta de un restaurante?", "acceptedAnswer": {"@type": "Answer", "text": "Suma el total (con la propina si la dejáis) y divídelo entre el número de personas si pagáis a partes iguales. Si cada uno consumió cosas distintas, usa el modo «Cada uno lo suyo» y añade lo que pidió cada persona."}}, {"@type": "Question", "name": "¿Se deja propina en España?", "acceptedAnswer": {"@type": "Answer", "text": "No es obligatoria ni se espera como en otros países. Si el servicio fue bueno, es habitual redondear o dejar un 5–10 %. En la calculadora puedes elegir 0 %, 5 %, 10 % u otro porcentaje."}}, {"@type": "Question", "name": "¿Y si alguien pagó toda la cuenta?", "acceptedAnswer": {"@type": "Answer", "text": "En el modo «Cada uno lo suyo» indica quién pagó y la calculadora te dice quién debe dinero a quién, con el menor número de pagos posible."}}, {"@type": "Question", "name": "¿Se guardan los datos?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo se calcula en tu navegador y no se envía a ningún servidor."}}]}</script>
+<style>
+.seg{display:flex;gap:.4rem;background:#eef2f8;border-radius:12px;padding:.3rem;margin-bottom:1rem}.seg button{flex:1;background:transparent;color:var(--ink);padding:.6rem .4rem;border-radius:9px;font-weight:700}.seg button.on{background:var(--brand);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}.chips button{background:#eef2f8;color:var(--ink);padding:.45rem .9rem;border-radius:99px;font-weight:600}.chips button.on{background:var(--brand2);color:#fff}
+.stepper{display:flex;gap:.3rem}.stepper button{background:#eef2f8;color:var(--ink);padding:.5rem .9rem;font-size:1.2rem}.stepper input{text-align:center}
+.prow{display:grid;grid-template-columns:1fr 110px auto auto;gap:.4rem;align-items:center;margin-bottom:.4rem}.prow .pago{font-size:.85rem;white-space:nowrap;display:flex;align-items:center;gap:.25rem;font-weight:600}.prow .pago input{width:auto}.prow .del{background:#eef2f8;color:var(--ink);padding:.5rem .7rem}
+.deudas{margin:.2rem 0;padding-left:1.2rem}
+@media (max-width:480px){.prow{grid-template-columns:1fr 90px auto}.prow .del{grid-column:3}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🧾 Divide la Cuenta</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Gratis · Sin registro</span>
+<h1>Divide la cuenta del restaurante 🧾</h1>
+<p class="lead">A partes iguales o cada uno lo suyo, con o sin propina. Descubre cuánto pone cada persona y quién debe dinero a quién.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card">
+<div class="seg" id="modo" role="group" aria-label="Modo"><button type="button" data-v="iguales" class="on">👥 A partes iguales</button><button type="button" data-v="suyo">🧾 Cada uno lo suyo</button></div>
+
+<div id="m-iguales">
+<div class="grid">
+<div><label for="total">Total de la cuenta (€)</label><input id="total" type="number" inputmode="decimal" min="0" step="0.01" value="86.50"></div>
+<div><label for="pers">Número de personas</label><div class="stepper"><button type="button" id="menos" aria-label="Una persona menos">−</button><input id="pers" type="number" inputmode="numeric" min="1" step="1" value="4"><button type="button" id="mas" aria-label="Una persona más">+</button></div></div>
+</div>
+</div>
+
+<div id="m-suyo" class="hidden">
+<p class="muted" style="margin-top:0">Añade a cada persona y lo que consumió. Marca quién pagó la cuenta.</p>
+<div id="lista"></div>
+<div class="row-actions" style="margin-top:.4rem"><button type="button" class="secondary" id="add">+ Añadir persona</button></div>
+</div>
+
+<div style="margin-top:1rem"><label>Propina</label>
+<div class="chips" id="prop"><button type="button" data-v="0" class="on">Sin propina</button><button type="button" data-v="5">5 %</button><button type="button" data-v="10">10 %</button><button type="button" data-v="15">15 %</button><button type="button" data-v="x">Otra</button></div>
+<div id="prop-x" class="hidden" style="max-width:220px"><input id="propx" type="number" inputmode="decimal" min="0" step="0.5" placeholder="% de propina" aria-label="Porcentaje de propina"></div>
+</div>
+
+<div class="result" aria-live="polite">
+<div id="res-iguales">
+<div class="muted">Cada persona paga</div>
+<div class="big" id="r-cada">–</div>
+<div class="kv"><div>Total con propina</div><div id="r-total">–</div><div>Propina</div><div id="r-prop">–</div></div>
+</div>
+<div id="res-suyo" class="hidden"><div class="kv" id="r-pers"></div><div class="kv" style="border-top:1px solid #cfe3fa;padding-top:.5rem"><div><b>Total con propina</b></div><div id="r-total2">–</div></div><h3 style="margin:.9rem 0 .3rem">¿Quién debe a quién?</h3><ul id="r-deudas" class="deudas"></ul></div>
+<div class="row-actions"><button type="button" class="btn green" id="share">📤 Compartir resultado</button></div>
+</div>
+</section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Dividir la cuenta sin líos</h2><p>Cuando sales a comer o cenar en grupo siempre llega el momento de <strong>dividir la cuenta</strong>. Esta calculadora lo hace en segundos:</p><ul><li><strong>A partes iguales</strong>: pones el total y el número de personas.</li><li><strong>Cada uno lo suyo</strong>: apuntas lo que consumió cada persona y, si alguien pagó todo, te dice <strong>quién debe dinero a quién</strong>.</li><li><strong>Con o sin propina</strong>: se reparte proporcionalmente.</li></ul><p>Comparte el resultado por WhatsApp y que nadie tenga que sacar la calculadora del móvil.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se divide la cuenta de un restaurante?</summary><p>Suma el total (con la propina si la dejáis) y divídelo entre el número de personas si pagáis a partes iguales. Si cada uno consumió cosas distintas, usa el modo «Cada uno lo suyo» y añade lo que pidió cada persona.</p></details><details><summary>¿Se deja propina en España?</summary><p>No es obligatoria ni se espera como en otros países. Si el servicio fue bueno, es habitual redondear o dejar un 5–10 %. En la calculadora puedes elegir 0 %, 5 %, 10 % u otro porcentaje.</p></details><details><summary>¿Y si alguien pagó toda la cuenta?</summary><p>En el modo «Cada uno lo suyo» indica quién pagó y la calculadora te dice quién debe dinero a quién, con el menor número de pagos posible.</p></details><details><summary>¿Se guardan los datos?</summary><p>No. Todo se calcula en tu navegador y no se envía a ningún servidor.</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Calculadora orientativa. Los cálculos se hacen en tu navegador: no guardamos tus datos.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
