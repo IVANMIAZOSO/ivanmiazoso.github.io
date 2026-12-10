@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adivina la capital: juego de capitales del mundo (Europa, América, Asia, África)</title>
+<meta name="description" content="¿Sabes las capitales del mundo? Quiz gratis de 10 preguntas con 4 opciones: Europa, América, Asia, África o todo el mundo. Bate tu récord y reta a tus amigos.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/adivina-la-capital/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Adivina la capital: juego de capitales del mundo (Europa, América, Asia, África)">
+<meta property="og:description" content="¿Sabes las capitales del mundo? Quiz gratis de 10 preguntas con 4 opciones: Europa, América, Asia, África o todo el mundo. Bate tu récord y reta a tus amigos.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/adivina-la-capital/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/adivina-la-capital/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Adivina la capital", "url": "https://ivanmiazoso.github.io/adivina-la-capital/", "description": "¿Sabes las capitales del mundo? Quiz gratis de 10 preguntas con 4 opciones: Europa, América, Asia, África o todo el mundo. Bate tu récord y reta a tus amigos.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la capital de Australia?", "acceptedAnswer": {"@type": "Answer", "text": "Canberra, no Sídney ni Melbourne. Es uno de los errores más típicos del quiz."}}, {"@type": "Question", "name": "¿Cuántos países hay en Europa?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de cómo se cuente (hay territorios discutidos y países transcontinentales). En este juego usamos 40 países europeos con capital reconocida."}}, {"@type": "Question", "name": "¿Cómo funciona el juego?", "acceptedAnswer": {"@type": "Answer", "text": "Te preguntamos la capital de un país con 4 opciones. Hay 10 preguntas por partida y se guarda tu récord en tu navegador."}}, {"@type": "Question", "name": "¿Qué modos hay?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes elegir Europa, América, Asia y África u «Todo el mundo»."}}]}</script>
+<style>.chips{display:flex;gap:.4rem;flex-wrap:wrap}.chips button{background:#eef2f8;color:var(--ink);padding:.45rem .9rem;border-radius:99px;font-weight:600}.chips button.on{background:var(--brand2);color:#fff}.opts{display:grid;gap:.5rem}.opts button{background:#eef2f8;color:var(--ink);padding:.8rem;font-size:1.05rem;font-weight:700;text-align:left}.opts button.ok{background:#16a34a;color:#fff}.opts button.ko{background:#dc2626;color:#fff}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🌍 Adivina la Capital</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Gratis · Sin registro</span>
+<h1>Adivina la capital 🌍</h1>
+<p class="lead">Quiz de geografía: 10 capitales, 4 opciones. ¿Cuántas aciertas?</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card">
+<div class="chips" id="reg"><button type="button" data-v="eu" class="on">🇪🇺 Europa</button><button type="button" data-v="am">🌎 América</button><button type="button" data-v="asaf">🌏 Asia y África</button><button type="button" data-v="all">🌍 Todo el mundo</button></div>
+<div id="game" style="margin-top:1rem"><div class="muted" id="prog"></div><h2 id="q" style="margin:.3rem 0 .8rem"></h2><div id="opts" class="opts"></div><p id="fb" class="muted" aria-live="polite"></p></div>
+<div id="end" class="result hidden"><div class="muted">Tu resultado</div><div class="big" id="score"></div><div class="muted" id="best"></div><div class="row-actions"><button type="button" class="btn" id="again">🔁 Jugar otra vez</button><button type="button" class="btn green" id="share">📤 Retar a un amigo</button></div></div>
+</section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Juego de capitales del mundo</h2><p>¿Sabes cuál es la capital de <strong>Australia, Canadá o Turquía</strong>? Pon a prueba tu geografía con este quiz de <strong>capitales de Europa, América, Asia y África</strong>. 10 preguntas, 4 opciones y récord personal.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cuál es la capital de Australia?</summary><p>Canberra, no Sídney ni Melbourne. Es uno de los errores más típicos del quiz.</p></details><details><summary>¿Cuántos países hay en Europa?</summary><p>Depende de cómo se cuente (hay territorios discutidos y países transcontinentales). En este juego usamos 40 países europeos con capital reconocida.</p></details><details><summary>¿Cómo funciona el juego?</summary><p>Te preguntamos la capital de un país con 4 opciones. Hay 10 preguntas por partida y se guarda tu récord en tu navegador.</p></details><details><summary>¿Qué modos hay?</summary><p>Puedes elegir Europa, América, Asia y África u «Todo el mundo».</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Juego gratuito. Todo funciona en tu navegador.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

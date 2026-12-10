@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de porcentajes, descuentos e IVA online gratis</title>
+<meta name="description" content="Calcula el % de un número, el precio con descuento en rebajas, añadir o quitar el IVA (21 %, 10 %, 4 %) y la variación porcentual. Gratis, rápido y sin registro.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de porcentajes, descuentos e IVA online gratis">
+<meta property="og:description" content="Calcula el % de un número, el precio con descuento en rebajas, añadir o quitar el IVA (21 %, 10 %, 4 %) y la variación porcentual. Gratis, rápido y sin registro.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de porcentajes", "url": "https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/", "description": "Calcula el % de un número, el precio con descuento en rebajas, añadir o quitar el IVA (21 %, 10 %, 4 %) y la variación porcentual. Gratis, rápido y sin registro.", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula un porcentaje de un número?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica el número por el porcentaje y divide entre 100. Por ejemplo, el 20 % de 150 es 150 × 20 / 100 = 30."}}, {"@type": "Question", "name": "¿Cómo calculo un descuento?", "acceptedAnswer": {"@type": "Answer", "text": "Resta al precio original el porcentaje de descuento: precio final = precio × (1 − descuento/100). Un abrigo de 80 € con un 25 % de descuento cuesta 60 €."}}, {"@type": "Question", "name": "¿Cómo quito el IVA de un precio?", "acceptedAnswer": {"@type": "Answer", "text": "Divide el precio con IVA entre 1,21 (para el 21 %). Por ejemplo, 121 € con IVA son 100 € sin IVA y 21 € de IVA. La calculadora de IVA lo hace por ti con el 21 %, 10 % o 4 %."}}, {"@type": "Question", "name": "¿Cómo saber qué porcentaje es un número de otro?", "acceptedAnswer": {"@type": "Answer", "text": "Divide el primero entre el segundo y multiplica por 100. 30 es el 20 % de 150."}}]}</script>
+<style>.seg{display:flex;flex-wrap:wrap;gap:.4rem;background:#eef2f8;border-radius:12px;padding:.3rem;margin-bottom:1rem}.seg button{flex:1;background:transparent;color:var(--ink);padding:.55rem .5rem;border-radius:9px;font-weight:700;white-space:nowrap}.seg button.on{background:var(--brand);color:#fff}.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.4rem}.chips button{background:#eef2f8;color:var(--ink);padding:.4rem .8rem;border-radius:99px;font-weight:600}.chips button.on{background:var(--brand2);color:#fff}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">％ Calculadora de %</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Gratis · Sin registro</span>
+<h1>Calculadora de porcentajes, descuentos e IVA ％</h1>
+<p class="lead">Calcula al instante un porcentaje, un descuento de rebajas, el IVA o una subida de precio. Sin registro.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card">
+<div class="seg" id="modo" role="group" aria-label="Tipo de cálculo"><button type="button" data-v="a" class="on">% de un número</button><button type="button" data-v="b">¿Qué % es?</button><button type="button" data-v="c">Descuento</button><button type="button" data-v="d">IVA</button><button type="button" data-v="e">Variación</button></div>
+<div id="f"></div>
+<div class="result" aria-live="polite"><div class="muted" id="rl">Resultado</div><div class="big" id="r">–</div><div class="muted" id="rd"></div>
+<div class="row-actions"><button type="button" class="btn green" id="share">📤 Compartir resultado</button></div></div>
+</section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Calculadora de porcentajes, descuentos e IVA</h2><p>Cinco cálculos que se necesitan cada semana: <strong>sacar el porcentaje de una cantidad</strong>, saber <strong>qué porcentaje es un número de otro</strong>, calcular el <strong>precio con descuento en rebajas</strong>, <strong>añadir o quitar el IVA</strong> (21 %, 10 % y 4 %) y la <strong>variación porcentual</strong> entre dos valores (subidas de precio, sueldos, inflación).</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se calcula un porcentaje de un número?</summary><p>Multiplica el número por el porcentaje y divide entre 100. Por ejemplo, el 20 % de 150 es 150 × 20 / 100 = 30.</p></details><details><summary>¿Cómo calculo un descuento?</summary><p>Resta al precio original el porcentaje de descuento: precio final = precio × (1 − descuento/100). Un abrigo de 80 € con un 25 % de descuento cuesta 60 €.</p></details><details><summary>¿Cómo quito el IVA de un precio?</summary><p>Divide el precio con IVA entre 1,21 (para el 21 %). Por ejemplo, 121 € con IVA son 100 € sin IVA y 21 € de IVA. La calculadora de IVA lo hace por ti con el 21 %, 10 % o 4 %.</p></details><details><summary>¿Cómo saber qué porcentaje es un número de otro?</summary><p>Divide el primero entre el segundo y multiplica por 100. 30 es el 20 % de 150.</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Calculadora orientativa. Los cálculos se hacen en tu navegador: no guardamos tus datos.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
