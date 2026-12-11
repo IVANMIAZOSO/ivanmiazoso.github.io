@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amigo invisible online: sorteo gratis en el móvil sin registro</title>
+<meta name="description" content="Haz el sorteo del amigo invisible online: escribe los nombres y que cada uno vea en secreto a quién le toca. Nadie se toca a sí mismo, con exclusiones. Gratis y sin registro.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/amigo-invisible/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Amigo invisible online: sorteo gratis en el móvil sin registro">
+<meta property="og:description" content="Haz el sorteo del amigo invisible online: escribe los nombres y que cada uno vea en secreto a quién le toca. Nadie se toca a sí mismo, con exclusiones. Gratis y sin registro.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/amigo-invisible/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/amigo-invisible/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Amigo invisible online", "url": "https://ivanmiazoso.github.io/amigo-invisible/", "description": "Haz el sorteo del amigo invisible online: escribe los nombres y que cada uno vea en secreto a quién le toca. Nadie se toca a sí mismo, con exclusiones. Gratis y sin registro.", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se hace el sorteo del amigo invisible?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe los nombres de todos los participantes y pulsa «Hacer el sorteo». Luego cada persona pulsa su nombre, ve en secreto quién le ha tocado y pulsa «Ocultar y pasar el móvil» antes de dárselo a la siguiente."}}, {"@type": "Question", "name": "¿Alguien puede tocarse a sí mismo?", "acceptedAnswer": {"@type": "Answer", "text": "No. El sorteo garantiza que nadie se regala a sí mismo y que cada persona recibe exactamente un regalo."}}, {"@type": "Question", "name": "¿Puedo evitar que dos personas se regalen entre sí?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. En «Exclusiones» añade parejas que no deben tocarse (por ejemplo, parejas que ya se regalan o gente que repite del año pasado)."}}, {"@type": "Question", "name": "¿Se guardan los nombres en algún servidor?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo el sorteo se hace en tu navegador y los nombres no se envían a ningún sitio."}}, {"@type": "Question", "name": "¿Se pueden poner límites de precio?", "acceptedAnswer": {"@type": "Answer", "text": "El sorteo no los calcula, pero puedes acordar un presupuesto máximo (por ejemplo 10 € o 20 €) y escribirlo en el grupo."}}]}</script>
+<style>textarea{resize:vertical}.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.6rem}.names button{background:#eef2f8;color:var(--ink);padding:.9rem .6rem;font-size:1.05rem}.names button.done{opacity:.45;text-decoration:line-through}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🎁 Amigo Invisible</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Gratis · Sin registro · Secreto</span>
+<h1>Sorteo de amigo invisible online 🎁</h1>
+<p class="lead">Escribe los nombres, haz el sorteo y pasa el móvil: cada persona descubre en secreto a quién le toca regalar.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card" id="setup">
+<label for="nombres">Participantes (uno por línea)</label>
+<textarea id="nombres" rows="7" placeholder="Ana&#10;Luis&#10;Marta&#10;Carlos&#10;Lucía"></textarea>
+<p class="hint">Mínimo 3 personas. Puedes pegar la lista desde WhatsApp.</p>
+<details><summary>🚫 Exclusiones (opcional)</summary>
+<p class="hint">Parejas que no deben regalarse. Escribe los dos nombres separados por un guion, una pareja por línea.</p>
+<textarea id="excl" rows="3" placeholder="Ana - Luis"></textarea></details>
+<p id="err" class="note hidden" role="alert"></p>
+<div class="row-actions"><button type="button" id="sortear">🎁 Hacer el sorteo</button></div>
+</section>
+
+<section class="card hidden" id="pick">
+<h2 style="margin-top:0">¿Quién eres?</h2>
+<p class="muted">Pulsa tu nombre para ver en secreto a quién te ha tocado regalar. Asegúrate de que nadie mira tu pantalla.</p>
+<div class="names" id="lista"></div>
+<div class="row-actions"><button type="button" class="secondary" id="reset">🔁 Nuevo sorteo</button></div>
+</section>
+
+<section class="card hidden" id="reveal" style="text-align:center">
+<div class="muted" id="rv-who"></div>
+<div id="rv-hidden"><div style="font-size:3.5rem">🎁</div><p>Pulsa para descubrir a quién le regalas</p><button type="button" id="rv-show">👀 Ver mi amigo invisible</button></div>
+<div id="rv-shown" class="hidden"><div class="muted">Te ha tocado regalar a…</div><div class="result"><div class="big" id="rv-target"></div></div>
+<p class="hint">Memorízalo y no se lo enseñes a nadie.</p>
+<button type="button" class="btn green" id="rv-done">🙈 Ocultar y pasar el móvil</button></div>
+</section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Sorteo de amigo invisible online, gratis y sin registro</h2><p>Organizar un <strong>amigo invisible</strong> en papel con papelitos es un lío: alguien se toca a sí mismo, se pierde un papel o hay que repetir. Este <strong>sorteo de amigo invisible</strong> lo hace en el móvil en segundos:</p><ul><li><strong>Justo</strong>: nadie se toca a sí mismo y todos reciben un regalo.</li><li><strong>Secreto</strong>: cada persona ve solo su resultado y lo oculta antes de pasar el móvil.</li><li><strong>Con exclusiones</strong>: evita que se toquen parejas concretas.</li><li><strong>Sin registro</strong>: no hace falta email ni cuenta, y los nombres no salen de tu navegador.</li></ul><p>Ideal para la oficina, la familia, el grupo de amigos o la clase en Navidad.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se hace el sorteo del amigo invisible?</summary><p>Escribe los nombres de todos los participantes y pulsa «Hacer el sorteo». Luego cada persona pulsa su nombre, ve en secreto quién le ha tocado y pulsa «Ocultar y pasar el móvil» antes de dárselo a la siguiente.</p></details><details><summary>¿Alguien puede tocarse a sí mismo?</summary><p>No. El sorteo garantiza que nadie se regala a sí mismo y que cada persona recibe exactamente un regalo.</p></details><details><summary>¿Puedo evitar que dos personas se regalen entre sí?</summary><p>Sí. En «Exclusiones» añade parejas que no deben tocarse (por ejemplo, parejas que ya se regalan o gente que repite del año pasado).</p></details><details><summary>¿Se guardan los nombres en algún servidor?</summary><p>No. Todo el sorteo se hace en tu navegador y los nombres no se envían a ningún sitio.</p></details><details><summary>¿Se pueden poner límites de precio?</summary><p>El sorteo no los calcula, pero puedes acordar un presupuesto máximo (por ejemplo 10 € o 20 €) y escribirlo en el grupo.</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Sorteo gratuito. Los nombres se procesan solo en tu navegador: no se envían ni se guardan en ningún servidor.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

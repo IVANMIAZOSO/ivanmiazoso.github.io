@@ -1,6 +1,6 @@
 
 const $=id=>document.getElementById(id), ALL=window.DISHES;
-let momento='comida', tipo='todo', rot=0, spinning=false, current=null;
+let momento=(h=>h>=17||h<5?'cena':(h<11?'desayuno':'comida'))(new Date().getHours()), tipo='todo', rot=0, spinning=false, current=null;
 const COLORS=['#f97316','#0ea5e9','#22c55e','#eab308','#a855f7','#ef4444','#14b8a6','#f43f5e','#3b82f6','#84cc16'];
 function okMom(d,mom){ return mom==='desayuno' ? d.m==='desayuno' : (d.m==='ambos'||d.m===mom); }
 function pool(mom){ return ALL.filter(d=>okMom(d,mom)&&(tipo==='todo'||d.t===tipo)); }
@@ -46,4 +46,4 @@ function renderWeek(){ const tb=document.querySelector('#week tbody'); tb.innerH
 $('gen-week').onclick=()=>{ const used=new Set(); week=DAYS.map(()=>[pickWeek('comida',used),pickWeek('cena',used)]); renderWeek(); $('week').classList.remove('hidden'); $('share-week').classList.remove('hidden'); $('gen-week').textContent='🔁 Otro menú semanal'; window.siteTrack&&siteTrack('week'); };
 $('share-week').onclick=async()=>{ const t='📅 Mi menú semanal:\n'+week.map((w,i)=>`${DAYS[i]}: ${w[0].n} / ${w[1].n}`).join('\n')+'\nHecho con la Ruleta de Menús:';
   try{ if(navigator.share) await navigator.share({title:document.title,text:t,url:location.href}); else { await navigator.clipboard.writeText(t+' '+location.href); $('share-week').textContent='¡Copiado!'; } }catch(e){} };
-shuffleWheel(); draw();
+setSeg('momento',momento); shuffleWheel(); draw();
