@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanmiazoso.github.io/que-personaje-navideno-eres/sitemap.xml
