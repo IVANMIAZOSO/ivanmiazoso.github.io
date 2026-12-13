@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juego de memoria: encuentra las parejas (gratis, online)</title>
+<meta name="description" content="Juego de memoria online para móvil y ordenador: da la vuelta a las cartas y encuentra todas las parejas de emojis. 3 niveles, récord guardado, gratis y sin registro.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/juego-de-memoria-parejas/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Juego de memoria: encuentra las parejas (gratis, online)">
+<meta property="og:description" content="Juego de memoria online para móvil y ordenador: da la vuelta a las cartas y encuentra todas las parejas de emojis. 3 niveles, récord guardado, gratis y sin registro.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/juego-de-memoria-parejas/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/juego-de-memoria-parejas/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Juego de memoria", "url": "https://ivanmiazoso.github.io/juego-de-memoria-parejas/", "description": "Juego de memoria online para móvil y ordenador: da la vuelta a las cartas y encuentra todas las parejas de emojis. 3 niveles, récord guardado, gratis y sin registro.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se juega a las parejas de memoria?", "acceptedAnswer": {"@type": "Answer", "text": "Toca dos cartas para darles la vuelta. Si coinciden, se quedan descubiertas; si no, se vuelven a tapar. Gana quien encuentra todas las parejas con menos intentos."}}, {"@type": "Question", "name": "¿Qué niveles hay?", "acceptedAnswer": {"@type": "Answer", "text": "Fácil (8 cartas), medio (16) y difícil (24)."}}, {"@type": "Question", "name": "¿Se guarda mi récord?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, el mejor resultado de cada nivel se guarda solo en tu navegador."}}, {"@type": "Question", "name": "¿Sirve para entrenar la memoria?", "acceptedAnswer": {"@type": "Answer", "text": "Es un juego de entretenimiento; practicar la atención y la memoria visual es divertido, pero no es una terapia."}}, {"@type": "Question", "name": "¿Funciona en el móvil?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, está pensado para tocar con el dedo."}}]}</script>
+<style>.chips{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}.chips button{background:#eef2f8;color:var(--ink);padding:.45rem .9rem;border-radius:99px}.chips button.on{background:#7c3aed;color:#fff}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;max-width:420px;margin:1rem auto}.mem.c6{grid-template-columns:repeat(6,1fr);max-width:520px}
+.mem button{aspect-ratio:1;font-size:1.8rem;padding:0;background:#7c3aed;color:#fff;border-radius:12px}.mem button.up{background:#fff;color:#000;border:2px solid #7c3aed}.mem button.ok{background:#dcfce7;border:2px solid #16a34a;color:#000}.msg{font-weight:700;min-height:1.5em}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🧠 Memoria</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Juego · Gratis</span>
+<h1>Juego de memoria: encuentra las parejas 🧠</h1>
+<p class="lead">Da la vuelta a las cartas y encuentra todas las parejas con el menor número de intentos.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card" style="text-align:center">
+<div class="chips" id="niv"><button type="button" data-n="4">Fácil</button><button type="button" data-n="8" class="on">Medio</button><button type="button" data-n="12">Difícil</button></div>
+<p class="muted">Intentos: <b id="int">0</b> · Parejas: <b id="par">0</b> · Récord: <b id="rec">-</b></p>
+<div id="tab" class="mem"></div>
+<p id="msg" class="msg" aria-live="polite"></p>
+<div class="row-actions" style="justify-content:center"><button type="button" id="nueva">🔄 Nueva partida</button><button type="button" class="btn green" id="share">📤 Compartir</button></div>
+</section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Juego de memoria: encuentra las parejas</h2><p>Un clásico para jugar solo o con niños: da la vuelta a las cartas, recuerda dónde está cada emoji y encuentra todas las parejas con el menor número de intentos. Tres niveles y récord guardado. ¿Te gustan los retos? Prueba también la <a href="https://ivanmiazoso.github.io/bandera-del-dia/">bandera del día</a> o el <a href="https://ivanmiazoso.github.io/juego-del-ahorcado/">ahorcado</a>.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se juega a las parejas de memoria?</summary><p>Toca dos cartas para darles la vuelta. Si coinciden, se quedan descubiertas; si no, se vuelven a tapar. Gana quien encuentra todas las parejas con menos intentos.</p></details><details><summary>¿Qué niveles hay?</summary><p>Fácil (8 cartas), medio (16) y difícil (24).</p></details><details><summary>¿Se guarda mi récord?</summary><p>Sí, el mejor resultado de cada nivel se guarda solo en tu navegador.</p></details><details><summary>¿Sirve para entrenar la memoria?</summary><p>Es un juego de entretenimiento; practicar la atención y la memoria visual es divertido, pero no es una terapia.</p></details><details><summary>¿Funciona en el móvil?</summary><p>Sí, está pensado para tocar con el dedo.</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Juego gratuito. Tu récord se guarda solo en tu navegador.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
