@@ -14,21 +14,25 @@
 <meta property="og:url" content="https://ivanmiazoso.github.io/generador-de-contrasenas/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/generador-de-contrasenas/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b6bcb">
+<meta name="theme-color" content="#00ff88">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de contraseñas", "url": "https://ivanmiazoso.github.io/generador-de-contrasenas/", "description": "Genera contraseñas aleatorias seguras o frases de palabras en tu navegador. Elige longitud, mayúsculas, números y símbolos. Gratis, sin registro y sin enviar datos.", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es seguro este generador de contraseñas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: las contraseñas se generan en tu navegador con el generador aleatorio criptográfico del sistema (crypto.getRandomValues). No se envían ni se guardan en ningún sitio."}}, {"@type": "Question", "name": "¿Qué longitud debe tener una contraseña segura?", "acceptedAnswer": {"@type": "Answer", "text": "Cuanto más larga, mejor. Como referencia práctica, 14–16 caracteres o más mezclando letras, números y símbolos es una buena base; para cuentas importantes, usa además verificación en dos pasos."}}, {"@type": "Question", "name": "¿Qué es una frase de contraseña?", "acceptedAnswer": {"@type": "Answer", "text": "Varias palabras al azar unidas por un guion (por ejemplo, 4 o 5 palabras). Son largas y más fáciles de recordar."}}, {"@type": "Question", "name": "¿Debo usar la misma contraseña en varias webs?", "acceptedAnswer": {"@type": "Answer", "text": "No. Usa una distinta en cada servicio y guárdalas en un gestor de contraseñas."}}]}</script>
 
+<!--theme:start--><link rel="stylesheet" href="theme.css">
+<!--theme:end-->
 </head>
-<body>
+<body class="themed t-generador-de-contrasenas dark fx-entrance fx-scan">
 <header class="top"><div class="wrap"><a class="logo" href="./">🔐 Contraseñas</a></div></header>
 <main class="wrap">
-<section class="hero">
-<span class="badge">Herramienta · Gratis</span>
+<section class="hero"><div class="hero-deco" aria-hidden="true"><span style="left:6%;top:12%;animation-delay:0.0s">🔐</span><span style="left:88%;top:18%;animation-delay:-1.1s">🛡️</span><span style="left:78%;top:78%;animation-delay:-2.2s">🔑</span></div><div class="hero-txt"><span class="badge">Herramienta · Gratis</span>
 <h1>Generador de contraseñas seguras 🔐</h1>
-<p class="lead">Crea una contraseña fuerte en un clic. Se genera en tu navegador y no se envía a ningún sitio.</p>
-</section>
+<p class="lead">Crea una contraseña fuerte en un clic. Se genera en tu navegador y no se envía a ningún sitio.</p></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<rect x="30" y="30" width="260" height="180" rx="12" fill="#04140a" stroke="#00ff88" stroke-width="3"/>
+<circle cx="50" cy="48" r="5" fill="#ff5f56"/><circle cx="66" cy="48" r="5" fill="#ffbd2e"/><circle cx="82" cy="48" r="5" fill="#27c93f"/>
+<g font-family="monospace" font-size="20" fill="#00ff88"><text x="48" y="92">&gt; gen --secure</text><text x="48" y="124">K#9v!qZ2@pL7</text><text x="48" y="156">[████████░░] 82%</text><text x="48" y="188">&gt; _</text></g>
+<rect x="210" y="120" width="50" height="40" rx="6" fill="none" stroke="#00ff88" stroke-width="4"/><path d="M220 120 V106 a15 15 0 0 1 30 0 V120" fill="none" stroke="#00ff88" stroke-width="4"/></svg></div></section>
 <p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
 
 <section class="card">
@@ -49,5 +53,7 @@
 <script src="config.js"></script>
 <script src="site.js"></script>
 <script src="app.js"></script>
+<!--theme:start--><script src="theme.js"></script>
+<!--theme:end-->
 </body>
 </html>

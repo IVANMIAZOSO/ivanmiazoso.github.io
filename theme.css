@@ -1,0 +1,235 @@
+/* Tema: fiesta multicolor — generado por apply_themes.py */
+@font-face {
+  font-family: 'Lilita One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/i7dPIFZ9Zz-WBtRtedDbYE98RWq7.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lilita One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/i7dPIFZ9Zz-WBtRtedDbYEF8RQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/XRXV3I6Li01BKofIO-aBXso.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/XRXV3I6Li01BKofINeaB.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root{--bg:#fff4e6;--card:#ffffff;--ink:#2b1b3d;--muted:rgba(43,27,61,0.72);--brand:#ff006e;--brand2:#8338ec;--line:rgba(43,27,61,0.16);--accent:#ffbe0b;--warn:rgba(255,190,11,0.22)}
+html{background:#fff4e6}
+body.themed{color:#2b1b3d;font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background-color:#fff4e6;background-image:radial-gradient(rgba(131,56,236,.12) 1.6px, transparent 1.8px) 0 0/26px 26px, linear-gradient(180deg,#fff4e6 0%,#ffe0f0 100%);background-attachment:fixed;overflow-x:hidden;position:relative}
+body.themed h1,body.themed h2,body.themed .logo,body.themed .result .big,body.themed .big{font-family:"Lilita One","Nunito",system-ui,sans-serif;font-weight:400}
+body.themed h1{font-size:clamp(1.9rem,5.2vw,3rem);letter-spacing:.01em;text-shadow:0 2px 0 rgba(0,0,0,.12)}
+body.themed h2{font-size:1.45rem}
+body.themed a{color:#ff006e}
+/* cabecera */
+header.top{background:rgba(255,244,230,0.0);border-bottom:0;position:relative;z-index:3}
+header.top .wrap{padding:.9rem 1rem .2rem}
+header.top .logo{font-size:1.25rem;color:#2b1b3d;display:inline-flex;align-items:center;gap:.4rem;padding:.25rem .8rem;border-radius:99px;background:rgba(255,255,255,0.75);box-shadow:0 2px 10px rgba(0,0,0,.08);transition:transform .2s}
+header.top .logo:hover{transform:rotate(-2deg) scale(1.04)}
+/* hero */
+body.themed .hero{position:relative;overflow:hidden;margin:1rem 0 1.2rem;padding:1.6rem 1.6rem 1.7rem;border-radius:calc(20px + 6px);background:linear-gradient(120deg,#ff006e 0%,#ff7b00 35%,#ffbe0b 60%,#8338ec 100%);color:#ffffff;box-shadow:0 14px 34px rgba(0,0,0,.22);display:grid;grid-template-columns:1fr minmax(150px,34%);gap:1rem;align-items:center;isolation:isolate}
+body.themed .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.22),transparent 45%),radial-gradient(circle at 90% 90%,rgba(0,0,0,.18),transparent 50%);z-index:-1}
+body.themed .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.10);z-index:-1}
+body.themed .hero-txt{position:relative;z-index:1}
+body.themed .hero h1{color:#ffffff;margin:.35rem 0 .55rem}
+body.themed .hero p.lead{color:#ffffff;opacity:.92;font-size:1.1rem}
+body.themed .badge{background:rgba(255,255,255,.92);color:#1d2433;box-shadow:0 2px 8px rgba(0,0,0,.12);font-weight:700}
+body.themed .hero-art{position:relative;z-index:1;display:flex;justify-content:center;align-items:center}
+body.themed .hero-art svg{width:100%;max-width:300px;height:auto;filter:drop-shadow(0 10px 14px rgba(0,0,0,.28))}
+body.themed .hero-deco{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+body.themed .hero-deco span{position:absolute;font-size:1.5rem;opacity:.55;animation:tfloat 6s ease-in-out infinite}
+@media(max-width:640px){body.themed .hero{grid-template-columns:1fr;padding:1.2rem 1.1rem 1.1rem;text-align:left;gap:.2rem}body.themed .hero-art{position:relative;width:150px;margin:.4rem auto -.3rem;opacity:.95;z-index:1}body.themed .hero-txt{padding-right:0}body.themed .hero-deco span{opacity:.3}}
+/* tarjetas */
+body.themed .card{border-radius:20px;border:1px solid rgba(255,0,110,0.14);box-shadow:0 10px 28px rgba(255,0,110,0.14), 0 2px 6px rgba(0,0,0,.05);background:#ffffff;color:#2b1b3d}
+body.themed .card h2{color:#ff006e}
+body.themed .card a{color:#ff006e}
+body.themed .muted,body.themed .hint{color:rgba(43,27,61,0.72)}
+body.themed .hero .muted{color:inherit}
+/* botones */
+body.themed button,body.themed .btn{border-radius:14px;background:#ff006e;color:#fff;box-shadow:0 4px 0 rgba(0,0,0,0.22);transition:transform .12s ease,box-shadow .12s ease,filter .15s}
+body.themed button:hover,body.themed .btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+body.themed button:active,body.themed .btn:active{transform:translateY(2px) scale(.98);box-shadow:0 1px 0 rgba(0,0,0,0.22)}
+body.themed button.secondary,body.themed .btn.secondary{background:rgba(255,0,110,0.14);color:#2b1b3d;box-shadow:0 3px 0 rgba(43,27,61,0.12)}
+body.themed .btn.green{background:#8338ec;color:#fff}
+body.themed .chips button,body.themed .seg button{background:rgba(255,0,110,0.14);color:#2b1b3d;box-shadow:none;border-radius:99px}
+body.themed .chips button.on,body.themed .seg button.on{background:#ff006e;color:#fff}
+body.themed .seg{background:rgba(43,27,61,0.07)}
+body.themed .seg button{border-radius:9px}
+/* formularios */
+body.themed input,body.themed select,body.themed textarea{background:#ffffff;color:#2b1b3d;border:2px solid rgba(43,27,61,0.28);border-radius:12px}
+body.themed input:focus,body.themed select:focus,body.themed textarea:focus{outline:3px solid rgba(255,0,110,0.35);border-color:#ff006e}
+body.themed input[type=range]{border:0;background:transparent}
+body.themed input[type=color]{padding:0}
+/* resultados */
+body.themed .result{background:linear-gradient(135deg,rgba(255,0,110,0.14),rgba(255,190,11,0.18));border:2px solid rgba(255,0,110,0.35);border-radius:16px}
+body.themed .result .big{color:#ff006e}
+body.themed .note{color:#2b1b3d}
+body.themed table th{background:rgba(255,0,110,0.12);color:#2b1b3d}
+body.themed th,body.themed td{border-bottom-color:rgba(43,27,61,0.16)}
+body.themed tr.hl td{background:rgba(255,190,11,0.35);color:#2b1b3d}
+body.themed details{background:rgba(43,27,61,0.04);border-color:rgba(43,27,61,0.16);color:#2b1b3d;border-radius:12px}
+body.themed details summary::marker{color:#ff006e}
+body.themed .cta{background:linear-gradient(120deg,#ff006e 0%,#ff7b00 35%,#ffbe0b 60%,#8338ec 100%);border-radius:20px}
+body.themed .aff-list a{background:#ffffff;border-color:rgba(43,27,61,0.16);color:#2b1b3d}
+body.themed .layered{background:rgba(43,27,61,0.04);border-color:rgba(43,27,61,0.25)}
+body.themed .emo button{background:#ffffff;color:#2b1b3d;box-shadow:none;border-color:rgba(43,27,61,0.16)}
+body.themed .q-prog{background:rgba(43,27,61,0.12)}
+body.themed .q-prog div{background:linear-gradient(90deg,#ff006e,#ffbe0b)}
+body.themed .q-ans button,body.themed .ans button,body.themed .opts button{background:rgba(255,0,110,0.08);color:#2b1b3d;border:2px solid rgba(255,0,110,0.25);box-shadow:0 3px 0 rgba(255,0,110,0.25)}
+body.themed .q-ans button:hover,body.themed .ans button:hover,body.themed .opts button:hover{border-color:#ff006e;transform:translateY(-2px) scale(1.01)}
+body.themed footer{color:rgba(43,27,61,0.78);border-top:1px solid rgba(43,27,61,0.15)}
+body.themed footer a{color:rgba(43,27,61,0.85)}
+body.themed main>h2,body.themed main>section>h2:first-child{color:#2b1b3d}
+/* capas decorativas */
+.tfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+main.wrap,header.top,footer{position:relative;z-index:1}
+.tfx i{position:absolute;top:-8vh;font-style:normal;opacity:.0;animation:tfall linear infinite}
+@keyframes tfall{0%{transform:translateY(-8vh) rotate(0);opacity:0}8%{opacity:.75}100%{transform:translateY(112vh) rotate(360deg);opacity:.2}}
+@keyframes tfloat{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-12px) rotate(6deg)}}
+.art-float{animation:tfloat 5s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+.art-spin{animation:tspin 18s linear infinite;transform-origin:160px 125px}
+@keyframes tspin{to{transform:rotate(360deg)}}
+.tin{animation:tin .7s cubic-bezier(.2,.8,.2,1) both}
+.tin2{animation:tin .7s .12s cubic-bezier(.2,.8,.2,1) both}
+@keyframes tin{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
+.tpop{animation:tpop .5s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes tpop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+.tfloat-num{position:fixed;pointer-events:none;font-weight:800;font-size:1.4rem;z-index:9998;animation:tnum .9s ease-out forwards;color:#ff006e;text-shadow:0 1px 0 #fff,0 0 6px rgba(255,255,255,.8)}
+@keyframes tnum{from{opacity:1;transform:translate(-50%,0) scale(1)}to{opacity:0;transform:translate(-50%,-70px) scale(1.3)}}
+.t-sound{position:fixed;right:12px;bottom:12px;z-index:60;width:46px;height:46px;border-radius:50%!important;padding:0!important;font-size:1.3rem;box-shadow:0 4px 14px rgba(0,0,0,.25)!important}
+.twinkle span{animation:twk 2.4s ease-in-out infinite}
+@keyframes twk{0%,100%{opacity:.25}50%{opacity:.9}}
+body.themed.fx-tilt .tile{transition:transform .18s ease,box-shadow .18s ease}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}.tfx{display:none}}
+@media print{body.themed{background:#fff!important;color:#000!important}.tfx,.hero-art,.hero-deco,.t-sound,.tconf{display:none!important}body.themed .card{box-shadow:none!important}}
+body.themed a.tile[href$="/bandera-del-dia/"]{background:linear-gradient(135deg,#1d3557 0%,#2a6f97 60%,#52b788 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/bandera-del-dia/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/bandera-del-dia/"] strong{font-family:"Bungee",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/churro-clicker/"]{background:linear-gradient(135deg,#7a3e12 0%,#c26a1b 55%,#f2a93b 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/churro-clicker/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/churro-clicker/"] strong{font-family:"Lilita One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/tunea-tu-coche/"]{background:linear-gradient(120deg,#111318 0%,#2b2f3a 50%,#ff6a00 140%);color:#ffffff;border:0}
+body.themed a.tile[href$="/tunea-tu-coche/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/tunea-tu-coche/"] strong{font-family:"Russo One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/tunea-tu-moto/"]{background:linear-gradient(120deg,#1a1a1a 0%,#7f1d1d 55%,#e63946 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/tunea-tu-moto/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/tunea-tu-moto/"] strong{font-family:"Russo One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/disena-tu-casco/"]{background:linear-gradient(120deg,#0b0f0c 0%,#1f3b12 55%,#6fb80f 120%);color:#ffffff;border:0}
+body.themed a.tile[href$="/disena-tu-casco/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/disena-tu-casco/"] strong{font-family:"Orbitron",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/disena-tu-gorra/"]{background:linear-gradient(120deg,#111111 0%,#2b2b2b 60%,#111111 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/disena-tu-gorra/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/disena-tu-gorra/"] strong{font-family:"Bungee",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/funda-movil-personalizada/"]{background:linear-gradient(120deg,#ff9ad5 0%,#c3a6ff 50%,#8ad8ff 100%);color:#2d1b4e;border:0}
+body.themed a.tile[href$="/funda-movil-personalizada/"] .muted{color:#2d1b4e;opacity:.9}
+body.themed a.tile[href$="/funda-movil-personalizada/"] strong{font-family:"Fredoka",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/fabrica-de-skins/"]{background:linear-gradient(120deg,#0f0530 0%,#3a0ca3 50%,#f72585 110%);color:#ffffff;border:0}
+body.themed a.tile[href$="/fabrica-de-skins/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/fabrica-de-skins/"] strong{font-family:"Audiowide",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/generador-de-outfits/"]{background:linear-gradient(120deg,#1d1d1d 0%,#3d2b33 50%,#b5456b 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/generador-de-outfits/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/generador-de-outfits/"] strong{font-family:"Playfair Display",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/que-colonia-me-pega/"]{background:linear-gradient(135deg,#0d0b08 0%,#2b2318 55%,#8a6a2a 120%);color:#ffffff;border:0}
+body.themed a.tile[href$="/que-colonia-me-pega/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/que-colonia-me-pega/"] strong{font-family:"Playfair Display",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/que-cana-de-pescar-comprar/"]{background:linear-gradient(160deg,#0b3d4a 0%,#146c7a 55%,#f4a261 130%);color:#ffffff;border:0}
+body.themed a.tile[href$="/que-cana-de-pescar-comprar/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/que-cana-de-pescar-comprar/"] strong{font-family:"Alfa Slab One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/calculadora-cuota-autonomos/"]{background:linear-gradient(120deg,#3730a3 0%,#4f46e5 50%,#06b6a4 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/calculadora-cuota-autonomos/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/calculadora-cuota-autonomos/"] strong{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/calculadora-indemnizacion-despido/"]{background:linear-gradient(120deg,#0f1f3d 0%,#1d3557 60%,#3a5a80 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/calculadora-indemnizacion-despido/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/calculadora-indemnizacion-despido/"] strong{font-family:"Cinzel",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/calculadora-consumo-electrico/"]{background:linear-gradient(120deg,#1f2937 0%,#374151 45%,#f59e0b 120%);color:#ffffff;border:0}
+body.themed a.tile[href$="/calculadora-consumo-electrico/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/calculadora-consumo-electrico/"] strong{font-family:"Righteous",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/generador-facturas-gratis/"]{background:linear-gradient(120deg,#1e3a8a 0%,#2563eb 60%,#38bdf8 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/generador-facturas-gratis/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/generador-facturas-gratis/"] strong{font-family:"Outfit",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/ruleta-de-menus/"]{background:linear-gradient(135deg,#d62828 0%,#f77f00 60%,#fcbf49 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/ruleta-de-menus/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/ruleta-de-menus/"] strong{font-family:"Lilita One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/que-musica-te-representa/"]{background:linear-gradient(120deg,#240046 0%,#7b2cbf 50%,#ff3ea5 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/que-musica-te-representa/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/que-musica-te-representa/"] strong{font-family:"Audiowide",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/dividir-cuenta-restaurante/"]{background:linear-gradient(120deg,#1b4332 0%,#2d6a4f 50%,#e76f51 120%);color:#ffffff;border:0}
+body.themed a.tile[href$="/dividir-cuenta-restaurante/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/dividir-cuenta-restaurante/"] strong{font-family:"Alfa Slab One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/calculadora-porcentajes-descuentos/"]{background:linear-gradient(120deg,#ff006e 0%,#ff5d8f 45%,#ff9f1c 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/calculadora-porcentajes-descuentos/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/calculadora-porcentajes-descuentos/"] strong{font-family:"Titan One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/generador-nombres-gamer/"]{background:linear-gradient(180deg,#240046 0%,#5a189a 60%,#ff2bd6 130%);color:#ffffff;border:0}
+body.themed a.tile[href$="/generador-nombres-gamer/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/generador-nombres-gamer/"] strong{font-family:"Press Start 2P",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/adivina-la-capital/"]{background:linear-gradient(135deg,#0077b6 0%,#00b4d8 60%,#90e0ef 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/adivina-la-capital/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/adivina-la-capital/"] strong{font-family:"Baloo 2",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/amigo-invisible/"]{background:linear-gradient(135deg,#b3202a 0%,#d62828 45%,#1b7f3b 110%);color:#ffffff;border:0}
+body.themed a.tile[href$="/amigo-invisible/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/amigo-invisible/"] strong{font-family:"Mountains of Christmas",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/juego-del-ahorcado/"]{background:linear-gradient(135deg,#1b4332 0%,#2d6a4f 60%,#40916c 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/juego-del-ahorcado/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/juego-del-ahorcado/"] strong{font-family:"Patrick Hand",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/que-perro-me-pega/"]{background:linear-gradient(135deg,#f4845f 0%,#f6a35d 50%,#f7c873 100%);color:#3b1f0d;border:0}
+body.themed a.tile[href$="/que-perro-me-pega/"] .muted{color:#3b1f0d;opacity:.9}
+body.themed a.tile[href$="/que-perro-me-pega/"] strong{font-family:"Chewy",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/generador-de-excusas/"]{background:linear-gradient(120deg,#ff595e 0%,#ff924c 60%,#ffca3a 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/generador-de-excusas/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/generador-de-excusas/"] strong{font-family:"Bangers",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/que-personaje-navideno-eres/"]{background:linear-gradient(135deg,#0c1f3f 0%,#1d3b6e 50%,#b3202a 120%);color:#ffffff;border:0}
+body.themed a.tile[href$="/que-personaje-navideno-eres/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/que-personaje-navideno-eres/"] strong{font-family:"Mountains of Christmas",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/cuenta-atras-navidad/"]{background:linear-gradient(180deg,#061226 0%,#12335e 70%,#1f4e79 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/cuenta-atras-navidad/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/cuenta-atras-navidad/"] strong{font-family:"Mountains of Christmas",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/ideas-regalo-navidad/"]{background:linear-gradient(135deg,#1b7f3b 0%,#2a9d8f 50%,#c1121f 120%);color:#ffffff;border:0}
+body.themed a.tile[href$="/ideas-regalo-navidad/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/ideas-regalo-navidad/"] strong{font-family:"Pacifico",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/juego-de-memoria-parejas/"]{background:linear-gradient(135deg,#7b2cbf 0%,#c77dff 55%,#ff85c1 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/juego-de-memoria-parejas/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/juego-de-memoria-parejas/"] strong{font-family:"Fredoka",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/generador-de-contrasenas/"]{background:linear-gradient(120deg,#020a05 0%,#06351c 60%,#0b6b3a 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/generador-de-contrasenas/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/generador-de-contrasenas/"] strong{font-family:"Share Tech Mono",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/entrena-las-12-uvas/"]{background:radial-gradient(circle at 80% 20%,#5a189a 0%,#240046 55%,#10002b 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/entrena-las-12-uvas/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/entrena-las-12-uvas/"] strong{font-family:"Cinzel",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/quiz-navidad-espana/"]{background:linear-gradient(135deg,#9b1c1c 0%,#c1121f 50%,#1b7f3b 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/quiz-navidad-espana/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/quiz-navidad-espana/"] strong{font-family:"Mountains of Christmas",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/carta-reyes-magos/"]{background:linear-gradient(135deg,#0b1f4d 0%,#1d3b8b 55%,#6a4fb3 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/carta-reyes-magos/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/carta-reyes-magos/"] strong{font-family:"Great Vibes",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/tablas-de-multiplicar-juego/"]{background:linear-gradient(120deg,#ff006e 0%,#8338ec 50%,#3a86ff 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/tablas-de-multiplicar-juego/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/tablas-de-multiplicar-juego/"] strong{font-family:"Titan One",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/quiz-cultura-general/"]{background:radial-gradient(ellipse at 50% -20%,#7b2cbf 0%,#3c096c 50%,#1b0b33 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/quiz-cultura-general/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/quiz-cultura-general/"] strong{font-family:"Bungee",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/calculadora-nota-media/"]{background:linear-gradient(120deg,#1d4ed8 0%,#3b82f6 50%,#f59e0b 130%);color:#ffffff;border:0}
+body.themed a.tile[href$="/calculadora-nota-media/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/calculadora-nota-media/"] strong{font-family:"Baloo 2",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile{border-radius:20px;padding:1.1rem 1.1rem 1.2rem;box-shadow:0 8px 20px rgba(0,0,0,.15);position:relative;overflow:hidden;transition:transform .18s,box-shadow .18s}
+body.themed a.tile::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.14)}
+body.themed a.tile:hover{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 16px 30px rgba(0,0,0,.22)}
+body.themed a.tile .em{font-size:2.6rem;filter:drop-shadow(0 3px 3px rgba(0,0,0,.25))}
+body.themed main>h2{display:inline-block;padding:.2rem .9rem;border-radius:99px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.08);margin-top:1.4rem}

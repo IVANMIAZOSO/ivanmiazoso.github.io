@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b6bcb">
+<meta name="theme-color" content="#2d6a4f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Divide la cuenta del restaurante", "url": "https://ivanmiazoso.github.io/dividir-cuenta-restaurante/", "description": "Calculadora para dividir la cuenta del restaurante", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
@@ -27,15 +27,20 @@
 .deudas{margin:.2rem 0;padding-left:1.2rem}
 @media (max-width:480px){.prow{grid-template-columns:1fr 90px auto}.prow .del{grid-column:3}}
 </style>
+<!--theme:start--><link rel="stylesheet" href="theme.css">
+<!--theme:end-->
 </head>
-<body>
+<body class="themed t-dividir-cuenta-restaurante fx-entrance fx-counters">
 <header class="top"><div class="wrap"><a class="logo" href="./">🧾 Divide la Cuenta</a></div></header>
 <main class="wrap">
-<section class="hero">
-<span class="badge">Gratis · Sin registro</span>
+<section class="hero"><div class="hero-deco" aria-hidden="true"><span style="left:6%;top:12%;animation-delay:0.0s">🧾</span><span style="left:88%;top:18%;animation-delay:-1.1s">🍽️</span><span style="left:78%;top:78%;animation-delay:-2.2s">💶</span><span style="left:12%;top:80%;animation-delay:-3.3s">🥂</span></div><div class="hero-txt"><span class="badge">Gratis · Sin registro</span>
 <h1>¿Cuánto pone cada uno? Divide la cuenta del restaurante 🧾</h1>
-<p class="lead">A partes iguales o cada uno lo suyo, con o sin propina. Descubre cuánto pone cada persona y quién debe dinero a quién.</p>
-</section>
+<p class="lead">A partes iguales o cada uno lo suyo, con o sin propina. Descubre cuánto pone cada persona y quién debe dinero a quién.</p></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<g class="art-float"><path d="M90 20 H230 V210 L216 200 L202 210 L188 200 L174 210 L160 200 L146 210 L132 200 L118 210 L104 200 L90 210Z" fill="#fffdf5"/>
+<path d="M106 50 H214 M106 74 H214 M106 98 H190 M106 122 H214" stroke="#bfae8e" stroke-width="6" stroke-linecap="round"/>
+<path d="M106 156 H150 M180 156 H214" stroke="#2a9d8f" stroke-width="8" stroke-linecap="round"/></g>
+<g transform="translate(20 130)"><circle cx="40" cy="40" r="36" fill="#f4a261"/><circle cx="40" cy="40" r="26" fill="#fff6e0"/><circle cx="40" cy="40" r="12" fill="#e76f51"/></g>
+<path d="M280 38 Q280 50 292 50 Q280 50 280 62 Q280 50 268 50 Q280 50 280 38Z" fill="#fff"/></svg></div></section>
 <p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
 
 <section class="card">
@@ -81,5 +86,7 @@
 <script src="config.js"></script>
 <script src="site.js"></script>
 <script src="app.js"></script>
+<!--theme:start--><script src="theme.js"></script>
+<!--theme:end-->
 </body>
 </html>

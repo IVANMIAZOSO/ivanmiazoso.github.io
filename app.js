@@ -1,0 +1,1 @@
+/* El portal no necesita lógica propia. */

@@ -14,21 +14,25 @@
 <meta property="og:url" content="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b6bcb">
+<meta name="theme-color" content="#ff006e">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de porcentajes", "url": "https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/", "description": "¿Cuánto cuesta con el descuento? Calcula el precio final en rebajas de Navidad y Reyes, el % de un número, añadir o quitar el IVA (21 %, 10 %, 4 %) y la variación porcentual. Gratis, rápido y sin registro.", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula un porcentaje de un número?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica el número por el porcentaje y divide entre 100. Por ejemplo, el 20 % de 150 es 150 × 20 / 100 = 30."}}, {"@type": "Question", "name": "¿Cómo calculo un descuento?", "acceptedAnswer": {"@type": "Answer", "text": "Resta al precio original el porcentaje de descuento: precio final = precio × (1 − descuento/100). Un abrigo de 80 € con un 25 % de descuento cuesta 60 €."}}, {"@type": "Question", "name": "¿Cómo quito el IVA de un precio?", "acceptedAnswer": {"@type": "Answer", "text": "Divide el precio con IVA entre 1,21 (para el 21 %). Por ejemplo, 121 € con IVA son 100 € sin IVA y 21 € de IVA. La calculadora de IVA lo hace por ti con el 21 %, 10 % o 4 %."}}, {"@type": "Question", "name": "¿Cómo saber qué porcentaje es un número de otro?", "acceptedAnswer": {"@type": "Answer", "text": "Divide el primero entre el segundo y multiplica por 100. 30 es el 20 % de 150."}}]}</script>
 <style>.seg{display:flex;flex-wrap:wrap;gap:.4rem;background:#eef2f8;border-radius:12px;padding:.3rem;margin-bottom:1rem}.seg button{flex:1;background:transparent;color:var(--ink);padding:.55rem .5rem;border-radius:9px;font-weight:700;white-space:nowrap}.seg button.on{background:var(--brand);color:#fff}.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.4rem}.chips button{background:#eef2f8;color:var(--ink);padding:.4rem .8rem;border-radius:99px;font-weight:600}.chips button.on{background:var(--brand2);color:#fff}</style>
+<!--theme:start--><link rel="stylesheet" href="theme.css">
+<!--theme:end-->
 </head>
-<body>
+<body class="themed t-calculadora-porcentajes-descuentos fx-entrance fx-counters">
 <header class="top"><div class="wrap"><a class="logo" href="./">％ Calculadora de %</a></div></header>
 <main class="wrap">
-<section class="hero">
-<span class="badge">Gratis · Sin registro</span>
+<section class="hero"><div class="hero-deco" aria-hidden="true"><span style="left:6%;top:12%;animation-delay:0.0s">％</span><span style="left:88%;top:18%;animation-delay:-1.1s">🏷️</span><span style="left:78%;top:78%;animation-delay:-2.2s">🛍️</span><span style="left:12%;top:80%;animation-delay:-3.3s">💸</span></div><div class="hero-txt"><span class="badge">Gratis · Sin registro</span>
 <h1>¿Cuánto cuesta con descuento? Calculadora de rebajas ％</h1>
-<p class="lead">Escribe el precio y el % y mira el final: calcula al instante un porcentaje, un descuento de rebajas, el IVA o una subida de precio. Sin registro.</p>
-</section>
+<p class="lead">Escribe el precio y el % y mira el final: calcula al instante un porcentaje, un descuento de rebajas, el IVA o una subida de precio. Sin registro.</p></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<g transform="rotate(-12 120 120)"><path d="M60 60 H170 L220 120 L170 180 H60Z" fill="#ff006e"/><circle cx="86" cy="120" r="10" fill="#fff"/>
+<text x="140" y="136" font-family="Arial Black,Arial" font-weight="900" font-size="40" text-anchor="middle" fill="#fff">-50%</text></g>
+<g transform="translate(200 20) rotate(18)"><path d="M0 20 H60 L90 60 L60 100 H0Z" fill="#ffbe0b"/><circle cx="18" cy="60" r="7" fill="#fff"/><text x="52" y="72" font-family="Arial Black,Arial" font-weight="900" font-size="24" text-anchor="middle" fill="#111">%</text></g>
+<path d="M40 188 Q40 200 52 200 Q40 200 40 212 Q40 200 28 200 Q40 200 40 188Z" fill="#fff"/></svg></div></section>
 <p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
 
 <section class="card">
@@ -49,5 +53,7 @@
 <script src="config.js"></script>
 <script src="site.js"></script>
 <script src="app.js"></script>
+<!--theme:start--><script src="theme.js"></script>
+<!--theme:end-->
 </body>
 </html>

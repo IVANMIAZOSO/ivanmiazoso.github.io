@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://ivanmiazoso.github.io/juego-del-ahorcado/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/juego-del-ahorcado/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b6bcb">
+<meta name="theme-color" content="#2d6a4f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Juego del ahorcado", "url": "https://ivanmiazoso.github.io/juego-del-ahorcado/", "description": "Juega al ahorcado online gratis y sin descargas: adivina la palabra letra a letra antes de 6 fallos. Categorías de animales, comida, países, objetos y profesiones, con pistas y récord de racha.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
@@ -26,15 +26,22 @@
 .msg{text-align:center;font-weight:700;min-height:1.6rem;margin:.3rem 0}.msg.win{color:#15803d}.msg.lose{color:#b91c1c}
 .kb{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem;max-width:560px;margin:.4rem auto}.kb button{background:#eef2f8;color:var(--ink);padding:.55rem 0;width:2.6rem;border-radius:8px;font-weight:700}.kb button.ok{background:#16a34a;color:#fff}.kb button.ko{background:#fca5a5;color:#7f1d1d}.kb button:disabled{cursor:default}
 @media(max-width:420px){.kb button{width:2.15rem;padding:.5rem 0}.word span{font-size:1.4rem;min-width:1.3rem}}</style><script>window.WORDS={"animales": ["ELEFANTE", "JIRAFA", "DELFÍN", "TORTUGA", "MARIPOSA", "COCODRILO", "PINGÜINO", "ARDILLA", "MURCIÉLAGO", "CANGURO", "CAMALEÓN", "ERIZO", "FLAMENCO", "TIBURÓN", "CABALLO", "CONEJO", "ÁGUILA", "HORMIGA", "LEOPARDO", "RANA"], "comida": ["TORTILLA", "CROQUETAS", "GAZPACHO", "PAELLA", "LENTEJAS", "CHURROS", "ALBÓNDIGAS", "EMPANADA", "MERLUZA", "GARBANZOS", "MACARRONES", "BUÑUELOS", "SALMOREJO", "FABADA", "CALAMARES", "MANZANA", "PLÁTANO", "QUESO", "JAMÓN", "HELADO"], "paises": ["ESPAÑA", "PORTUGAL", "ARGENTINA", "MÉXICO", "FRANCIA", "ALEMANIA", "AUSTRALIA", "JAPÓN", "MARRUECOS", "COLOMBIA", "BRASIL", "ITALIA", "GRECIA", "CANADÁ", "EGIPTO", "NORUEGA", "TURQUÍA", "PERÚ", "IRLANDA", "TAILANDIA"], "objetos": ["PARAGUAS", "MOCHILA", "ORDENADOR", "BICICLETA", "GUITARRA", "TELEVISIÓN", "NEVERA", "DESPERTADOR", "VENTANA", "ESCALERA", "CEPILLO", "LINTERNA", "ALMOHADA", "BUFANDA", "TIJERAS", "ESPEJO", "CANDADO", "MALETA", "SILLA", "CUCHARA"], "profesiones": ["BOMBERO", "ENFERMERA", "FONTANERO", "ELECTRICISTA", "PERIODISTA", "ARQUITECTO", "PANADERO", "PELUQUERO", "ABOGADO", "CARPINTERO", "VETERINARIO", "JARDINERO", "PILOTO", "CAMARERO", "MAESTRA", "FOTÓGRAFO", "MECÁNICO", "GRANJERO", "DENTISTA", "COCINERO"]};window.CATS={"todo": "🎲 Todas", "animales": "🐾 Animales", "comida": "🍲 Comida", "paises": "🌍 Países", "objetos": "🧸 Objetos", "profesiones": "👩‍🔧 Profesiones"};</script>
+<!--theme:start--><link rel="stylesheet" href="theme.css">
+<!--theme:end-->
 </head>
-<body>
+<body class="themed t-juego-del-ahorcado fx-entrance">
 <header class="top"><div class="wrap"><a class="logo" href="./">🎯 Ahorcado</a></div></header>
 <main class="wrap">
-<section class="hero">
-<span class="badge">Juego gratis · Sin descargas</span>
+<section class="hero"><div class="hero-deco" aria-hidden="true"><span style="left:6%;top:12%;animation-delay:0.0s">✏️</span><span style="left:88%;top:18%;animation-delay:-1.1s">📚</span><span style="left:78%;top:78%;animation-delay:-2.2s">🔤</span><span style="left:12%;top:80%;animation-delay:-3.3s">🖍️</span></div><div class="hero-txt"><span class="badge">Juego gratis · Sin descargas</span>
 <h1>Juego del ahorcado online 🎯</h1>
-<p class="lead">Adivina la palabra oculta letra a letra. 6 fallos como máximo. ¿Cuántas palabras seguidas aguantas?</p>
-</section>
+<p class="lead">Adivina la palabra oculta letra a letra. 6 fallos como máximo. ¿Cuántas palabras seguidas aguantas?</p></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<rect x="30" y="24" width="260" height="180" rx="6" fill="#7a4b25"/>
+<rect x="42" y="36" width="236" height="156" rx="3" fill="#234d3a"/>
+<g stroke="#f4f4f4" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9">
+<path d="M160 44 V70"/><path d="M90 70 H230"/><path d="M90 70 V92"/><path d="M230 70 V180"/>
+<circle cx="90" cy="106" r="14"/><path d="M90 120 V156 M90 132 L74 146 M90 132 L106 146 M90 156 L76 180 M90 156 L104 180"/></g>
+<text x="170" y="140" font-family="'Patrick Hand',cursive" font-size="34" fill="#ffe066">_ A _ A</text>
+<rect x="50" y="196" width="50" height="8" rx="3" fill="#fff"/><rect x="110" y="196" width="30" height="8" rx="3" fill="#ffadad"/></svg></div></section>
 <p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
 
 <section class="card" id="juego">
@@ -59,5 +66,7 @@
 <script src="config.js"></script>
 <script src="site.js"></script>
 <script src="app.js"></script>
+<!--theme:start--><script src="theme.js"></script>
+<!--theme:end-->
 </body>
 </html>
