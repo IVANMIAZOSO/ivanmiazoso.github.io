@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de nota media ponderada y nota necesaria en el examen final</title>
+<meta name="description" content="Calcula tu nota media ponderada y averigua qué nota necesitas en el examen final para aprobar. Gratis, sin registro, para ESO, Bachillerato, FP y universidad.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/calculadora-nota-media/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de nota media ponderada y nota necesaria en el examen final">
+<meta property="og:description" content="Calcula tu nota media ponderada y averigua qué nota necesitas en el examen final para aprobar. Gratis, sin registro, para ESO, Bachillerato, FP y universidad.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/calculadora-nota-media/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/calculadora-nota-media/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de nota media ponderada", "url": "https://ivanmiazoso.github.io/calculadora-nota-media/", "description": "Calcula tu nota media ponderada y averigua qué nota necesitas en el examen final para aprobar. Gratis, sin registro, para ESO, Bachillerato, FP y universidad.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula la nota media ponderada?", "acceptedAnswer": {"@type": "Answer", "text": "Se multiplica cada nota por su peso (%), se suman los resultados y se divide entre la suma de los pesos. Si los pesos suman 100, la media es directamente la suma de nota × peso / 100."}}, {"@type": "Question", "name": "¿Cómo sé qué nota necesito en el examen final?", "acceptedAnswer": {"@type": "Answer", "text": "Introduce tus notas actuales con su peso, el peso del examen que te falta y la nota que quieres sacar de media (por ejemplo 5 para aprobar). La calculadora te dice la nota mínima necesaria en ese examen."}}, {"@type": "Question", "name": "¿Y si la nota necesaria sale mayor que 10?", "acceptedAnswer": {"@type": "Answer", "text": "Significa que, con las notas actuales, no es posible llegar a esa media solo con ese examen. Te lo indicamos en el resultado."}}, {"@type": "Question", "name": "¿Vale para la universidad, la ESO o el Bachillerato?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, es un cálculo genérico de media ponderada con notas de 0 a 10. Cada centro puede tener sus propias reglas de redondeo o notas mínimas: consulta la guía docente."}}]}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🎓 Nota media</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Calculadora · Gratis</span>
+<h1>Calculadora de nota media y nota del examen final 🎓</h1>
+<p class="lead">Pon tus notas y sus pesos: te damos la media y la nota mínima que necesitas en el último examen.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card">
+<h2>Tus notas</h2>
+<div class="table-scroll"><table><thead><tr><th>Evaluación</th><th class="num">Nota (0-10)</th><th class="num">Peso (%)</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="row-actions"><button type="button" class="secondary" id="add">➕ Añadir nota</button></div>
+<div class="result"><div class="muted">Nota media ponderada</div><div class="big" id="media">-</div><p class="muted" id="peso"></p></div>
+</section>
+<section class="card">
+<h2>¿Qué nota necesito en el examen final?</h2>
+<div class="grid"><div><label for="pf">Peso del examen que falta (%)</label><input id="pf" type="number" min="1" max="100" value="40"></div>
+<div><label for="obj">Media que quieres sacar</label><input id="obj" type="number" min="0" max="10" step="0.1" value="5"></div></div>
+<p class="hint">Se usan las notas de arriba como el resto de la asignatura. Sus pesos deberían sumar (100 − peso del examen).</p>
+<div class="result"><div class="big" id="need">-</div><p id="needtxt"></p></div>
+<div class="row-actions"><button type="button" class="btn green" id="share">📤 Compartir</button></div>
+</section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Calculadora de nota media ponderada</h2><p>Calcula tu <strong>nota media</strong> cuando cada examen o trabajo pesa un porcentaje distinto, y averigua <strong>qué nota necesitas en el examen final para aprobar</strong>. Sirve para ESO, Bachillerato, FP y universidad. Todo se calcula en tu navegador.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se calcula la nota media ponderada?</summary><p>Se multiplica cada nota por su peso (%), se suman los resultados y se divide entre la suma de los pesos. Si los pesos suman 100, la media es directamente la suma de nota × peso / 100.</p></details><details><summary>¿Cómo sé qué nota necesito en el examen final?</summary><p>Introduce tus notas actuales con su peso, el peso del examen que te falta y la nota que quieres sacar de media (por ejemplo 5 para aprobar). La calculadora te dice la nota mínima necesaria en ese examen.</p></details><details><summary>¿Y si la nota necesaria sale mayor que 10?</summary><p>Significa que, con las notas actuales, no es posible llegar a esa media solo con ese examen. Te lo indicamos en el resultado.</p></details><details><summary>¿Vale para la universidad, la ESO o el Bachillerato?</summary><p>Sí, es un cálculo genérico de media ponderada con notas de 0 a 10. Cada centro puede tener sus propias reglas de redondeo o notas mínimas: consulta la guía docente.</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Herramienta orientativa. Tu centro puede aplicar reglas de redondeo o notas mínimas distintas. Los cálculos se hacen en tu navegador.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tablas de multiplicar: juego online gratis para practicar</title>
+<meta name="description" content="Practica las tablas de multiplicar del 1 al 10 con un juego online gratis: elige las tablas, responde 10 preguntas y mira tu nota. Para niños de primaria y repaso, sin registro.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/tablas-de-multiplicar-juego/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Tablas de multiplicar: juego online gratis para practicar">
+<meta property="og:description" content="Practica las tablas de multiplicar del 1 al 10 con un juego online gratis: elige las tablas, responde 10 preguntas y mira tu nota. Para niños de primaria y repaso, sin registro.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/tablas-de-multiplicar-juego/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/tablas-de-multiplicar-juego/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Juego de las tablas de multiplicar", "url": "https://ivanmiazoso.github.io/tablas-de-multiplicar-juego/", "description": "Practica las tablas de multiplicar del 1 al 10 con un juego online gratis: elige las tablas, responde 10 preguntas y mira tu nota. Para niños de primaria y repaso, sin registro.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo funciona el juego de las tablas de multiplicar?", "acceptedAnswer": {"@type": "Answer", "text": "Eliges qué tablas quieres practicar y te van saliendo multiplicaciones. Escribes el resultado y pulsas Enter. Al final de 10 preguntas ves tu nota y los fallos."}}, {"@type": "Question", "name": "¿Se puede practicar solo una tabla?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: marca solo la tabla que quieras (por ejemplo la del 7) o todas a la vez."}}, {"@type": "Question", "name": "¿Se guarda mi récord?", "acceptedAnswer": {"@type": "Answer", "text": "Tu mejor puntuación se guarda solo en tu navegador, sin registro."}}, {"@type": "Question", "name": "¿Sirve para niños de primaria?", "acceptedAnswer": {"@type": "Answer", "text": "Está pensado para repasar las tablas del 1 al 10 de forma rápida y divertida, tanto en casa como en clase."}}]}</script>
+<style>.chips{display:flex;flex-wrap:wrap;gap:.4rem}.chips button{background:#eef2f8;color:var(--ink);padding:.45rem .9rem;border-radius:99px;font-weight:700}.chips button.on{background:var(--brand2);color:#fff}
+.big-q{font-size:2.6rem;font-weight:800;margin:.4rem 0}.msg{font-weight:700;min-height:1.6rem}.msg.good{color:#15803d}.msg.bad{color:#b91c1c}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">✖️ Tablas</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Juego educativo · Gratis</span>
+<h1>Juego de las tablas de multiplicar ✖️</h1>
+<p class="lead">Elige tus tablas, responde 10 multiplicaciones y consigue tu nota. Gratis y sin registro.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card" id="juego">
+<p class="muted">Elige las tablas a practicar:</p>
+<div class="chips" id="tablas"></div>
+<div class="row-actions"><button type="button" id="start">▶️ Empezar (10 preguntas)</button></div>
+<div id="play" class="hidden" style="text-align:center">
+<p class="muted">Pregunta <b id="n">1</b>/10 · Aciertos: <b id="ok">0</b></p>
+<div class="big-q" id="q"></div>
+<input id="ans" type="number" inputmode="numeric" autocomplete="off" style="max-width:160px;text-align:center;font-size:1.6rem;margin:.5rem auto">
+<div class="row-actions" style="justify-content:center"><button type="button" id="send">Comprobar</button></div>
+<p id="fb" class="msg" aria-live="polite"></p>
+</div>
+<div id="end" class="hidden result"><div class="big" id="nota"></div><p id="fallos"></p><p class="muted">Mejor puntuación: <b id="best">-</b>/10</p>
+<div class="row-actions"><button type="button" id="again">🔄 Otra ronda</button><button type="button" class="btn green" id="share">📤 Compartir</button></div></div>
+</section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>Tablas de multiplicar online: practica jugando</h2><p>Un juego gratuito para <strong>aprender y repasar las tablas de multiplicar</strong> del 1 al 10. Sin registro ni descargas: elige las tablas, responde 10 preguntas y descubre tu nota. Ideal para niños de primaria, para repasar antes de un examen o para entrenar el cálculo mental de los adultos.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo funciona el juego de las tablas de multiplicar?</summary><p>Eliges qué tablas quieres practicar y te van saliendo multiplicaciones. Escribes el resultado y pulsas Enter. Al final de 10 preguntas ves tu nota y los fallos.</p></details><details><summary>¿Se puede practicar solo una tabla?</summary><p>Sí: marca solo la tabla que quieras (por ejemplo la del 7) o todas a la vez.</p></details><details><summary>¿Se guarda mi récord?</summary><p>Tu mejor puntuación se guarda solo en tu navegador, sin registro.</p></details><details><summary>¿Sirve para niños de primaria?</summary><p>Está pensado para repasar las tablas del 1 al 10 de forma rápida y divertida, tanto en casa como en clase.</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Juego gratuito. Tu mejor puntuación se guarda solo en tu navegador.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
