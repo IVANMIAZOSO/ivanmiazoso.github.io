@@ -21,7 +21,7 @@ try{ if(K.slug){ var r=JSON.parse(localStorage.getItem('jo-recent')||'[]').filte
 // ---- almacenamiento ----
 K.load=function(k,d){ try{ var v=localStorage.getItem('jo-'+k); return v==null?d:JSON.parse(v);}catch(e){return d;} };
 K.save=function(k,v){ try{ localStorage.setItem('jo-'+k,JSON.stringify(v)); }catch(e){} };
-K.best=function(k,v,lower){ var b=K.load('best-'+k,null); if(v!=null&&(b==null||(lower?v<b:v>b))){ K.save('best-'+k,v); return {best:v,record:true}; } return {best:b,record:false}; };
+K.best=function(k,v,lower){ var b=K.load('best-'+k,null); if(v!=null&&(b==null||(lower?v<b:v>b))){ K.save('best-'+k,v); return {best:v,record:b!=null||v>0}; } return {best:b,record:false}; };
 // ---- audio sintetizado (Web Audio) ----
 var actx=null, master=null;
 K.muted=K.load('mute',false);
