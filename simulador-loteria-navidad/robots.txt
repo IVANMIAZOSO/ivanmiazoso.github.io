@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanmiazoso.github.io/simulador-loteria-navidad/sitemap.xml

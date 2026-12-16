@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generador de equipos aleatorios y equilibrados (gratis)</title>
+<meta name="description" content="Generador de equipos aleatorios: pega la lista y haz equipos al azar o equilibrados por nivel, con porteros repartidos. Para fútbol sala, pádel, clase o juegos. Comparte por WhatsApp, sin registro.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/generador-de-equipos/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Generador de equipos aleatorios y equilibrados (gratis)">
+<meta property="og:description" content="Generador de equipos aleatorios: pega la lista y haz equipos al azar o equilibrados por nivel, con porteros repartidos. Para fútbol sala, pádel, clase o juegos. Comparte por WhatsApp, sin registro.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/generador-de-equipos/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/generador-de-equipos/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a9d4b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de equipos", "url": "https://ivanmiazoso.github.io/generador-de-equipos/", "description": "Generador de equipos aleatorios: pega la lista y haz equipos al azar o equilibrados por nivel, con porteros repartidos. Para fútbol sala, pádel, clase o juegos. Comparte por WhatsApp, sin registro.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo hago equipos al azar?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe o pega los nombres (uno por línea, o separados por comas), elige cuántos equipos quieres o cuántas personas por equipo y pulsa «Sortear equipos». Puedes repetir el sorteo las veces que quieras."}}, {"@type": "Question", "name": "¿Cómo hago equipos equilibrados?", "acceptedAnswer": {"@type": "Answer", "text": "Añade un nivel del 1 al 5 detrás de cada nombre (por ejemplo «Lucía 5» o «Pablo 2») y activa «Equilibrar por nivel». El generador reparte primero a los mejores para que la suma de nivel de cada equipo quede lo más pareja posible."}}, {"@type": "Question", "name": "¿Y los porteros?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe (P) junto al nombre de los porteros, por ejemplo «Marta (P)». Se reparten primero, uno por equipo, para que ningún equipo se quede con dos y otro con ninguno."}}, {"@type": "Question", "name": "¿Puedo pegar la lista del grupo de WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Se ignoran números de lista, guiones, emojis de confirmación (✅) y líneas vacías, así que puedes pegar la lista tal cual."}}, {"@type": "Question", "name": "¿Sirve para clase?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: para hacer grupos de trabajo, parejas o equipos de educación física. Al terminar, copia o comparte el resultado para que todo el mundo lo vea."}}]}</script>
+<style>
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 500 900;
+  font-display: swap;
+  src: url(fonts/yMJRMIlzdpvBhQQL_Qq7dy0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/iJWKBXyIfDnIV7nPrXyi0A.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/iJWKBXyIfDnIV7nBrXw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Russo One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Z9XUDmZRWg6M1LvRYsHOwcmJrrg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Russo One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Z9XUDmZRWg6M1LvRYsHOz8mJ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--link,var(--accent))}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:2px}
+.wrap{max-width:var(--max,980px);margin:0 auto;padding:0 1rem}
+.seo{display:grid;gap:1rem;margin:2.5rem auto 0}
+.seo-card,.faq{background:var(--card);color:var(--card-ink,var(--ink));border-radius:var(--r,18px);padding:1.3rem 1.4rem;border:var(--card-border,0);box-shadow:var(--card-shadow,0 6px 24px rgba(0,0,0,.08))}
+.seo h2,.more h2{font-family:var(--fd),sans-serif;font-weight:var(--fdw,700);margin:.1rem 0 .6rem;font-size:1.35rem;line-height:1.2}
+.faq details{border-top:1px solid var(--line,rgba(0,0,0,.1));padding:.7rem 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.5rem 0 0;color:var(--card-muted,var(--muted))}
+.more{margin:2rem auto 0}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.more-grid a{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--card-ink,var(--ink));background:var(--card);border-radius:14px;padding:.75rem .9rem;font-weight:700;border:var(--card-border,0);box-shadow:0 3px 12px rgba(0,0,0,.07);transition:transform .15s}
+.more-grid a:hover{transform:translateY(-3px)}
+.more-grid a span{font-size:1.5rem}
+.foot{color:var(--muted);font-size:.88rem;padding:2rem 1rem 2.5rem;margin-top:1.5rem;text-align:center}
+.foot a{color:inherit}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media print{.more,.foot,.seo,.noprint{display:none!important}body{background:#fff!important}}
+
+
+:root{--bg:#f1f5ee;--ink:#14261a;--muted:#4f6355;--card:#fff;--card-ink:#14261a;--accent:#1e9e4a;--fd:'Russo One';--fb:'Rubik';--line:#e1e8dd;--link:#137a37}
+body{background:#f1f5ee}
+.pitchtop{position:relative;color:#fff;overflow:hidden;background:repeating-linear-gradient(90deg,#2a9d4b 0 70px,#25904a 70px 140px);padding-bottom:4.5rem;border-bottom:6px solid #fff}
+.lines{position:absolute;inset:0;pointer-events:none}
+.lines .mid{position:absolute;left:50%;top:0;bottom:0;border-left:4px solid rgba(255,255,255,.55)}
+.lines .cc{position:absolute;left:50%;top:58%;width:220px;height:220px;margin:-110px;border:4px solid rgba(255,255,255,.55);border-radius:50%}
+.ptin{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding-top:1rem}
+.logo{font-family:var(--fd);font-size:1.4rem;color:#fff;text-decoration:none;display:flex;align-items:center;gap:.4rem;letter-spacing:.04em}.logo b{color:#ffe14d;font-weight:400}
+.ball{display:inline-block;animation:roll 3s linear infinite}@keyframes roll{to{transform:rotate(360deg)}}
+.board{font-family:'Orbitron',var(--fd);background:#111;color:#ff4d4d;border-radius:8px;padding:.25rem .7rem;font-size:1.3rem;letter-spacing:.1em;box-shadow:inset 0 0 0 2px #333,0 4px 10px rgba(0,0,0,.3);text-shadow:0 0 8px rgba(255,77,77,.8)}.board i{font-style:normal;animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:.2}}
+.hero{position:relative;z-index:2;text-align:center;padding-top:1.6rem}
+h1{font-family:var(--fd);font-weight:400;font-size:clamp(1.9rem,5.5vw,3.3rem);margin:0;text-shadow:0 4px 0 rgba(0,0,0,.18);line-height:1.05}
+.hero p{max-width:40rem;margin:.6rem auto 0;font-size:1.1rem;opacity:.95}
+.panel{position:relative;z-index:3;margin-top:-3rem;background:#fff;border-radius:20px;box-shadow:0 18px 40px rgba(20,60,30,.18);display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem;padding:1.4rem}
+.lab{font-family:var(--fd);font-size:1.1rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem}
+.pillc{background:var(--accent);color:#fff;border-radius:99px;padding:0 .6rem;font-size:.9rem;font-family:var(--fb);font-weight:800}
+textarea{width:100%;font:inherit;font-size:1rem;border:2px solid #d5e0d0;border-radius:12px;padding:.8rem;resize:vertical;background:repeating-linear-gradient(#fff 0 31px,#eef4ea 31px 32px);line-height:32px;padding-top:0}
+textarea:focus{outline:none;border-color:var(--accent)}
+.hint{font-size:.85rem;color:var(--muted);margin:.4rem 0 0}
+.rgt{display:flex;flex-direction:column;gap:.8rem}
+.seg{display:flex;background:#eef4ea;border-radius:12px;padding:.25rem}.seg button{flex:1;border:0;background:none;border-radius:9px;padding:.55rem;font-weight:700;color:var(--muted)}.seg button.on{background:#14261a;color:#ffe14d}
+.stepper{display:flex;align-items:center;justify-content:center;gap:1rem}
+.stepper button{width:3rem;height:3rem;border-radius:50%;border:0;background:#eef4ea;font-size:1.6rem;font-weight:800;color:#14261a;transition:transform .1s}.stepper button:active{transform:scale(.9)}
+.stepper output{font-family:var(--fd);font-size:3rem;min-width:3.5rem;text-align:center;color:var(--accent)}
+.sw{display:flex;align-items:center;gap:.6rem;font-weight:600;cursor:pointer}
+.sw input{position:absolute;opacity:0}.sw span{width:44px;height:26px;border-radius:99px;background:#cfd8cb;position:relative;transition:background .2s;flex:none}
+.sw span::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.sw input:checked+span{background:var(--accent)}.sw input:checked+span::after{transform:translateX(18px)}.sw input:focus-visible+span{outline:3px solid #ffe14d}
+.go{margin-top:auto;border:0;border-radius:14px;padding:1rem;font-family:var(--fd);font-size:1.25rem;color:#14261a;background:#ffe14d;box-shadow:0 6px 0 #c9a800;transition:transform .1s,box-shadow .1s}
+.go:active{transform:translateY(5px);box-shadow:0 1px 0 #c9a800}
+.out{margin-top:1.6rem}
+.oh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}.oh h2{font-family:var(--fd);font-weight:400;margin:0;font-size:1.6rem}
+.oa{display:flex;gap:.5rem;flex-wrap:wrap}.oa button,.oa a{border:0;border-radius:10px;padding:.6rem .9rem;font-weight:800;background:#14261a;color:#fff;text-decoration:none}.oa a{background:#25d366;color:#08331a}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem;margin-top:1rem}
+.team{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(20,60,30,.12);opacity:0;transform:translateY(30px) rotate(-3deg);animation:deal .5s cubic-bezier(.3,1.4,.5,1) forwards}
+@keyframes deal{to{opacity:1;transform:none}}
+.thd{display:flex;align-items:center;gap:.7rem;padding:.8rem 1rem;color:#fff}
+.thd svg{width:54px;height:54px;flex:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+.thd h3{margin:0;font-family:var(--fd);font-weight:400;font-size:1.15rem;line-height:1.1}.thd small{opacity:.9;font-weight:700}
+.team ul{list-style:none;margin:0;padding:.6rem 1rem 1rem}.team li{display:flex;justify-content:space-between;gap:.5rem;padding:.35rem 0;border-bottom:1px dashed #e1e8dd;font-weight:600}.team li:last-child{border:0}
+.team li .lv{color:#e0a800;letter-spacing:-.1em;white-space:nowrap}.gkb{background:#14261a;color:#ffe14d;border-radius:5px;font-size:.72rem;padding:0 .3rem;margin-left:.3rem}
+.seo h2,.more h2{font-weight:400}
+@media(max-width:760px){.panel{grid-template-columns:1fr}.lines .cc{width:150px;height:150px;margin:-75px}}
+
+</style>
+
+</head>
+<body class="themed custom t-generador-de-equipos "><!--custom-design-->
+
+<header class="pitchtop"><div class="wrap ptin"><a class="logo" href="./"><span class="ball">⚽</span>SORTEO<b>FC</b></a><span class="board"><span id="sb1">0</span><i>:</i><span id="sb2">0</span></span></div>
+<div class="wrap hero"><h1>Generador de equipos aleatorios</h1><p>Pega la lista, elige cuántos equipos y… ¡que ruede el balón! Equipos al azar o equilibrados por nivel, con porteros repartidos.</p></div>
+<div class="lines" aria-hidden="true"><span class="cc"></span><span class="mid"></span></div></header>
+<main class="wrap">
+<section class="panel">
+ <div class="lft">
+  <label for="names" class="lab">👥 Jugadores <span id="ncount" class="pillc">0</span></label>
+  <textarea id="names" rows="10" spellcheck="false">Lucía 5
+Pablo 3
+Marta (P) 4
+Hugo 4
+Sara 2
+Dani 5
+Alba 3
+Leo (P) 3
+Nora 4
+Iker 2</textarea>
+  <p class="hint">Uno por línea o separados por comas. Nivel opcional del 1 al 5 detrás del nombre. Porteros con (P).</p>
+ </div>
+ <div class="rgt">
+  <div class="seg" id="modeSeg"><button type="button" data-m="t" class="on">Nº de equipos</button><button type="button" data-m="p">Jugadores por equipo</button></div>
+  <div class="stepper"><button type="button" id="dn" aria-label="Menos">−</button><output id="nv">2</output><button type="button" id="up" aria-label="Más">+</button></div>
+  <label class="sw"><input type="checkbox" id="bal" checked><span></span> Equilibrar por nivel</label>
+  <label class="sw"><input type="checkbox" id="gk" checked><span></span> Repartir porteros (P)</label>
+  <label class="sw"><input type="checkbox" id="fun" checked><span></span> Nombres de equipo divertidos</label>
+  <button type="button" id="go" class="go">🎲 Sortear equipos</button>
+ </div>
+</section>
+<section id="out" class="out hidden" aria-live="polite"><div class="oh"><h2>Equipos</h2><div class="oa"><button type="button" id="again">🔁 Repetir sorteo</button><button type="button" id="copy">📋 Copiar</button><a id="wa" target="_blank" rel="noopener">WhatsApp</a></div></div><div id="teams" class="teams"></div></section>
+</main>
+
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Generador de equipos aleatorios y equilibrados</h2>
+<p>¿Pachanga de fútbol sala el jueves, grupos de trabajo en clase o un torneo de pádel por parejas? Pega la lista, elige el número de equipos y deja que el sorteo decida, sin discusiones. Cada equipo recibe un color y un nombre divertido, y el resultado se comparte por WhatsApp con un toque.</p>
+<p>Si quieres partidos igualados, puntúa a cada jugador del 1 al 5 y activa <b>Equilibrar por nivel</b>; si hay porteros, márcalos con <b>(P)</b> para que se repartan uno por equipo.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo hago equipos al azar?</summary><p>Escribe o pega los nombres (uno por línea, o separados por comas), elige cuántos equipos quieres o cuántas personas por equipo y pulsa «Sortear equipos». Puedes repetir el sorteo las veces que quieras.</p></details><details><summary>¿Cómo hago equipos equilibrados?</summary><p>Añade un nivel del 1 al 5 detrás de cada nombre (por ejemplo «Lucía 5» o «Pablo 2») y activa «Equilibrar por nivel». El generador reparte primero a los mejores para que la suma de nivel de cada equipo quede lo más pareja posible.</p></details><details><summary>¿Y los porteros?</summary><p>Escribe (P) junto al nombre de los porteros, por ejemplo «Marta (P)». Se reparten primero, uno por equipo, para que ningún equipo se quede con dos y otro con ninguno.</p></details><details><summary>¿Puedo pegar la lista del grupo de WhatsApp?</summary><p>Sí. Se ignoran números de lista, guiones, emojis de confirmación (✅) y líneas vacías, así que puedes pegar la lista tal cual.</p></details><details><summary>¿Sirve para clase?</summary><p>Sí: para hacer grupos de trabajo, parejas o equipos de educación física. Al terminar, copia o comparte el resultado para que todo el mundo lo vea.</p></details></div></section>
+<nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/ruleta-de-menus/"><span>🍽️</span>Ruleta de menús</a><a href="https://ivanmiazoso.github.io/amigo-invisible/"><span>🎁</span>Amigo invisible online</a><a href="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/"><span>🧾</span>Divide la cuenta</a><a href="https://ivanmiazoso.github.io/generador-cartones-bingo/"><span>🎱</span>Cartones de bingo + bombo</a></div></nav>
+<footer class="foot wrap">
+<p>Web gratuita. Todo funciona en tu navegador: no guardamos tus datos.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
