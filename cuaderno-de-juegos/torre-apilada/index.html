@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Torre Apilada: juego de apilar bloques gratis online</title>
+<meta name="description" content="Apila bloques que se mueven de lado a lado y construye la torre más alta. Si encajas perfecto varias veces seguidas, el bloque vuelve a crecer.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/cuaderno-de-juegos/torre-apilada/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Torre Apilada: juego de apilar bloques gratis online"><meta property="og:description" content="Apila bloques que se mueven de lado a lado y construye la torre más alta. Si encajas perfecto varias veces seguidas, el bloque vuelve a crecer.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/cuaderno-de-juegos/torre-apilada/"><meta property="og:image" content="https://ivanmiazoso.github.io/cuaderno-de-juegos/torre-apilada/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#22e4ff">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/games.css"><link rel="stylesheet" href="../assets/theme.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Torre Apilada", "url": "https://ivanmiazoso.github.io/cuaderno-de-juegos/torre-apilada/", "description": "Apila bloques que se mueven de lado a lado y construye la torre más alta. Si encajas perfecto varias veces seguidas, el bloque vuelve a crecer.", "genre": "Arcade", "gamePlatform": "Navegador web", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://ivanmiazoso.github.io/cuaderno-de-juegos/torre-apilada/thumb.jpg"}</script>
+</head>
+<body data-game="torre-apilada" class="nb" style="--c1:#22e4ff;--c2:#ff5fa2;--c3:#101a3a;--acc:#ffd23f;--ar:1.4815">
+<header class="bar"><a class="brand" href="../">✏️ <span>Cuaderno de Juegos</span></a><span class="sp"></span>
+<button type="button" class="ib" id="mute" aria-label="Sonido">🔊</button><button type="button" class="ib" id="fs" aria-label="Pantalla completa">⛶</button></header>
+<main class="wrap">
+<div class="gtitle"><span class="em">🏗️</span><div><h1>Torre Apilada</h1><p>Apila con precisión y sube hasta las nubes</p></div></div>
+<div id="stage" class="tall"><canvas id="c" aria-label="Torre Apilada"></canvas><div id="hud"></div><div id="ov"><div class="ov-box"><div class="ov-big">🏗️</div><h2>Cargando…</h2></div></div></div>
+<section class="info">
+<div class="card"><h2>🎯 Cómo se juega</h2><p>Toca en el momento justo para soltar el bloque. Lo que sobresale se corta y cae.</p><p>Los encajes perfectos encadenados dan combos y hacen crecer el bloque de nuevo.</p></div>
+<div class="card"><h2>🕹️ Controles</h2><p>Clic, toque o <kbd>Espacio</kbd> para soltar el bloque.</p><p>Gratis, sin registro y sin descargas. Funciona en ordenador, tablet y móvil.</p></div>
+</section>
+<section class="more"><h2>🔥 Más juegos gratis</h2><div class="grid"><a class="tile" href="../carrera-del-desierto/" style="--tc:#ff9a2e" data-cat="Arcade" data-name="carrera del desierto salta cactus y llega lo más lejos posible arcade"><span class="bdg">🆕</span><img src="../carrera-del-desierto/thumb.jpg" alt="Carrera del Desierto" loading="lazy" width="320" height="200"><div class="tt"><b>🦖 Carrera del Desierto</b><small>Arcade · Salta cactus y llega lo más lejos posible</small></div></a><a class="tile" href="../corta-frutas/" style="--tc:#ff3d6e" data-cat="Arcade" data-name="corta frutas corta frutas y esquiva bombas arcade"><span class="bdg">🆕</span><img src="../corta-frutas/thumb.jpg" alt="Corta Frutas" loading="lazy" width="320" height="200"><div class="tt"><b>🍉 Corta Frutas</b><small>Arcade · Corta frutas y esquiva bombas</small></div></a><a class="tile" href="../aplasta-topos/" style="--tc:#8bc34a" data-cat="Arcade" data-name="aplasta topos golpea rápido y no toques las bombas arcade"><span class="bdg">🆕</span><img src="../aplasta-topos/thumb.jpg" alt="Aplasta Topos" loading="lazy" width="320" height="200"><div class="tt"><b>🔨 Aplasta Topos</b><small>Arcade · Golpea rápido y no toques las bombas</small></div></a><a class="tile" href="../mini-golf-loco/" style="--tc:#4cbc50" data-cat="Arcade" data-name="mini golf loco 9 hoyos llenos de obstáculos arcade"><span class="bdg">🆕</span><img src="../mini-golf-loco/thumb.jpg" alt="Mini Golf Loco" loading="lazy" width="320" height="200"><div class="tt"><b>⛳ Mini Golf Loco</b><small>Arcade · 9 hoyos llenos de obstáculos</small></div></a><a class="tile" href="../vuelo-turbo/" style="--tc:#ff9a2e" data-cat="Arcade" data-name="vuelo turbo un toque, un aleteo: ¿hasta dónde llegas? arcade"><img src="../vuelo-turbo/thumb.jpg" alt="Vuelo Turbo" loading="lazy" width="320" height="200"><div class="tt"><b>🐤 Vuelo Turbo</b><small>Arcade · Un toque, un aleteo: ¿hasta dónde llegas?</small></div></a><a class="tile" href="../bola-en-caida/" style="--tc:#ff7a00" data-cat="Arcade" data-name="bola en caída gira la torre y cae por los huecos arcade"><span class="bdg">🆕</span><img src="../bola-en-caida/thumb.jpg" alt="Bola en Caída" loading="lazy" width="320" height="200"><div class="tt"><b>🌀 Bola en Caída</b><small>Arcade · Gira la torre y cae por los huecos</small></div></a><a class="tile" href="../zigzag-veloz/" style="--tc:#ff4fd8" data-cat="Arcade" data-name="zigzag veloz gira a tiempo y no caigas al vacío arcade"><span class="bdg">🆕</span><img src="../zigzag-veloz/thumb.jpg" alt="Zigzag Veloz" loading="lazy" width="320" height="200"><div class="tt"><b>💎 Zigzag Veloz</b><small>Arcade · Gira a tiempo y no caigas al vacío</small></div></a><a class="tile" href="../via-rapida/" style="--tc:#00acc1" data-cat="Arcade" data-name="vía rápida esquiva, salta y deslízate arcade"><span class="bdg">🆕</span><img src="../via-rapida/thumb.jpg" alt="Vía Rápida" loading="lazy" width="320" height="200"><div class="tt"><b>🏃 Vía Rápida</b><small>Arcade · Esquiva, salta y deslízate</small></div></a></div></section>
+</main>
+<footer><div class="wrap">
+<p>Juegos gratuitos hechos con código, gráficos y sonidos propios. Se juegan en tu navegador: sin descargas, sin registro. Las partidas y récords se guardan solo en tu dispositivo.</p>
+<p>🎮 <a href="../">Todos los juegos</a> · 🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" hidden></span></p>
+<p><a href="../privacidad.html">Privacidad</a> · <a href="../licencias.html">Licencias</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
