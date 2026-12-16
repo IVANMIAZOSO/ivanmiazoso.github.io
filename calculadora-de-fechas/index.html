@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de fechas: días entre fechas, sumar días y edad exacta</title>
+<meta name="description" content="Calculadora de fechas online gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/calculadora-de-fechas/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de fechas: días entre fechas, sumar días y edad exacta">
+<meta property="og:description" content="Calculadora de fechas online gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/calculadora-de-fechas/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/calculadora-de-fechas/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e63946">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de fechas", "url": "https://ivanmiazoso.github.io/calculadora-de-fechas/", "description": "Calculadora de fechas online gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se cuentan los días entre dos fechas?", "acceptedAnswer": {"@type": "Answer", "text": "Restamos la fecha inicial de la final. Por defecto no se cuenta el día de inicio (del 1 al 3 de enero van 2 días), igual que al calcular plazos. Si marcas «Incluir el último día» se suma uno más (1, 2 y 3 de enero = 3 días)."}}, {"@type": "Question", "name": "¿Qué son los días laborables en esta calculadora?", "acceptedAnswer": {"@type": "Answer", "text": "Los días de lunes a viernes. Los sábados y domingos se cuentan aparte. Como los festivos cambian según la comunidad autónoma y el municipio, puedes escribir tus festivos y la calculadora también los descontará."}}, {"@type": "Question", "name": "¿Cómo se calcula la edad exacta?", "acceptedAnswer": {"@type": "Answer", "text": "Contamos los años completos cumplidos, después los meses completos desde el último cumpleaños y por último los días que sobran. También te damos el total de días vividos y cuánto falta para tu próximo cumpleaños."}}, {"@type": "Question", "name": "¿Tiene en cuenta los años bisiestos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Todas las cuentas se hacen con el calendario gregoriano real: un año es bisiesto si es divisible entre 4, salvo los que terminan en 00 y no son divisibles entre 400 (2000 sí fue bisiesto; 1900 no)."}}, {"@type": "Question", "name": "¿Qué es el número de semana?", "acceptedAnswer": {"@type": "Answer", "text": "Usamos la norma ISO 8601, la habitual en Europa: las semanas empiezan en lunes y la semana 1 es la que contiene el primer jueves del año. Por eso algunos días de finales de diciembre o principios de enero pertenecen a la semana de otro año."}}, {"@type": "Question", "name": "¿Se guardan mis fechas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo se calcula en tu navegador y no enviamos ni guardamos ninguna fecha."}}]}</script>
+<style>
+@font-face {
+  font-family: 'Alfa Slab One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/6NUQ8FmMKwSEKjnm5-4v-4Jh2dxhe-Wv.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alfa Slab One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/6NUQ8FmMKwSEKjnm5-4v-4Jh2dJhew.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/iJWKBXyIfDnIV7nPrXyi0A.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/iJWKBXyIfDnIV7nBrXw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--link,var(--accent))}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:2px}
+.wrap{max-width:var(--max,980px);margin:0 auto;padding:0 1rem}
+.seo{display:grid;gap:1rem;margin:2.5rem auto 0}
+.seo-card,.faq{background:var(--card);color:var(--card-ink,var(--ink));border-radius:var(--r,18px);padding:1.3rem 1.4rem;border:var(--card-border,0);box-shadow:var(--card-shadow,0 6px 24px rgba(0,0,0,.08))}
+.seo h2,.more h2{font-family:var(--fd),sans-serif;font-weight:var(--fdw,700);margin:.1rem 0 .6rem;font-size:1.35rem;line-height:1.2}
+.faq details{border-top:1px solid var(--line,rgba(0,0,0,.1));padding:.7rem 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.5rem 0 0;color:var(--card-muted,var(--muted))}
+.more{margin:2rem auto 0}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.more-grid a{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--card-ink,var(--ink));background:var(--card);border-radius:14px;padding:.75rem .9rem;font-weight:700;border:var(--card-border,0);box-shadow:0 3px 12px rgba(0,0,0,.07);transition:transform .15s}
+.more-grid a:hover{transform:translateY(-3px)}
+.more-grid a span{font-size:1.5rem}
+.foot{color:var(--muted);font-size:.88rem;padding:2rem 1rem 2.5rem;margin-top:1.5rem;text-align:center}
+.foot a{color:inherit}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media print{.more,.foot,.seo,.noprint{display:none!important}body{background:#fff!important}}
+
+
+:root{--bg:#fbf3e4;--ink:#2a1f1a;--muted:#7a6a5f;--card:#fff;--card-ink:#2a1f1a;--accent:#e63946;--fd:'Alfa Slab One';--fb:'Rubik';--line:#eadfcd;--red:#e63946;--teal:#1d9a8a;--mus:#f4b400;--link:#c1121f}
+body{background:#fbf3e4;background-image:radial-gradient(circle at 10% 10%,rgba(244,180,0,.18),transparent 40%),radial-gradient(circle at 90% 30%,rgba(29,154,138,.15),transparent 40%),repeating-linear-gradient(0deg,transparent 0 27px,rgba(42,31,26,.04) 27px 28px);font-family:var(--fb),system-ui,sans-serif}
+.top{background:var(--red);color:#fff;box-shadow:0 4px 0 #a4161a}
+.topin{display:flex;justify-content:space-between;align-items:center;padding:.6rem 1rem;gap:.5rem;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;text-decoration:none;font-family:var(--fd);font-size:1.35rem}.logo b{color:#ffd166;font-weight:400}
+.mini{display:inline-flex;flex-direction:column;width:2.4rem;border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 2px 0 rgba(0,0,0,.25);text-align:center;line-height:1}.mini i{font-style:normal;background:#2a1f1a;color:#fff;font:700 .55rem var(--fb);padding:.15rem 0}.mini b{color:var(--red)!important;font-size:1.1rem;padding:.15rem 0}
+.today{font-weight:600;opacity:.95}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;padding:2rem 1rem 1rem}
+.taco{position:relative;width:190px;height:210px;transform:rotate(-4deg)}
+.rings{position:absolute;top:-10px;left:16px;right:16px;display:flex;justify-content:space-between;z-index:5}.hole{width:14px;height:28px;border-radius:7px;background:linear-gradient(#999,#eee 40%,#888);border:2px solid #555}
+.sheet{position:absolute;inset:0;background:#fff;border-radius:10px;box-shadow:0 10px 24px rgba(42,31,26,.2);display:flex;flex-direction:column;align-items:center;overflow:hidden;z-index:3;transform-origin:top center;backface-visibility:hidden}
+.sheet.back{z-index:2;transform:translate(5px,5px) rotate(2deg);background:#fff8ec}.sheet.back.b2{z-index:1;transform:translate(10px,10px) rotate(4deg);background:#f5ead6}
+.sm{width:100%;text-align:center;background:var(--red);color:#fff;font:400 1.6rem var(--fd);padding:.9rem 0 .4rem;letter-spacing:.1em}
+.sd{font:400 5.2rem/1 var(--fd);color:#2a1f1a;margin-top:.35rem}
+.sw{font-weight:700;color:var(--teal);text-transform:capitalize;font-size:1.05rem}
+.sheet.flip{animation:flip .7s ease-in}
+@keyframes flip{0%{transform:none}40%{transform:rotateX(70deg) translateY(-6px)}41%{opacity:0;transform:rotateX(90deg)}42%{transform:translateY(30px) rotate(6deg);opacity:0}100%{transform:none;opacity:1}}
+.htxt h1{font:400 clamp(2.1rem,6vw,3.6rem)/1.05 var(--fd);margin:0 0 .6rem;color:#2a1f1a}.htxt h1 span{color:var(--red);display:inline-block;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-2deg)}}
+.htxt p{font-size:1.15rem;color:var(--muted);max-width:560px}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;padding:0 1rem;margin-top:.5rem}
+.tabs button{border:3px solid #2a1f1a;background:#fff;border-radius:12px 12px 0 0;padding:.6rem 1rem;font:700 1rem var(--fb);color:#2a1f1a;cursor:pointer;transform:translateY(3px);transition:transform .15s,background .15s}
+.tabs button:hover{transform:translateY(-2px)}.tabs button.on{background:var(--mus);transform:translateY(3px) scale(1.04)}
+.panel{display:none;background:#fff;border:3px solid #2a1f1a;border-radius:0 18px 18px 18px;padding:1.3rem;box-shadow:8px 8px 0 var(--teal);margin-bottom:2rem;animation:pin .35s ease-out}.panel.on{display:block}
+@keyframes pin{from{opacity:0;transform:translateY(12px)}}
+.row{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:.8rem}.row label{flex:1 1 220px;display:flex;flex-direction:column;font-weight:700;gap:.35rem;color:#2a1f1a}
+.row input[type=date],.row input[type=number]{font:600 1.15rem var(--fb);padding:.7rem .8rem;border:2px solid #2a1f1a;border-radius:10px;background:#fffaf0;color:#2a1f1a;min-height:3rem}
+.row input:focus{outline:3px solid var(--mus)}
+.chk{align-items:center}.chk label{flex:0 0 auto;flex-direction:row;align-items:center;font-weight:600}.chk input[type=checkbox]{width:1.3rem;height:1.3rem;accent-color:var(--red)}
+.sbtn{border:2px solid #2a1f1a;background:#fff;border-radius:99px;padding:.45rem .9rem;font:700 .95rem var(--fb);cursor:pointer}.sbtn:hover{background:#ffe8a3}
+.seg{display:inline-flex;border:2px solid #2a1f1a;border-radius:99px;overflow:hidden}.seg button{border:0;background:#fff;padding:.5rem 1rem;font:700 .95rem var(--fb);cursor:pointer}.seg button.on{background:var(--teal);color:#fff}
+.quick{display:flex;gap:.4rem;flex-wrap:wrap;margin:.3rem 0}.quick button{border:2px dashed var(--red);background:#fff5f5;color:var(--red);border-radius:8px;padding:.35rem .7rem;font:700 .95rem var(--fb);cursor:pointer}.quick button:hover{background:var(--red);color:#fff;border-style:solid}
+.fest{margin:.4rem 0 1rem}.fest summary{cursor:pointer;font-weight:700;color:var(--link)}.fest textarea{width:100%;font:1rem var(--fb);border:2px solid #2a1f1a;border-radius:10px;padding:.6rem;background:#fffaf0}
+.tiny{font-size:.9rem;color:var(--muted)}
+.res{margin-top:1rem}
+.bigr{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;background:linear-gradient(135deg,var(--red),#ff7b54);color:#fff;border-radius:16px;padding:1rem 1.2rem;box-shadow:0 6px 0 #a4161a;animation:pop .4s cubic-bezier(.3,1.6,.5,1)}
+.bigr b{font:400 clamp(2.6rem,9vw,4rem)/1 var(--fd)}.bigr span{font-size:1.2rem;font-weight:600}.bigr .sub{flex-basis:100%;font-size:1rem;opacity:.95}
+@keyframes pop{from{transform:scale(.85);opacity:.2}}
+.grid4{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.7rem;margin-top:.9rem}
+.tile{background:#fffaf0;border:2px solid #2a1f1a;border-radius:12px;padding:.7rem .8rem;animation:pop .45s cubic-bezier(.3,1.6,.5,1) backwards}
+.tile:nth-child(2){animation-delay:.05s}.tile:nth-child(3){animation-delay:.1s}.tile:nth-child(4){animation-delay:.15s}.tile:nth-child(5){animation-delay:.2s}.tile:nth-child(6){animation-delay:.25s}
+.tile b{display:block;font:400 1.6rem var(--fd);color:var(--teal)}.tile small{color:var(--muted);font-weight:600}
+.tile.y{background:#fff3c4}.tile.t{background:#d8f3ef}.tile.r{background:#ffe1e3}
+.err{background:#ffe1e3;border:2px solid var(--red);border-radius:10px;padding:.7rem;font-weight:600}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}.acts button{border:2px solid #2a1f1a;background:var(--mus);border-radius:10px;padding:.55rem 1rem;font:700 .95rem var(--fb);cursor:pointer;box-shadow:0 3px 0 #2a1f1a}.acts button:active{transform:translateY(3px);box-shadow:none}
+.bar{height:14px;border-radius:99px;background:#eadfcd;overflow:hidden;margin:.6rem 0 .2rem;border:2px solid #2a1f1a}.bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--teal) 0 10px,#25b8a5 10px 20px);animation:grow 1s ease-out}
+@keyframes grow{from{width:0!important}}
+.cal{margin-top:1rem;max-width:420px}.cal table{width:100%;border-collapse:separate;border-spacing:4px}.cal th{font:700 .8rem var(--fb);color:var(--muted)}.cal td{text-align:center;padding:.45rem 0;border-radius:8px;background:#fffaf0;font-weight:600}.cal td.we{color:var(--red)}.cal td.sel{background:var(--red);color:#fff;transform:scale(1.1);box-shadow:0 3px 0 #a4161a}.cal td.o{background:none}.cal caption{font:400 1.2rem var(--fd);margin-bottom:.3rem;text-transform:capitalize}
+@media(max-width:640px){.hero{grid-template-columns:1fr;justify-items:center;text-align:center;gap:1.2rem;padding-top:1.6rem}.taco{width:150px;height:170px}.sd{font-size:4rem}.tabs button{padding:.5rem .6rem;font-size:.9rem;flex:1 1 45%;border-radius:10px;transform:none}.tabs{gap:.4rem;margin-bottom:.6rem}.panel{border-radius:18px;box-shadow:5px 5px 0 var(--teal);padding:1rem}}
+
+</style>
+
+</head>
+<body class="themed custom t-calculadora-de-fechas "><!--custom-design-->
+
+<header class="top"><div class="wrap topin"><a class="logo" href="./"><span class="mini"><i id="lgM">DIC</i><b id="lgD">16</b></span>Calcula<b>Fechas</b></a><span class="today" id="today"></span></div></header>
+<section class="hero wrap">
+ <div class="taco" aria-hidden="true"><div class="rings"><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i></div><div class="sheet" id="sheet"><div class="sm" id="shM">DIC</div><div class="sd" id="shD">16</div><div class="sw" id="shW">miércoles</div></div><div class="sheet back"></div><div class="sheet back b2"></div></div>
+ <div class="htxt"><h1>Calculadora de <span>fechas</span></h1><p>Días entre fechas, días laborables, sumar o restar días, edad exacta y qué día de la semana fue. Rápida, gratis y sin registro.</p></div>
+</section>
+<nav class="tabs wrap" role="tablist">
+ <button type="button" class="on" data-t="dif">📆 Entre fechas</button><button type="button" data-t="sum">➕ Sumar días</button><button type="button" data-t="edad">🎂 Edad</button><button type="button" data-t="info">🔎 Info de un día</button>
+</nav>
+<main class="wrap">
+ <section class="panel on" id="p-dif">
+  <div class="row"><label>Desde<input type="date" id="d1"></label><label>Hasta<input type="date" id="d2"></label></div>
+  <div class="row chk"><label><input type="checkbox" id="incl"> Incluir el último día</label><button type="button" class="sbtn" id="swap">⇅ Intercambiar</button><button type="button" class="sbtn" id="hoy1">Desde hoy</button></div>
+  <details class="fest"><summary>🎌 Añadir festivos (opcional)</summary><p>Escribe tus festivos separados por comas o saltos de línea, en formato día/mes/año (p. ej. 25/12/2026). Se descontarán de los días laborables si caen de lunes a viernes.</p><textarea id="fest" rows="3" placeholder="06/01/2027, 19/03/2027"></textarea></details>
+  <div class="res" id="r-dif"></div>
+ </section>
+ <section class="panel" id="p-sum">
+  <div class="row"><label>Fecha de partida<input type="date" id="s1"></label><label>Días<input type="number" id="sn" value="30" min="0" max="100000" inputmode="numeric"></label></div>
+  <div class="row chk"><div class="seg" id="sop"><button type="button" class="on" data-v="1">➕ Sumar</button><button type="button" data-v="-1">➖ Restar</button></div><div class="seg" id="stype"><button type="button" class="on" data-v="n">Naturales</button><button type="button" data-v="l">Laborables</button></div></div>
+  <div class="quick" id="quick"><button type="button" data-d="7">+7</button><button type="button" data-d="15">+15</button><button type="button" data-d="30">+30</button><button type="button" data-d="60">+60</button><button type="button" data-d="90">+90</button><button type="button" data-d="180">+180</button><button type="button" data-d="365">+365</button></div>
+  <p class="tiny">En «Laborables» se saltan sábados, domingos y los festivos que hayas escrito en la pestaña «Entre fechas».</p>
+  <div class="res" id="r-sum"></div>
+ </section>
+ <section class="panel" id="p-edad">
+  <div class="row"><label>Fecha de nacimiento<input type="date" id="e1"></label><label>Calcular a fecha de<input type="date" id="e2"></label></div>
+  <div class="res" id="r-edad"></div>
+ </section>
+ <section class="panel" id="p-info">
+  <div class="row"><label>Elige un día<input type="date" id="i1"></label></div>
+  <div class="res" id="r-info"></div>
+  <div class="cal" id="cal"></div>
+ </section>
+</main>
+
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Calculadora de fechas online: días entre fechas, sumar días y edad exacta</h2>
+<p>¿Cuántos días faltan para las vacaciones? ¿Qué fecha será dentro de 90 días hábiles? ¿Cuántos años, meses y días tienes exactamente? Esta calculadora de fechas lo resuelve al instante, sin registro y desde el móvil o el ordenador.</p>
+<p>Tiene cuatro herramientas: <b>días entre dos fechas</b> (naturales, laborables, fines de semana, semanas y meses), <b>sumar o restar días</b> a una fecha (naturales o hábiles, con tus festivos), <b>calculadora de edad</b> con cuenta atrás para tu cumpleaños y <b>info de un día</b>: qué día de la semana fue, número de semana ISO, día del año y si el año es bisiesto.</p>
+<p>Recuerda que los plazos legales y administrativos tienen sus propias reglas (por ejemplo, qué días son inhábiles en cada caso); úsala como ayuda y comprueba siempre el plazo oficial.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se cuentan los días entre dos fechas?</summary><p>Restamos la fecha inicial de la final. Por defecto no se cuenta el día de inicio (del 1 al 3 de enero van 2 días), igual que al calcular plazos. Si marcas «Incluir el último día» se suma uno más (1, 2 y 3 de enero = 3 días).</p></details><details><summary>¿Qué son los días laborables en esta calculadora?</summary><p>Los días de lunes a viernes. Los sábados y domingos se cuentan aparte. Como los festivos cambian según la comunidad autónoma y el municipio, puedes escribir tus festivos y la calculadora también los descontará.</p></details><details><summary>¿Cómo se calcula la edad exacta?</summary><p>Contamos los años completos cumplidos, después los meses completos desde el último cumpleaños y por último los días que sobran. También te damos el total de días vividos y cuánto falta para tu próximo cumpleaños.</p></details><details><summary>¿Tiene en cuenta los años bisiestos?</summary><p>Sí. Todas las cuentas se hacen con el calendario gregoriano real: un año es bisiesto si es divisible entre 4, salvo los que terminan en 00 y no son divisibles entre 400 (2000 sí fue bisiesto; 1900 no).</p></details><details><summary>¿Qué es el número de semana?</summary><p>Usamos la norma ISO 8601, la habitual en Europa: las semanas empiezan en lunes y la semana 1 es la que contiene el primer jueves del año. Por eso algunos días de finales de diciembre o principios de enero pertenecen a la semana de otro año.</p></details><details><summary>¿Se guardan mis fechas?</summary><p>No. Todo se calcula en tu navegador y no enviamos ni guardamos ninguna fecha.</p></details></div></section>
+<nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/calculadora-hipoteca/"><span>🏠</span>Calculadora de hipoteca</a><a href="https://ivanmiazoso.github.io/cuenta-atras-navidad/"><span>🎄</span>Cuenta atrás Navidad y Reyes</a><a href="https://ivanmiazoso.github.io/calculadora-nota-media/"><span>🎓</span>Calculadora de nota media</a><a href="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/"><span>％</span>Calculadora de porcentajes</a></div></nav>
+<footer class="foot wrap">
+<p>Web gratuita. Todo funciona en tu navegador: no guardamos tus datos.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
