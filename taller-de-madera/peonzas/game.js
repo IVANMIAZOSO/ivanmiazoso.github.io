@@ -1,0 +1,22 @@
+// Peonzas — empuja a las peonzas rivales fuera del círculo de madera antes de que pierdas el giro. Código propio.
+(function(){"use strict";
+const K=window.K,cv=document.getElementById('c'),ctx=K.fit(cv,600,860);
+const CX=300,CY=460,R=250;
+let state='menu',t=0,tops,score,round,tgt;
+function mk(x,y,c,me){return{x,y,vx:0,vy:0,spin:1,c,me,r:30,out:false,a:0};}
+function reset(){score=0;round=1;setup();state='play';}
+function setup(){tops=[mk(CX,CY+150,'#e63946',true)];const n=Math.min(4,round);for(let i=0;i<n;i++){const a=-Math.PI/2+(i-(n-1)/2)*0.9;tops.push(mk(CX+Math.cos(a)*150,CY+Math.sin(a)*150,['#3a86ff','#2a9d8f','#ffbe0b','#8338ec'][i],false));}tgt=null;}
+cv.addEventListener('pointerdown',e=>{tgt=K.pos(e);});cv.addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='mouse')tgt=K.pos(e);});
+function update(dt){const me=tops[0];let kx=0,ky=0;if(K.down('ArrowLeft','KeyA'))kx--;if(K.down('ArrowRight','KeyD'))kx++;if(K.down('ArrowUp','KeyW'))ky--;if(K.down('ArrowDown','KeyS'))ky++;
+  tops.forEach((o,i)=>{if(o.out)return;let ax=0,ay=0;if(o.me){if(kx||ky){ax=kx*500;ay=ky*500;}else if(tgt){const dx=tgt.x-o.x,dy=tgt.y-o.y,d=Math.hypot(dx,dy)||1;ax=dx/d*Math.min(500,d*8);ay=dy/d*Math.min(500,d*8);}}else{const dx=me.x-o.x,dy=me.y-o.y,d=Math.hypot(dx,dy)||1;const cdx=CX-o.x,cdy=CY-o.y,cd=Math.hypot(cdx,cdy)||1;const k=cd>R*0.7?1:0;ax=(dx/d*(1-k)+cdx/cd*k)*(260+round*25);ay=(dy/d*(1-k)+cdy/cd*k)*(260+round*25);}
+    o.vx+=ax*dt;o.vy+=ay*dt;o.vx*=1-1.6*dt;o.vy*=1-1.6*dt;o.x+=o.vx*dt;o.y+=o.vy*dt;o.a+=dt*(10+o.spin*20);o.spin=Math.max(0,o.spin-dt*(o.me?0.035:0.03));if(Math.hypot(o.x-CX,o.y-CY)>R){o.out=true;K.tone(o.me?160:700,.2,'sawtooth',.1);if(!o.me){score+=10;K.burst(o.x,o.y,14,[o.c],180,.5,5);}}});
+  for(let i=0;i<tops.length;i++)for(let j=i+1;j<tops.length;j++){const a=tops[i],b=tops[j];if(a.out||b.out)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);if(d<a.r+b.r&&d>0){const nx=dx/d,ny=dy/d;const rel=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny;if(rel>0){const imp=rel*1.3;a.vx-=imp*nx;a.vy-=imp*ny;b.vx+=imp*nx;b.vy+=imp*ny;}const ov=(a.r+b.r-d)/2;a.x-=nx*ov;a.y-=ny*ov;b.x+=nx*ov;b.y+=ny*ov;K.tone(900+Math.random()*300,.03,'square',.05);}}
+  if(me.out||me.spin<=0){state='over';K.sfx('lose');const r=K.best('peonzas',score);setTimeout(()=>K.menu({big:'🌀',title:score+' puntos',text:'Llegaste a la ronda '+round+'. Embiste de lado y deja que las rivales se acerquen al borde. '+(r.record?'¡Récord!':'Récord: '+r.best),btn:'↻ Otra ronda',onPlay:reset}),600);}
+  else if(tops.slice(1).every(o=>o.out)){score+=Math.round(me.spin*20);round++;K.sfx('win');setup();}}
+function draw(){K.base();ctx.fillStyle='#ccd5ae';ctx.fillRect(0,0,600,860);ctx.fillStyle='#9c6644';ctx.beginPath();ctx.arc(CX,CY,R+20,0,7);ctx.fill();const g=ctx.createRadialGradient(CX,CY,20,CX,CY,R);g.addColorStop(0,'#e9c46a');g.addColorStop(1,'#d4a373');ctx.fillStyle=g;ctx.beginPath();ctx.arc(CX,CY,R,0,7);ctx.fill();for(let r=40;r<R;r+=36){ctx.strokeStyle='rgba(127,85,57,.25)';ctx.lineWidth=2;ctx.beginPath();ctx.arc(CX+3,CY-2,r,0,7);ctx.stroke();}if(!tops)return;
+  tops.forEach(o=>{if(o.out)return;ctx.fillStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.ellipse(o.x+4,o.y+8,o.r,o.r*.6,0,0,7);ctx.fill();ctx.save();ctx.translate(o.x,o.y);ctx.rotate(o.a);for(let k=0;k<6;k++){ctx.fillStyle=k%2?o.c:'#fff';ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,o.r,k*Math.PI/3,(k+1)*Math.PI/3);ctx.fill();}ctx.fillStyle='#5e3b1f';ctx.beginPath();ctx.arc(0,0,6,0,7);ctx.fill();ctx.restore();if(o.me){ctx.strokeStyle='#fff';ctx.lineWidth=3;ctx.beginPath();ctx.arc(o.x,o.y,o.r+6,0,7);ctx.stroke();}});
+  const me=tops[0];ctx.fillStyle='rgba(0,0,0,.3)';K.rr(ctx,100,120,400,22,8);ctx.fill();ctx.fillStyle='#e63946';ctx.fillRect(104,124,392*me.spin,14);K.text(ctx,'Giro de tu peonza',300,102,16,'#3d2314');K.text(ctx,score+' pts · ronda '+round,300,50,28,'#3d2314');K.text(ctx,'Toca o arrastra para mover tu peonza (roja)',300,800,18,'#3d2314');K.drawParts(ctx);}
+K.loop(dt=>{t+=dt;if(state==='play'&&K.playing)update(dt);K.stepParts(dt,300);draw();});
+K.menu({big:'🌀',title:'Peonzas',text:'Tu peonza es la roja. Toca o arrastra hacia donde quieras que vaya (o usa las flechas) y embiste a las demás para sacarlas del círculo de madera. Si se te acaba el giro o te sacan a ti, pierdes.',onPlay:reset,hint:'Arrastra tu peonza'});
+window.__g={get state(){return state;},get tops(){return tops;},get score(){return score;}};
+})();

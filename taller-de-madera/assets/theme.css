@@ -1,0 +1,44 @@
+
+.madera{background:#c8915a;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .25' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .27 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='400' height='200' filter='url(%23w)'/%3E%3C/svg%3E"),linear-gradient(180deg,#d9a56e,#b97a45);background-size:400px 200px,auto;color:#3b220f;font-family:"Baloo 2",Nunito,sans-serif}
+.madera h1,.madera h2,.madera h3,.madera .brand,.madera .tile b,.madera .play,.madera .ov-box h2,.madera .gtitle h1{font-family:"Titan One","Baloo 2",sans-serif;font-weight:400;letter-spacing:.01em}
+.madera a{color:#8a3b12}
+.madera .bar{background:#5a3416;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .25' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .27 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='400' height='200' filter='url(%23w)'/%3E%3C/svg%3E");box-shadow:0 4px 0 #3b220f,0 10px 20px rgba(0,0,0,.3);border-bottom:0}
+.madera .brand{color:#ffe2b8;font-size:1.6rem;text-shadow:0 2px 0 #2b1607}.madera .brand span{background:none;color:#ffb347;-webkit-text-fill-color:#ffb347}
+.madera .ib{background:#f3d2a2;color:#3b220f;border:0;border-radius:10px;box-shadow:inset 0 -4px 0 #c48a4f,0 3px 6px rgba(0,0,0,.25)}
+.madera .search{background:#fff4e2;border:0;border-radius:14px;box-shadow:inset 0 3px 6px rgba(90,52,22,.25),0 0 0 6px #8b5a2b,0 0 0 9px #5a3416}
+.madera .search input{color:#3b220f;font-family:"Baloo 2",sans-serif;font-weight:600}.madera .search input::placeholder{color:#8b5a2b;opacity:1}
+.madera .phero h1{color:#fff1d6;font-size:clamp(2.6rem,8vw,5rem);text-shadow:0 2px 0 #b97a45,0 4px 0 #8b5a2b,0 6px 0 #6b3f1d,0 8px 0 #4a2a10,0 14px 18px rgba(0,0,0,.35);animation:tallar 5s ease-in-out infinite}
+@keyframes tallar{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1deg) translateY(-4px)}}
+.madera .phero h1 .wd{display:inline-block;color:#ffd166;background:#2a9d8f;padding:0 .35em;border-radius:14px;box-shadow:inset 0 -8px 0 rgba(0,0,0,.18),0 8px 0 #1d6f65,0 14px 20px rgba(0,0,0,.3);transform:rotate(-2deg)}
+.madera .phero p{color:#3b220f;font-size:1.15rem;max-width:720px;background:rgba(255,241,214,.85);display:inline-block;padding:.7rem 1rem;border-radius:12px;box-shadow:0 4px 0 #8b5a2b}
+.madera .phero .tag{display:inline-block;margin-top:.6rem;background:#e63946;color:#fff;padding:.3rem .9rem;border-radius:999px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.2),0 4px 0 #9b1d27;font-family:"Titan One",sans-serif;font-size:1.05rem;animation:peon 3s ease-in-out infinite}
+@keyframes peon{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.madera .chip{background:#f3d2a2;color:#3b220f;border:0;border-radius:10px;font:700 1rem "Baloo 2",sans-serif;box-shadow:inset 0 -4px 0 #c48a4f,0 3px 0 #6b3f1d}
+.madera .chip.on{background:#2a9d8f;color:#fff;box-shadow:inset 0 -4px 0 #1d6f65,0 3px 0 #134e47;transform:translateY(-2px)}
+.madera .more h2,.madera .card h2{color:#fff1d6;text-shadow:0 3px 0 #6b3f1d;font-size:2rem}.madera .more h2 small{color:#4a2a10;text-shadow:none}
+.madera .grid.big{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.3rem 1.1rem}
+.madera .tile{position:relative;background:#f6dcb4;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .25' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .27 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='400' height='200' filter='url(%23w)'/%3E%3C/svg%3E");background-size:400px 200px;color:#3b220f;border:0;border-radius:16px;padding:10px 10px 8px;box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -6px 0 rgba(107,63,29,.35),0 6px 0 #6b3f1d,0 14px 22px rgba(0,0,0,.3);transition:transform .2s,box-shadow .2s}
+.madera .tile::before,.madera .tile::after{content:"";position:absolute;top:8px;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e9ecef,#6c757d);box-shadow:0 1px 1px rgba(0,0,0,.4);z-index:2}.madera .tile::before{left:8px}.madera .tile::after{right:8px}
+.madera .tile:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -6px 0 rgba(107,63,29,.35),0 12px 0 #6b3f1d,0 22px 30px rgba(0,0,0,.35)}
+.madera .tile img{border-radius:10px;box-shadow:0 0 0 4px #8b5a2b}
+.madera .tile .tt{background:transparent;padding:.5rem .1rem .2rem}
+.madera .tile b{color:#3b220f;font-size:1.15rem}.madera .tile small,.madera .tile p{color:#6b3f1d;font-weight:600}
+.madera .tile .bdg{background:#ffd166;color:#3b220f;border-radius:8px;box-shadow:0 3px 0 #c9971c}
+.madera .card{background:#fff1d6;color:#3b220f;border:0;border-radius:16px;box-shadow:0 0 0 8px #8b5a2b,0 0 0 11px #5a3416,0 16px 30px rgba(0,0,0,.3)}
+.madera .card h2{color:#8a3b12;text-shadow:none}
+.madera details summary{color:#8a3b12}
+.madera .play{background:#e63946;color:#fff;border:0;border-radius:16px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.2),0 6px 0 #9b1d27,0 12px 20px rgba(0,0,0,.3);font-size:1.4rem}
+.madera .play:hover{transform:translateY(-2px)}
+.madera .btn2{background:#f3d2a2;color:#3b220f;border:0;box-shadow:inset 0 -3px 0 #c48a4f}.madera .btn2.on{background:#ffd166}
+.madera #stage{border-radius:18px;box-shadow:0 0 0 10px #8b5a2b,0 0 0 14px #5a3416,0 22px 40px rgba(0,0,0,.4)}
+.madera .gtitle h1{background:none;color:#fff1d6;-webkit-text-fill-color:#fff1d6;text-shadow:0 2px 0 #8b5a2b,0 4px 0 #6b3f1d,0 6px 0 #4a2a10;font-size:clamp(2rem,6vw,3.2rem)}
+.madera .gtitle p{color:#3b220f}
+.madera #ov{background:rgba(74,42,16,.55);backdrop-filter:blur(2px)}
+.madera .ov-box{background:#fff1d6;color:#3b220f;padding:1.1rem 1.3rem;border:0;border-radius:18px;box-shadow:0 0 0 8px #8b5a2b,0 0 0 11px #5a3416,0 24px 40px rgba(0,0,0,.4)}
+.madera .ov-box h2{background:none;color:#8a3b12;-webkit-text-fill-color:#8a3b12;font-size:2.2rem}
+.madera kbd{background:#f3d2a2;color:#3b220f;border:0;box-shadow:inset 0 -2px 0 #c48a4f}
+.madera footer{background:#5a3416;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .25' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .27 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='400' height='200' filter='url(%23w)'/%3E%3C/svg%3E");color:#ffe2b8;border-top:0}.madera footer a{color:#ffd166}
+.madera .bgfx i{opacity:.3;filter:drop-shadow(0 4px 3px rgba(0,0,0,.3))}
+.madera .info .card p,.madera .card li{color:#3b220f}
+.madera .feat{color:#fff;border-radius:18px;box-shadow:0 0 0 9px #8b5a2b,0 0 0 13px #5a3416,0 26px 40px rgba(0,0,0,.35)}.madera .feat .fx{background:linear-gradient(0deg,rgba(59,34,15,.92) 50%,transparent)}.madera .feat h2{color:#ffd166;text-shadow:0 3px 0 #4a2a10}.madera .feat p{color:#fff1d6;opacity:1;font-weight:600}.madera .feat .bdg{background:#2a9d8f;color:#fff}
+@media(max-width:640px){.madera .ov-box{display:flex;flex-direction:column;align-items:center;padding:.7rem .9rem}.madera .ov-box .ov-big{order:0;font-size:2.2rem;line-height:1}.madera .ov-box h2{order:1;font-size:1.6rem;margin:.1rem 0}.madera .ov-box .ov-btns{order:2;margin:.3rem 0}.madera .ov-box p{order:3;font-size:.88rem;line-height:1.3;margin:.25rem 0}.madera .ov-box .hint{order:4}.madera .grid.big{grid-template-columns:repeat(2,1fr);gap:1.2rem .8rem}.madera .tile{padding:7px 7px 5px}.madera .tile b{font-size:.98rem}.madera .tile small{font-size:.8rem}.madera .phero p{font-size:1rem}}
