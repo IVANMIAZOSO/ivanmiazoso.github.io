@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de IVA: añadir o quitar el IVA (21 %, 10 %, 4 %)</title>
+<meta name="description" content="Calcula el IVA gratis: añade o quita el 21 %, 10 % o 4 % a cualquier precio y obtén base imponible, cuota y total. Con varias líneas, retención de IRPF y recargo de equivalencia.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/calculadora-iva/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de IVA: añadir o quitar el IVA (21 %, 10 %, 4 %)">
+<meta property="og:description" content="Calcula el IVA gratis: añade o quita el 21 %, 10 % o 4 % a cualquier precio y obtén base imponible, cuota y total. Con varias líneas, retención de IRPF y recargo de equivalencia.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/calculadora-iva/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/calculadora-iva/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f9d76">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de IVA", "url": "https://ivanmiazoso.github.io/calculadora-iva/", "description": "Calcula el IVA gratis: añade o quita el 21 %, 10 % o 4 % a cualquier precio y obtén base imponible, cuota y total. Con varias líneas, retención de IRPF y recargo de equivalencia.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué tipos de IVA hay en España?", "acceptedAnswer": {"@type": "Answer", "text": "Tres: el general del 21 %, el reducido del 10 % y el superreducido del 4 %. Algunas operaciones están exentas (0 %). En Canarias no se aplica el IVA sino el IGIC, y en Ceuta y Melilla el IPSI, que tienen tipos propios."}}, {"@type": "Question", "name": "¿Cómo se añade el IVA a un precio?", "acceptedAnswer": {"@type": "Answer", "text": "Se multiplica la base por (1 + tipo/100). Por ejemplo, 100 € + 21 % de IVA = 100 × 1,21 = 121 €."}}, {"@type": "Question", "name": "¿Cómo se quita el IVA de un precio que ya lo incluye?", "acceptedAnswer": {"@type": "Answer", "text": "Se divide el total entre (1 + tipo/100); no vale restar el porcentaje. Por ejemplo, 121 € con IVA del 21 % → 121 / 1,21 = 100 € de base y 21 € de IVA."}}, {"@type": "Question", "name": "¿Qué es la retención de IRPF en una factura?", "acceptedAnswer": {"@type": "Answer", "text": "Los profesionales que facturan a empresas o autónomos suelen aplicar una retención a cuenta del IRPF sobre la base imponible (normalmente el 15 %, o el 7 % al empezar la actividad, en el año de inicio y los dos siguientes). Se resta del total a pagar. Consulta tu caso con la Agencia Tributaria o tu gestoría."}}, {"@type": "Question", "name": "¿Qué es el recargo de equivalencia?", "acceptedAnswer": {"@type": "Answer", "text": "Un recargo que se suma al IVA en las compras de comerciantes minoristas acogidos a ese régimen: 5,2 % con IVA del 21 %, 1,4 % con el 10 % y 0,5 % con el 4 %. Se calcula sobre la base imponible."}}, {"@type": "Question", "name": "¿Se guardan mis datos?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo se calcula en tu navegador; no enviamos ni guardamos ninguna cifra."}}]}</script>
+<style>
+@font-face {
+  font-family: 'Share Tech Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/J7aHnp1uDWRBEqV98dVQztYldFcLowEF.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--link,var(--accent))}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:2px}
+.wrap{max-width:var(--max,980px);margin:0 auto;padding:0 1rem}
+.seo{display:grid;gap:1rem;margin:2.5rem auto 0}
+.seo-card,.faq{background:var(--card);color:var(--card-ink,var(--ink));border-radius:var(--r,18px);padding:1.3rem 1.4rem;border:var(--card-border,0);box-shadow:var(--card-shadow,0 6px 24px rgba(0,0,0,.08))}
+.seo h2,.more h2{font-family:var(--fd),sans-serif;font-weight:var(--fdw,700);margin:.1rem 0 .6rem;font-size:1.35rem;line-height:1.2}
+.faq details{border-top:1px solid var(--line,rgba(0,0,0,.1));padding:.7rem 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.5rem 0 0;color:var(--card-muted,var(--muted))}
+.more{margin:2rem auto 0}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.more-grid a{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--card-ink,var(--ink));background:var(--card);border-radius:14px;padding:.75rem .9rem;font-weight:700;border:var(--card-border,0);box-shadow:0 3px 12px rgba(0,0,0,.07);transition:transform .15s}
+.more-grid a:hover{transform:translateY(-3px)}
+.more-grid a span{font-size:1.5rem}
+.foot{color:var(--muted);font-size:.88rem;padding:2rem 1rem 2.5rem;margin-top:1.5rem;text-align:center}
+.foot a{color:inherit}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media print{.more,.foot,.seo,.noprint{display:none!important}body{background:#fff!important}}
+
+
+:root{--bg:#e9f5f2;--ink:#16302b;--muted:#5d726d;--card:#fff;--card-ink:#16302b;--accent:#0f9d76;--fd:'Space Grotesk';--fb:'Space Grotesk';--line:#cfe5df;--link:#0b7a5c}
+body{background:#e9f5f2;background-image:linear-gradient(135deg,rgba(15,157,118,.10) 25%,transparent 25%,transparent 50%,rgba(15,157,118,.10) 50%,rgba(15,157,118,.10) 75%,transparent 75%);background-size:28px 28px;animation:bgm 30s linear infinite;color:var(--ink);font-family:'Space Grotesk',sans-serif}
+@keyframes bgm{to{background-position:280px 0}}
+.top{background:#16302b;color:#fff}.topin{display:flex;justify-content:space-between;align-items:center;padding:.7rem 1rem;gap:.5rem}
+.logo{color:#fff;text-decoration:none;font-weight:700;font-size:1.35rem}.logo b{color:#5ef0bf}.pill{font-family:'Share Tech Mono',monospace;background:#5ef0bf;color:#16302b;padding:.2rem .7rem;border-radius:999px;font-weight:700}
+.hero{text-align:center;padding:1.8rem 1rem .6rem}.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);margin:.2rem 0;letter-spacing:-.02em}.hero h1 span{background:#ffd23f;padding:0 .25em;border-radius:8px;display:inline-block;transform:rotate(-2deg);box-shadow:0 4px 0 #16302b}.hero p{color:var(--muted);font-size:1.1rem;margin:.6rem auto;max-width:620px}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start;padding-bottom:2rem}.grid>*{min-width:0}
+.card{background:#fff;border-radius:18px;padding:1.2rem;box-shadow:0 3px 0 #16302b,0 14px 30px rgba(22,48,43,.12);border:2px solid #16302b}
+.seg{display:flex;gap:.4rem;flex-wrap:wrap;margin:.3rem 0 .8rem}.seg button{flex:1;min-width:0;border:2px solid #16302b;background:#fff;color:#16302b;border-radius:12px;padding:.65rem .4rem;font:700 1rem 'Space Grotesk',sans-serif;cursor:pointer;transition:transform .12s}
+.seg button small{display:block;font-weight:500;font-size:.72rem;color:var(--muted)}.seg button.on{background:#0f9d76;color:#fff;transform:translateY(-2px);box-shadow:0 3px 0 #16302b}.seg button.on small{color:#d7fff1}
+.rates button{flex:1 1 17%}.cust[hidden]{display:none}
+@media(max-width:520px){.rates button{flex:1 1 30%}}
+label{display:block;font-weight:600;margin:.5rem 0}label input,label select{display:block;width:100%;box-sizing:border-box;margin-top:.3rem;padding:.7rem .8rem;border:2px solid #16302b;border-radius:12px;font:600 1.1rem 'Share Tech Mono',monospace;background:#f7fffc;color:#16302b}
+label.big input{font-size:2rem;padding:.6rem .8rem}.lab{font-weight:600;margin-top:.6rem}
+details{margin-top:1rem;border-top:2px dashed var(--line);padding-top:.8rem}summary{cursor:pointer;font-weight:700;color:#0b7a5c}
+.lines{display:grid;gap:.5rem;margin:.7rem 0}.ln{display:grid;grid-template-columns:1.4fr 1fr .9fr auto;gap:.4rem;align-items:center}.ln input,.ln select{width:100%;box-sizing:border-box;padding:.55rem;border:2px solid #16302b;border-radius:10px;font:600 .95rem 'Share Tech Mono',monospace;min-width:0}.ln button{border:0;background:#ffe1e1;border-radius:8px;padding:.5rem .6rem;cursor:pointer}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;align-items:end}.chk{display:flex;gap:.5rem;align-items:center}.chk input{width:auto;display:inline}
+.sbtn{border:2px solid #16302b;background:#ffd23f;color:#16302b;border-radius:12px;padding:.55rem .9rem;font:700 .95rem 'Space Grotesk',sans-serif;cursor:pointer;box-shadow:0 3px 0 #16302b}.sbtn:active{transform:translateY(2px);box-shadow:0 1px 0 #16302b}
+.ticketWrap{position:sticky;top:1rem}
+.ticket{font-family:'Share Tech Mono',monospace;background:#fffef7;color:#222;padding:1.4rem 1.2rem 1.6rem;position:relative;box-shadow:0 18px 30px rgba(22,48,43,.18);animation:print .5s ease-out;--z:12px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/var(--z) 51% repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/var(--z) 51% repeat-x;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50% 100%/var(--z) 51% repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50% 0/var(--z) 51% repeat-x}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.ticket h3{text-align:center;margin:.2rem 0;font-size:1.2rem;letter-spacing:.1em}.ticket .c{text-align:center;color:#666;font-size:.85rem}.ticket hr{border:0;border-top:2px dashed #bbb;margin:.7rem 0}
+.tl{display:flex;justify-content:space-between;gap:.6rem;font-size:1rem;margin:.25rem 0}.tl span:last-child{white-space:nowrap}.tl.tot{font-size:1.6rem;font-weight:700;color:#0b7a5c;margin-top:.5rem}.tl.mut{color:#777;font-size:.9rem}
+.bar{height:34px;margin:.9rem auto 0;width:80%;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 4px,#222 4px 7px,transparent 7px 9px,#222 9px 10px,transparent 10px 13px)}
+.tbtns{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-top:1rem}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.ticketWrap{position:static}.ln{grid-template-columns:1fr 1fr}.ln select{grid-column:1}.row{grid-template-columns:1fr}}
+@media print{body *{visibility:hidden}.ticket,.ticket *{visibility:visible}.ticket{position:absolute;left:0;top:0;width:80mm;box-shadow:none}}
+
+</style>
+
+</head>
+<body class="themed custom t-calculadora-iva "><!--custom-design-->
+
+<header class="top"><div class="wrap topin"><a class="logo" href="./">🧾 Calcula<b>IVA</b></a><span class="pill">21 · 10 · 4 %</span></div></header>
+<section class="hero wrap"><h1>Calculadora de <span>IVA</span></h1><p>Añade o quita el IVA a cualquier precio y saca tu ticket con base, cuota y total. Gratis, sin registro.</p></section>
+<main class="wrap grid">
+ <section class="card form">
+  <div class="seg" id="mode"><button type="button" class="on" data-v="add">➕ Añadir IVA</button><button type="button" data-v="rem">➖ Quitar IVA</button></div>
+  <label class="big">Importe (€)<input id="amt" type="text" inputmode="decimal" value="100" autocomplete="off"></label>
+  <div class="lab">Tipo de IVA</div>
+  <div class="seg rates" id="rate"><button type="button" class="on" data-v="21">21 %<small>general</small></button><button type="button" data-v="10">10 %<small>reducido</small></button><button type="button" data-v="4">4 %<small>superreducido</small></button><button type="button" data-v="0">0 %<small>exento</small></button><button type="button" data-v="x">Otro</button></div>
+  <label class="cust" id="custL" hidden>Tipo personalizado (%)<input id="cust" type="text" inputmode="decimal" value="7"></label>
+  <details id="adv"><summary>🧮 Factura: varias líneas, IRPF y recargo</summary>
+   <div class="lines" id="lines"></div>
+   <button type="button" class="sbtn" id="addLine">＋ Añadir línea al ticket</button>
+   <div class="row"><label>Retención IRPF<select id="irpf"><option value="0">Sin retención</option><option value="15">15 %</option><option value="7">7 %</option><option value="19">19 %</option></select></label><label class="chk"><input type="checkbox" id="re"> Recargo de equivalencia</label></div>
+  </details>
+ </section>
+ <section class="ticketWrap"><div class="ticket" id="ticket"></div><div class="tbtns"><button type="button" class="sbtn" id="copy">📋 Copiar</button><button type="button" class="sbtn" id="print">🖨️ Imprimir</button><button type="button" class="sbtn" id="clear">↺ Reiniciar</button></div></section>
+</main>
+
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Calculadora de IVA online: añadir o quitar el IVA al instante</h2>
+<p>Con esta calculadora de IVA sabes en un segundo cuánto es un precio con IVA o sin IVA, con los tipos de España (21 %, 10 % y 4 %) o con el porcentaje que quieras. Escribe el importe, elige si quieres <b>añadir</b> o <b>quitar</b> el impuesto y verás la base imponible, la cuota de IVA y el total, como en un ticket.</p>
+<p>Si haces facturas, puedes sumar varias líneas con tipos distintos y aplicar la <b>retención de IRPF</b> o el <b>recargo de equivalencia</b>: la calculadora te da el desglose por tipo y el total a pagar. Los importes se redondean a céntimos en cada línea.</p>
+<p>Es una ayuda para hacer cuentas rápidas; para tus declaraciones y facturas oficiales comprueba siempre la normativa vigente o consulta a tu gestoría.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Qué tipos de IVA hay en España?</summary><p>Tres: el general del 21 %, el reducido del 10 % y el superreducido del 4 %. Algunas operaciones están exentas (0 %). En Canarias no se aplica el IVA sino el IGIC, y en Ceuta y Melilla el IPSI, que tienen tipos propios.</p></details><details><summary>¿Cómo se añade el IVA a un precio?</summary><p>Se multiplica la base por (1 + tipo/100). Por ejemplo, 100 € + 21 % de IVA = 100 × 1,21 = 121 €.</p></details><details><summary>¿Cómo se quita el IVA de un precio que ya lo incluye?</summary><p>Se divide el total entre (1 + tipo/100); no vale restar el porcentaje. Por ejemplo, 121 € con IVA del 21 % → 121 / 1,21 = 100 € de base y 21 € de IVA.</p></details><details><summary>¿Qué es la retención de IRPF en una factura?</summary><p>Los profesionales que facturan a empresas o autónomos suelen aplicar una retención a cuenta del IRPF sobre la base imponible (normalmente el 15 %, o el 7 % al empezar la actividad, en el año de inicio y los dos siguientes). Se resta del total a pagar. Consulta tu caso con la Agencia Tributaria o tu gestoría.</p></details><details><summary>¿Qué es el recargo de equivalencia?</summary><p>Un recargo que se suma al IVA en las compras de comerciantes minoristas acogidos a ese régimen: 5,2 % con IVA del 21 %, 1,4 % con el 10 % y 0,5 % con el 4 %. Se calcula sobre la base imponible.</p></details><details><summary>¿Se guardan mis datos?</summary><p>No. Todo se calcula en tu navegador; no enviamos ni guardamos ninguna cifra.</p></details></div></section>
+<nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/generador-facturas-gratis/"><span>🧾</span>Generador de facturas gratis</a><a href="https://ivanmiazoso.github.io/calculadora-cuota-autonomos/"><span>🧮</span>Cuota de autónomos 2026</a><a href="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/"><span>％</span>Calculadora de porcentajes</a><a href="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/"><span>🧾</span>Divide la cuenta</a></div></nav>
+<footer class="foot wrap">
+<p>Web gratuita. Todo funciona en tu navegador: no guardamos tus datos.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
