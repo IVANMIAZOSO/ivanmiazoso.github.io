@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruleta aleatoria online gratis: gira y decide (sorteos, nombres y más)</title>
+<meta name="description" content="Ruleta aleatoria gratis: escribe tus opciones o nombres, gira y deja que la suerte decida. Quitar ganador, plantillas, historial y enlace para compartir. Incluye cara o cruz, dados y número aleatorio.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/ruleta-aleatoria/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Ruleta aleatoria online gratis: gira y decide (sorteos, nombres y más)">
+<meta property="og:description" content="Ruleta aleatoria gratis: escribe tus opciones o nombres, gira y deja que la suerte decida. Quitar ganador, plantillas, historial y enlace para compartir. Incluye cara o cruz, dados y número aleatorio.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/ruleta-aleatoria/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/ruleta-aleatoria/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d7263d">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Ruleta aleatoria", "url": "https://ivanmiazoso.github.io/ruleta-aleatoria/", "description": "Ruleta aleatoria gratis: escribe tus opciones o nombres, gira y deja que la suerte decida. Quitar ganador, plantillas, historial y enlace para compartir. Incluye cara o cruz, dados y número aleatorio.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es realmente aleatoria?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cada giro usa el generador criptográfico de tu navegador (crypto.getRandomValues) para elegir el resultado, y después la ruleta se anima hasta caer en él. Todas las opciones tienen la misma probabilidad."}}, {"@type": "Question", "name": "¿Cuántas opciones puedo poner?", "acceptedAnswer": {"@type": "Answer", "text": "Entre 2 y 100, una por línea. Puedes repetir una opción para darle más peso (si escribes «Pizza» dos veces, tendrá el doble de probabilidad)."}}, {"@type": "Question", "name": "¿Puedo quitar al ganador para el siguiente giro?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: activa «Quitar lo que salga» y cada resultado se elimina de la lista, ideal para sorteos con varios premios o para decidir el orden de turnos."}}, {"@type": "Question", "name": "¿Cómo comparto mi ruleta?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa «Copiar enlace»: las opciones viajan dentro del enlace, así que quien lo abra verá exactamente la misma ruleta. No se guarda nada en ningún servidor."}}, {"@type": "Question", "name": "¿Sirve para sorteos en redes sociales?", "acceptedAnswer": {"@type": "Answer", "text": "Sirve como ruleta para elegir un nombre de forma transparente (puedes grabar la pantalla). No se conecta a ninguna red social ni lee comentarios."}}]}</script>
+<style>
+@font-face {
+  font-family: 'Alfa Slab One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/6NUQ8FmMKwSEKjnm5-4v-4Jh2dxhe-Wv.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alfa Slab One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/6NUQ8FmMKwSEKjnm5-4v-4Jh2dJhew.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/iJWKBXyIfDnIV7nPrXyi0A.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/iJWKBXyIfDnIV7nBrXw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--link,var(--accent))}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:2px}
+.wrap{max-width:var(--max,980px);margin:0 auto;padding:0 1rem}
+.seo{display:grid;gap:1rem;margin:2.5rem auto 0}
+.seo-card,.faq{background:var(--card);color:var(--card-ink,var(--ink));border-radius:var(--r,18px);padding:1.3rem 1.4rem;border:var(--card-border,0);box-shadow:var(--card-shadow,0 6px 24px rgba(0,0,0,.08))}
+.seo h2,.more h2{font-family:var(--fd),sans-serif;font-weight:var(--fdw,700);margin:.1rem 0 .6rem;font-size:1.35rem;line-height:1.2}
+.faq details{border-top:1px solid var(--line,rgba(0,0,0,.1));padding:.7rem 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.5rem 0 0;color:var(--card-muted,var(--muted))}
+.more{margin:2rem auto 0}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.more-grid a{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--card-ink,var(--ink));background:var(--card);border-radius:14px;padding:.75rem .9rem;font-weight:700;border:var(--card-border,0);box-shadow:0 3px 12px rgba(0,0,0,.07);transition:transform .15s}
+.more-grid a:hover{transform:translateY(-3px)}
+.more-grid a span{font-size:1.5rem}
+.foot{color:var(--muted);font-size:.88rem;padding:2rem 1rem 2.5rem;margin-top:1.5rem;text-align:center}
+.foot a{color:inherit}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media print{.more,.foot,.seo,.noprint{display:none!important}body{background:#fff!important}}
+
+
+:root{--red:#d7263d;--cream:#fff4e0;--gold:#f6b93b;--ink:#2a1a12;--navy:#1b2a4a;--teal:#1ba39c}
+body.t-ruleta-aleatoria{background:var(--cream) repeating-linear-gradient(90deg,transparent 0 46px,rgba(215,38,61,.07) 46px 92px);color:var(--ink);font-family:Rubik,system-ui,sans-serif}
+.marq{background:var(--red);color:#fff;position:relative;box-shadow:0 6px 0 var(--gold),0 12px 30px -10px rgba(0,0,0,.4)}
+.bulbs{display:flex;justify-content:space-between;padding:6px 10px 0}.bulbs i{width:10px;height:10px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 8px #ffd45a;animation:bl 1.2s var(--d) infinite}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:.25;box-shadow:none}}
+.mh{display:flex;align-items:center;justify-content:space-between;padding:.5rem 1rem .8rem}
+.logo{font:400 1.6rem "Alfa Slab One",serif;color:#fff;text-decoration:none;text-shadow:3px 3px 0 #7a0f1d}.logo span{color:var(--gold)}
+.tag{font:700 .9rem Rubik,sans-serif;background:var(--gold);color:var(--ink);padding:.35rem .8rem;border-radius:99px;transform:rotate(-3deg);box-shadow:2px 2px 0 #7a0f1d}
+.hero{text-align:center;padding:1.4rem 0 .4rem}.hero h1{font:400 clamp(2.2rem,7vw,3.8rem) "Alfa Slab One",serif;margin:0;color:var(--red);text-shadow:4px 4px 0 var(--gold),7px 7px 0 rgba(42,26,18,.15)}
+.lead{font-size:1.1rem;max-width:620px;margin:.4rem auto 0}
+.tabs{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin:1rem 0}
+.tab{border:3px solid var(--ink);background:#fff;font:700 1rem Rubik,sans-serif;padding:.55rem 1rem;border-radius:14px;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .12s}
+.tab:hover{transform:translateY(-2px)}.tab.on{background:var(--gold)}
+.pane{display:none}.pane.on{display:grid}
+#p-rul{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.4rem;align-items:start}
+.wheelbox{position:relative;max-width:560px;width:100%;margin:0 auto;aspect-ratio:1}
+#wh{width:100%;height:100%;display:block;filter:drop-shadow(0 14px 22px rgba(42,26,18,.35))}
+.ptr{position:absolute;top:-14px;left:50%;transform:translateX(-50%);font-size:3rem;color:var(--navy);z-index:2;text-shadow:0 3px 0 var(--gold);animation:ptr .9s ease-in-out infinite}
+@keyframes ptr{50%{transform:translateX(-50%) translateY(4px)}}
+.spinbtn{font:400 1.2rem "Alfa Slab One",serif;background:var(--red);color:#fff;border:4px solid #fff;border-radius:99px;padding:.8rem 1.4rem;cursor:pointer;box-shadow:0 0 0 4px var(--ink),0 8px 0 4px #7a0f1d;transition:transform .1s}
+.spinbtn:active{transform:translateY(4px);box-shadow:0 0 0 4px var(--ink),0 3px 0 4px #7a0f1d}
+.wheelbox .spinbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:26%;aspect-ratio:1;padding:0;font-size:clamp(.8rem,2.6vw,1.15rem);border-radius:50%}
+.wheelbox .spinbtn:active{transform:translate(-50%,-46%)}
+.spinbtn.sm{font-size:1.05rem}
+.spinbtn:disabled{filter:grayscale(.5);cursor:wait}
+.card{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:1.1rem 1.2rem;box-shadow:6px 6px 0 var(--ink)}
+.opts h2{font:400 1.4rem "Alfa Slab One",serif;margin:.1rem 0 .6rem;color:var(--navy)}.opts h2 small{font:600 .9rem Rubik,sans-serif;color:#8a6a55}
+.opts h3{margin:1rem 0 .4rem;font-size:1rem}
+textarea{width:100%;box-sizing:border-box;border:2px dashed #c9a27a;border-radius:12px;padding:.7rem;font:500 1rem/1.5 Rubik,sans-serif;background:#fffaf2;resize:vertical;color:var(--ink)}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.7rem}.row.c{justify-content:center}
+.chk{display:flex;align-items:center;gap:.35rem;font-weight:600}
+.b2{border:2px solid var(--ink);background:var(--cream);border-radius:10px;padding:.45rem .7rem;font:600 .9rem Rubik,sans-serif;cursor:pointer}
+.b2:hover{background:var(--gold)}
+.presets{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin-top:.8rem;font-size:.9rem}.presets button{border:0;background:var(--teal);color:#fff;border-radius:99px;padding:.35rem .7rem;font:600 .85rem Rubik,sans-serif;cursor:pointer}
+.presets button:hover{background:var(--navy)}
+.hist{margin:0;padding-left:1.4rem;max-height:150px;overflow:auto;font-size:.95rem}.hist li{padding:.1rem 0}.hist li:first-child{font-weight:700;color:var(--red)}
+.center{text-align:center;max-width:620px;margin:0 auto;width:100%;box-sizing:border-box}
+.res{font:400 1.6rem "Alfa Slab One",serif;color:var(--red);margin:.8rem 0 .2rem;min-height:2rem}.res.big{font-size:2rem;word-break:break-word}.small{color:#7a5a45}
+.coin{width:170px;height:170px;margin:1rem auto 1.4rem;position:relative;transform-style:preserve-3d;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.coin .f{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;font:400 1.5rem "Alfa Slab One",serif;backface-visibility:hidden;border:8px solid #c98a12;background:radial-gradient(circle at 35% 30%,#ffe9a8,#f6b93b 60%,#c98a12);color:#7a4a00;box-shadow:inset 0 0 0 6px rgba(255,255,255,.35)}
+.coin .t{transform:rotateY(180deg);background:radial-gradient(circle at 35% 30%,#f1f1f1,#c0c0c0 60%,#8a8a8a);border-color:#7a7a7a;color:#444}
+.dset{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;min-height:96px;margin:1rem 0}
+.die{width:84px;height:84px;background:#fff;border:3px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);padding:10px;box-sizing:border-box}
+.die b{width:14px;height:14px;border-radius:50%;background:var(--red);place-self:center;visibility:hidden}.die b.on{visibility:visible}
+.die.rol{animation:rol .6s ease-out}@keyframes rol{0%{transform:rotate(0) scale(.6)}60%{transform:rotate(380deg) scale(1.1)}100%{transform:rotate(360deg) scale(1)}}
+label input[type=number],label select{width:90px;margin-left:.3rem;padding:.4rem;border:2px solid var(--ink);border-radius:10px;font:600 1rem Rubik,sans-serif}
+.modal{position:fixed;inset:0;background:rgba(27,42,74,.55);display:grid;place-items:center;z-index:40;padding:1rem}.modal[hidden]{display:none}
+.mbox{background:var(--cream);border:4px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);padding:1.4rem 1.6rem;text-align:center;max-width:520px;width:100%;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.4) rotate(-6deg)}}
+.mt{font:700 1.1rem Rubik,sans-serif;color:var(--navy)}.mw{font:400 clamp(1.8rem,7vw,3rem) "Alfa Slab One",serif;color:var(--red);margin:.4rem 0 .8rem;word-break:break-word;text-shadow:3px 3px 0 var(--gold)}
+#conf{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:45}
+@media(max-width:820px){#p-rul{grid-template-columns:1fr}.logo{font-size:1.25rem}.tag{display:none}.bulbs i{width:7px;height:7px}}
+
+</style>
+
+</head>
+<body class="themed custom t-ruleta-aleatoria "><!--custom-design-->
+
+<header class="marq"><div class="bulbs" aria-hidden="true"><i style="--d:0.00s"></i><i style="--d:0.08s"></i><i style="--d:0.16s"></i><i style="--d:0.24s"></i><i style="--d:0.32s"></i><i style="--d:0.40s"></i><i style="--d:0.48s"></i><i style="--d:0.56s"></i><i style="--d:0.64s"></i><i style="--d:0.72s"></i><i style="--d:0.80s"></i><i style="--d:0.88s"></i><i style="--d:0.96s"></i><i style="--d:1.04s"></i><i style="--d:1.12s"></i><i style="--d:1.20s"></i><i style="--d:1.28s"></i><i style="--d:1.36s"></i><i style="--d:1.44s"></i><i style="--d:1.52s"></i><i style="--d:1.60s"></i><i style="--d:1.68s"></i><i style="--d:1.76s"></i><i style="--d:1.84s"></i><i style="--d:1.92s"></i><i style="--d:2.00s"></i><i style="--d:2.08s"></i><i style="--d:2.16s"></i></div><div class="wrap mh"><a class="logo" href="./">🎡 La <span>Ruleta</span></a><span class="tag">¡Pasen y giren!</span></div></header>
+<main class="wrap">
+<section class="hero"><h1>Ruleta aleatoria</h1><p class="lead">Escribe tus opciones, gira y que decida la suerte. Para sorteos, turnos, comidas o retos. Gratis y sin registro.</p></section>
+<nav class="tabs" role="tablist"><button class="tab on" data-t="rul">🎡 Ruleta</button><button class="tab" data-t="coin">🪙 Cara o cruz</button><button class="tab" data-t="dice">🎲 Dados</button><button class="tab" data-t="num">🔢 Número</button></nav>
+<section class="pane on" id="p-rul">
+ <div class="wheelbox"><div class="ptr" aria-hidden="true">▼</div><canvas id="wh" width="640" height="640" aria-label="Ruleta"></canvas><button id="spin" class="spinbtn">¡GIRAR!</button></div>
+ <div class="card opts">
+  <h2>Opciones <small id="cnt"></small></h2>
+  <textarea id="ta" rows="9" spellcheck="false" aria-label="Opciones, una por línea"></textarea>
+  <div class="row"><label class="chk"><input type="checkbox" id="rm"> Quitar lo que salga</label><button id="shuf" class="b2">🔀 Mezclar</button><button id="link" class="b2">🔗 Copiar enlace</button></div>
+  <div class="presets"><span>Plantillas:</span><button data-p="sino">Sí / No</button><button data-p="num">1 a 10</button><button data-p="comida">¿Qué cenamos?</button><button data-p="reto">Verdad o reto</button><button data-p="tareas">Tareas de casa</button></div>
+  <h3>Historial</h3><ol id="hist" class="hist"></ol>
+ </div>
+</section>
+<section class="pane" id="p-coin"><div class="card center"><div class="coin" id="coin"><div class="f h">CARA</div><div class="f t">CRUZ</div></div><button id="flip" class="spinbtn sm">Lanzar moneda</button><p class="res" id="coinr">&nbsp;</p><p class="small" id="coins">Cara 0 · Cruz 0</p></div></section>
+<section class="pane" id="p-dice"><div class="card center"><div class="dset" id="dset"></div><div class="row c"><label>Dados <select id="dn"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><button id="roll" class="spinbtn sm">Tirar dados</button></div><p class="res" id="dicer">&nbsp;</p></div></section>
+<section class="pane" id="p-num"><div class="card center"><div class="row c"><label>Desde <input id="n1" type="number" value="1"></label><label>Hasta <input id="n2" type="number" value="100"></label><label>Cuántos <input id="nk" type="number" value="1" min="1" max="50"></label><label class="chk"><input type="checkbox" id="nrep"> Sin repetir</label></div><button id="gen" class="spinbtn sm">Generar</button><p class="res big" id="numr">&nbsp;</p></div></section>
+<div class="modal" id="win" hidden><div class="mbox"><div class="mt">🎉 ¡Ha salido!</div><div class="mw" id="winv"></div><div class="row c"><button id="again" class="spinbtn sm">Girar otra vez</button><button id="close" class="b2">Cerrar</button></div></div></div>
+<canvas id="conf" aria-hidden="true"></canvas>
+</main>
+
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Ruleta aleatoria online gratis para sortear y decidir</h2>
+<p>Escribe las opciones (nombres, comidas, tareas, preguntas…), pulsa <b>Girar</b> y deja que la suerte decida. La ruleta es justa: el resultado se elige con el generador aleatorio criptográfico de tu navegador y todas las porciones tienen la misma probabilidad.</p>
+<p>Además tienes <b>cara o cruz</b>, <b>dados</b> de 1 a 6 unidades y un <b>número aleatorio</b> entre los límites que quieras. Todo funciona sin registro, en el móvil y en el ordenador, y puedes compartir tu ruleta con un enlace.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Es realmente aleatoria?</summary><p>Sí. Cada giro usa el generador criptográfico de tu navegador (crypto.getRandomValues) para elegir el resultado, y después la ruleta se anima hasta caer en él. Todas las opciones tienen la misma probabilidad.</p></details><details><summary>¿Cuántas opciones puedo poner?</summary><p>Entre 2 y 100, una por línea. Puedes repetir una opción para darle más peso (si escribes «Pizza» dos veces, tendrá el doble de probabilidad).</p></details><details><summary>¿Puedo quitar al ganador para el siguiente giro?</summary><p>Sí: activa «Quitar lo que salga» y cada resultado se elimina de la lista, ideal para sorteos con varios premios o para decidir el orden de turnos.</p></details><details><summary>¿Cómo comparto mi ruleta?</summary><p>Pulsa «Copiar enlace»: las opciones viajan dentro del enlace, así que quien lo abra verá exactamente la misma ruleta. No se guarda nada en ningún servidor.</p></details><details><summary>¿Sirve para sorteos en redes sociales?</summary><p>Sirve como ruleta para elegir un nombre de forma transparente (puedes grabar la pantalla). No se conecta a ninguna red social ni lee comentarios.</p></details></div></section>
+<nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/ruleta-de-menus/"><span>🍽️</span>Ruleta de menús</a><a href="https://ivanmiazoso.github.io/generador-de-equipos/"><span>⚽</span>Generador de equipos</a><a href="https://ivanmiazoso.github.io/amigo-invisible/"><span>🎁</span>Amigo invisible online</a><a href="https://ivanmiazoso.github.io/generador-cartones-bingo/"><span>🎱</span>Cartones de bingo + bombo</a></div></nav>
+<footer class="foot wrap">
+<p>Herramienta gratuita. Los giros se calculan en tu navegador con un generador aleatorio criptográfico; no guardamos tus opciones.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

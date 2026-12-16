@@ -1,0 +1,40 @@
+// Bombas en el Laberinto — pon bombas, rompe muros y elimina a los 3 bots. Código propio.
+(function(){"use strict";
+var K=window.K,cv=document.getElementById('c'),ctx=K.fit(cv,780,660);
+var W=13,H=11,S=60,G,pl,bombs,fl,pw,state='menu',t=0,wins=0,rnd=0;
+var COL=['#22e4ff','#ff3d6e','#ffd23f','#3dff8b'];
+function reset(){ wins=K.load('bl-w',0); newRound(); }
+function newRound(){ rnd++; G=[]; for(var y=0;y<H;y++){ G.push([]); for(var x=0;x<W;x++){ var v=0; if(x===0||y===0||x===W-1||y===H-1||(x%2===0&&y%2===0)) v=1; else if(Math.random()<0.62) v=2; G[y].push(v); } } var st=[[1,1],[W-2,H-2],[W-2,1],[1,H-2]]; st.forEach(function(s){ [[0,0],[1,0],[-1,0],[0,1],[0,-1],[2,0],[-2,0],[0,2],[0,-2]].forEach(function(d){ var x=s[0]+d[0],y=s[1]+d[1]; if(x>0&&y>0&&x<W-1&&y<H-1&&G[y][x]===2) G[y][x]=0; }); });
+  pl=st.map(function(s,i){ return {x:s[0],y:s[1],px:s[0],py:s[1],mv:0,bot:i>0,alive:true,max:1,range:2,spd:4.2,c:COL[i],think:0,path:null}; }); bombs=[]; fl=[]; pw=[]; state='play'; }
+function at(x,y){ return bombs.find(function(b){ return b.x===x&&b.y===y; }); }
+function free(x,y){ return G[y]&&G[y][x]===0&&!at(x,y); }
+function place(p){ if(!p.alive||at(p.x,p.y)) return; if(bombs.filter(function(b){ return b.o===p; }).length>=p.max) return; bombs.push({x:p.x,y:p.y,t:2.4,o:p,r:p.range}); K.tone(200,0.06,'square',0.08); }
+function explode(b){ bombs.splice(bombs.indexOf(b),1); K.sfx('boom'); K.shake(6,0.25); var cells=[[b.x,b.y]]; [[1,0],[-1,0],[0,1],[0,-1]].forEach(function(d){ for(var k=1;k<=b.r;k++){ var x=b.x+d[0]*k,y=b.y+d[1]*k; if(G[y][x]===1) break; cells.push([x,y]); if(G[y][x]===2){ G[y][x]=0; if(Math.random()<0.3) pw.push({x:x,y:y,k:['💣','🔥','👟'][K.ri(0,2)]}); break; } var ob=at(x,y); if(ob){ ob.t=Math.min(ob.t,0.05); break; } } }); cells.forEach(function(c){ fl.push({x:c[0],y:c[1],t:0.5}); }); }
+function danger(x,y,extra){ var list=bombs.concat(extra||[]); for(var i=0;i<list.length;i++){ var b=list[i]; if(b.x===x&&b.y===y) return true; if(b.x===x||b.y===y){ var dx=Math.sign(x-b.x),dy=Math.sign(y-b.y),n=Math.abs(x-b.x)+Math.abs(y-b.y); if(n<=b.r){ var ok=true; for(var k=1;k<n;k++){ if(G[b.y+dy*k][b.x+dx*k]!==0){ ok=false; break; } } if(ok) return true; } } } return fl.some(function(f){ return f.x===x&&f.y===y; }); }
+function bfs(p,goal,extra){ var q=[[p.x,p.y,null]],seen={}; seen[p.x+','+p.y]=1; while(q.length){ var c=q.shift(); if(goal(c[0],c[1])&&c[2]) return c[2]; [[1,0],[-1,0],[0,1],[0,-1]].forEach(function(d){ var x=c[0]+d[0],y=c[1]+d[1],k=x+','+y; if(seen[k]||!free(x,y)||fl.some(function(f){ return f.x===x&&f.y===y; })) return; seen[k]=1; q.push([x,y,c[2]||[x,y]]); }); } return null; }
+function botThink(p){ if(danger(p.x,p.y)){ var s=bfs(p,function(x,y){ return !danger(x,y); }); return s; } var enemyNear=pl.some(function(o){ return o!==p&&o.alive&&(Math.abs(o.x-p.x)+Math.abs(o.y-p.y))<=2&&(o.x===p.x||o.y===p.y); }),wallNear=[[1,0],[-1,0],[0,1],[0,-1]].some(function(d){ return G[p.y+d[1]][p.x+d[0]]===2; });
+  if((enemyNear||wallNear)&&Math.random()<0.7){ var fake={x:p.x,y:p.y,r:p.range}; var esc=bfs(p,function(x,y){ return !danger(x,y,[fake]); }); if(esc){ place(p); return esc; } }
+  var pu=bfs(p,function(x,y){ return pw.some(function(q){ return q.x===x&&q.y===y; })&&!danger(x,y); }); if(pu&&Math.random()<0.6) return pu;
+  var tg=bfs(p,function(x,y){ return !danger(x,y)&&([[1,0],[-1,0],[0,1],[0,-1]].some(function(d){ return G[y+d[1]]&&G[y+d[1]][x+d[0]]===2; })||pl.some(function(o){ return o!==p&&o.alive&&Math.abs(o.x-x)+Math.abs(o.y-y)<=1; })); }); if(tg&&!danger(tg[0],tg[1])) return tg; return null; }
+K.on('Space',function(){ if(K.playing&&state==='play') place(pl[0]); }); K.on('KeyX',function(){ if(K.playing&&state==='play') place(pl[0]); });
+K.pad([{l:'◀',k:'ArrowLeft'},{l:'▲',k:'ArrowUp'},{l:'▼',k:'ArrowDown'},{l:'▶',k:'ArrowRight'},{l:'💣',k:'Space',pos:'r'}]);
+var sw=null; K.swipe(document.getElementById('stage'),function(d){ sw=d; setTimeout(function(){ sw=null; },180); });
+function step(dt){ pl.forEach(function(p){ if(!p.alive) return; if(p.mv>0){ p.mv-=dt*p.spd; if(p.mv<=0){ p.mv=0; p.px=p.x; p.py=p.y; } else return; }
+    var dx=0,dy=0; if(!p.bot){ if(K.down('ArrowLeft','KeyA')||sw==='left') dx=-1; else if(K.down('ArrowRight','KeyD')||sw==='right') dx=1; else if(K.down('ArrowUp','KeyW')||sw==='up') dy=-1; else if(K.down('ArrowDown','KeyS')||sw==='down') dy=1; }
+    else { p.think-=dt; if(p.think<=0){ p.think=0.05; var s=botThink(p); if(s){ dx=s[0]-p.x; dy=s[1]-p.y; } } }
+    if((dx||dy)&&free(p.x+dx,p.y+dy)){ p.px=p.x; p.py=p.y; p.x+=dx; p.y+=dy; p.mv=1; var k=pw.findIndex(function(q){ return q.x===p.x&&q.y===p.y; }); if(k>=0){ var q=pw.splice(k,1)[0]; if(q.k==='💣') p.max++; else if(q.k==='🔥') p.range++; else p.spd=Math.min(7,p.spd+0.8); if(!p.bot) K.sfx('power'); } } });
+  bombs.slice().forEach(function(b){ b.t-=dt; if(b.t<=0&&bombs.indexOf(b)>=0) explode(b); }); fl.forEach(function(f){ f.t-=dt; }); fl=fl.filter(function(f){ return f.t>0; });
+  pl.forEach(function(p){ if(p.alive&&fl.some(function(f){ return f.x===p.x&&f.y===p.y; })){ p.alive=false; K.burst(p.x*S+S/2,p.y*S+S/2,40,p.c,260,0.8,6); if(!p.bot) K.sfx('lose'); } });
+  var alive=pl.filter(function(p){ return p.alive; }); if(!pl[0].alive||alive.length<=1){ state='over'; var won=pl[0].alive; if(won){ wins++; K.save('bl-w',wins); K.sfx('win'); } setTimeout(function(){ K.menu({big:'💣',title:won?'¡Eres el último en pie!':'¡Has explotado!',text:'Rondas ganadas en total: <b>'+wins+'</b>',btn:'↻ Otra ronda',onPlay:newRound}); },900); } }
+function draw(dt){ K.base(); ctx.fillStyle='#1f6b3a'; ctx.fillRect(0,0,780,660); if(!G) return; ctx.save(); K.applyShake(ctx,dt);
+  for(var y=0;y<H;y++) for(var x=0;x<W;x++){ var v=G[y][x],X=x*S,Y=y*S; if(v===0){ ctx.fillStyle=(x+y)%2?'#3a9d4f':'#43a857'; ctx.fillRect(X,Y,S,S); } else if(v===1){ ctx.fillStyle='#5a5a6e'; ctx.fillRect(X,Y,S,S); ctx.fillStyle='#7a7a90'; ctx.fillRect(X+4,Y+4,S-8,S-14); } else { ctx.fillStyle='#b8733a'; ctx.fillRect(X+1,Y+1,S-2,S-2); ctx.strokeStyle='#8a4f22'; ctx.lineWidth=3; ctx.strokeRect(X+5,Y+5,S-10,S-10); ctx.beginPath(); ctx.moveTo(X+5,Y+S/2); ctx.lineTo(X+S-5,Y+S/2); ctx.moveTo(X+S/2,Y+5); ctx.lineTo(X+S/2,Y+S/2); ctx.stroke(); } }
+  ctx.font='34px serif'; ctx.textAlign='center'; ctx.textBaseline='middle'; pw.forEach(function(q){ ctx.fillText(q.k,q.x*S+S/2,q.y*S+S/2+Math.sin(t*5)*3); });
+  bombs.forEach(function(b){ var s=1+Math.sin(t*12)*0.08; ctx.fillStyle='#111'; ctx.beginPath(); ctx.arc(b.x*S+S/2,b.y*S+S/2+3,S*0.32*s,0,7); ctx.fill(); ctx.fillStyle=Math.floor(t*10)%2?'#ffd23f':'#ff3d3d'; ctx.beginPath(); ctx.arc(b.x*S+S/2+10,b.y*S+S/2-16,5,0,7); ctx.fill(); });
+  fl.forEach(function(f){ ctx.fillStyle='rgba(255,'+Math.round(120+f.t*200)+',0,'+(0.5+f.t)+')'; ctx.fillRect(f.x*S+4,f.y*S+4,S-8,S-8); ctx.fillStyle='rgba(255,255,200,'+f.t+')'; ctx.fillRect(f.x*S+16,f.y*S+16,S-32,S-32); });
+  pl.forEach(function(p,i){ if(!p.alive) return; var k=1-p.mv,x=(p.px+(p.x-p.px)*k)*S+S/2,y=(p.py+(p.y-p.py)*k)*S+S/2; ctx.fillStyle='rgba(0,0,0,.3)'; ctx.beginPath(); ctx.ellipse(x,y+20,18,6,0,0,7); ctx.fill(); ctx.fillStyle=p.c; ctx.beginPath(); ctx.arc(x,y,20,0,7); ctx.fill(); ctx.fillStyle='#fff'; ctx.beginPath(); ctx.arc(x-7,y-4,6,0,7); ctx.arc(x+7,y-4,6,0,7); ctx.fill(); ctx.fillStyle='#111'; ctx.beginPath(); ctx.arc(x-6,y-3,3,0,7); ctx.arc(x+8,y-3,3,0,7); ctx.fill(); if(i===0) K.text(ctx,'TÚ',x,y-32,14,'#fff'); });
+  K.drawParts(ctx); ctx.restore(); }
+K.loop(function(dt){ t+=dt; if(state==='play'&&K.playing) step(Math.min(dt,0.05)); K.stepParts(dt,0); draw(dt); });
+newRound(); state='menu';
+K.menu({big:'💣',title:'Bombas en el Laberinto',text:'Coloca bombas para romper los muros de madera y alcanzar a los 3 bots con las explosiones en cruz. ¡No te quedes en la línea de fuego! Mejoras: 💣 más bombas, 🔥 más alcance, 👟 más velocidad. Gana el último que quede en pie.',onPlay:newRound,hint:'Flechas/WASD mover · Espacio o X bomba · en el móvil botones o deslizar'});
+window.__g={get state(){return state;},get players(){return pl;},get G(){return G;}};
+})();

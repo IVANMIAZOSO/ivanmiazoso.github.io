@@ -1,0 +1,29 @@
+// Une los Colores — une cada par de puntos del mismo color sin cruzar caminos y llena el tablero. Niveles generados siempre resolubles. Código propio.
+(function(){"use strict";
+var K=window.K,cv=document.getElementById('c'),ctx=K.fit(cv,600,780);
+var N,ends,sol,paths,cur=null,lvl,state='menu',t=0,X0,Y0,S,COLS=['#ff3d3d','#2a6bff','#3dff8b','#ffd23f','#ff8a1f','#b45cff','#2ee6d6','#ff6ad5','#a0ff3d','#8a5a2b','#ffffff','#5c5c8a'];
+function hamilton(n){ var p=[]; for(var y=0;y<n;y++) for(var x=0;x<n;x++) p.push([y%2?n-1-x:x,y]); for(var it=0;it<n*n*20;it++){ var e=Math.random()<0.5?0:p.length-1,h=p[e],nb=[[1,0],[-1,0],[0,1],[0,-1]].map(function(d){ return [h[0]+d[0],h[1]+d[1]]; }).filter(function(q){ return q[0]>=0&&q[1]>=0&&q[0]<n&&q[1]<n; }),q=nb[K.ri(0,nb.length-1)],i=p.findIndex(function(z){ return z[0]===q[0]&&z[1]===q[1]; }); if(e===0){ if(i<=1) continue; var seg=p.slice(0,i).reverse(); p=seg.concat(p.slice(i)); } else { if(i>=p.length-2) continue; seg=p.slice(i+1).reverse(); p=p.slice(0,i+1).concat(seg); } } return p; }
+function gen(){ N=Math.min(5+Math.floor((lvl-1)/3),9); var p=hamilton(N),k=Math.min(N+K.ri(-1,1),COLS.length),cuts=[0],L=p.length; var min=3; var pos=0; sol=[]; var rem=L; for(var c=0;c<k;c++){ var left=k-c,len=c===k-1?rem:K.ri(min,Math.max(min,Math.floor(rem/left*1.5))); if(rem-len<(left-1)*min) len=rem-(left-1)*min; sol.push(p.slice(pos,pos+len)); pos+=len; rem-=len; } sol=sol.filter(function(s){ return s.length>=2; }); ends=sol.map(function(s){ return [s[0],s[s.length-1]]; }); paths=sol.map(function(){ return []; }); S=Math.floor(540/N); X0=(600-S*N)/2; Y0=150; state='play'; }
+function reset(){ lvl=K.load('ulc-lvl',1); gen(); }
+function endAt(x,y){ for(var i=0;i<ends.length;i++) for(var j=0;j<2;j++) if(ends[i][j][0]===x&&ends[i][j][1]===y) return i; return -1; }
+function owner(x,y){ for(var i=0;i<paths.length;i++){ var k=paths[i].findIndex(function(c){ return c[0]===x&&c[1]===y; }); if(k>=0) return [i,k]; } return null; }
+function cell(e){ var p=K.pos(e),x=Math.floor((p.x-X0)/S),y=Math.floor((p.y-Y0)/S); return (x>=0&&y>=0&&x<N&&y<N)?[x,y]:null; }
+cv.addEventListener('pointerdown',function(e){ if(!K.playing||state!=='play') return; var c=cell(e); if(!c) return; var ei=endAt(c[0],c[1]); if(ei>=0){ cur=ei; paths[ei]=[c]; K.tone(400,0.05,'sine',0.1); return; } var o=owner(c[0],c[1]); if(o){ cur=o[0]; paths[cur]=paths[cur].slice(0,o[1]+1); } });
+cv.addEventListener('pointermove',function(e){ if(cur==null) return; var c=cell(e); if(!c) return; var P=paths[cur],last=P[P.length-1]; if(!last||(last[0]===c[0]&&last[1]===c[1])) return; if(Math.abs(last[0]-c[0])+Math.abs(last[1]-c[1])!==1) return;
+  var back=P.findIndex(function(q){ return q[0]===c[0]&&q[1]===c[1]; }); if(back>=0){ paths[cur]=P.slice(0,back+1); return; } var fin=P.length>1&&endAt(last[0],last[1])===cur&&!(last[0]===P[0][0]&&last[1]===P[0][1]); if(fin) return;
+  var ei=endAt(c[0],c[1]); if(ei>=0&&ei!==cur) return; var o=owner(c[0],c[1]); if(o){ paths[o[0]]=paths[o[0]].slice(0,o[1]); } P.push(c); K.tone(300+P.length*20,0.03,'sine',0.06); if(ei===cur){ K.tone(800,0.1,'triangle',0.15); cur=null; check(); } });
+window.addEventListener('pointerup',function(){ cur=null; check(); });
+function done(i){ var P=paths[i]; if(P.length<2) return false; var a=P[0],b=P[P.length-1]; return endAt(a[0],a[1])===i&&endAt(b[0],b[1])===i&&!(a[0]===b[0]&&a[1]===b[1]); }
+function filled(){ var n=0; paths.forEach(function(P){ n+=P.length; }); return n; }
+function check(){ if(state!=='play') return; if(paths.every(function(P,i){ return done(i); })&&filled()===N*N){ state='win'; K.sfx('win'); K.burst(300,420,90,COLS,320,1.1,6); lvl++; K.save('ulc-lvl',lvl); setTimeout(function(){ K.menu({big:'🔗',title:'¡Tablero completo!',text:'Nivel '+(lvl-1)+' resuelto.',btn:'▶ Nivel '+lvl,onPlay:gen}); },800); } }
+function draw(){ K.base(); ctx.fillStyle='#0c0a1e'; ctx.fillRect(0,0,600,780); if(!ends) return; var conn=paths.filter(function(P,i){ return done(i); }).length;
+  K.text(ctx,'Nivel '+lvl+' · '+N+'×'+N,30,45,28,'#ffd23f','left'); K.text(ctx,'Unidos '+conn+'/'+ends.length+' · '+Math.round(filled()*100/(N*N))+'%',570,45,20,'#fff','right'); K.text(ctx,'Arrastra desde un punto hasta su pareja · llena todo el tablero',300,110,16,'rgba(255,255,255,.6)','center','Nunito,sans-serif');
+  ctx.strokeStyle='rgba(255,255,255,.12)'; ctx.lineWidth=1; for(var i=0;i<=N;i++){ ctx.beginPath(); ctx.moveTo(X0+i*S,Y0); ctx.lineTo(X0+i*S,Y0+N*S); ctx.stroke(); ctx.beginPath(); ctx.moveTo(X0,Y0+i*S); ctx.lineTo(X0+N*S,Y0+i*S); ctx.stroke(); }
+  paths.forEach(function(P,i){ if(!P.length) return; P.forEach(function(c){ ctx.fillStyle=COLS[i]+'33'; ctx.fillRect(X0+c[0]*S+1,Y0+c[1]*S+1,S-2,S-2); }); ctx.strokeStyle=COLS[i]; ctx.lineWidth=S*0.32; ctx.lineCap='round'; ctx.lineJoin='round'; ctx.beginPath(); P.forEach(function(c,k){ var x=X0+c[0]*S+S/2,y=Y0+c[1]*S+S/2; if(k) ctx.lineTo(x,y); else ctx.moveTo(x,y); }); ctx.stroke(); });
+  ends.forEach(function(e,i){ e.forEach(function(c){ ctx.fillStyle=COLS[i]; ctx.shadowColor=COLS[i]; ctx.shadowBlur=done(i)?18:6; ctx.beginPath(); ctx.arc(X0+c[0]*S+S/2,Y0+c[1]*S+S/2,S*0.34,0,7); ctx.fill(); ctx.shadowBlur=0; }); });
+  K.drawParts(ctx); }
+K.loop(function(dt){ t+=dt; K.stepParts(dt,300); draw(); });
+lvl=K.load('ulc-lvl',1); gen(); state='menu';
+K.menu({big:'🔗',title:'Une los Colores',text:'Une cada pareja de puntos del mismo color con un camino. Los caminos no se pueden cruzar y, para superar el nivel, tienen que llenar todas las casillas. Cada tablero se genera a partir de una solución real, así que siempre se puede resolver.',onPlay:function(){ state='play'; },hint:'Arrastra con el ratón o el dedo'});
+window.__g={get state(){return state;},get sol(){return sol;},get ends(){return ends;},solve:function(){ paths=sol.map(function(s){ return s.slice(); }); check(); }};
+})();

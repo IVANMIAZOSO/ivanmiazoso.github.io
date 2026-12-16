@@ -1,0 +1,27 @@
+// Palabra Oculta — adivina la palabra de 5 letras en 6 intentos. Lista de palabras propia. Código propio.
+(function(){"use strict";
+var K=window.K,cv=document.getElementById('c'),ctx=K.fit(cv,560,860);
+var WORDS='ABRIR ACERO AGUJA ALGAS ALMAS ALTAR AMIGO ANCLA ANIMO APOYO ARBOL ARENA ARMAS ARROZ ATLAS AUTOR AVENA AVION BAILE BALON BANCO BARCO BARRO BESOS BOLSA BOMBA BOTAS BRAZO BRISA BURRO CABRA CAJON CALDO CALLE CAMPO CANTO CARTA CASCO CEBRA CERDO CHICO CIELO CINTA CLAVO COBRE COCHE COFRE COLOR CORAL CUERO CURVA DADOS DATOS DEDOS DESEO DIGNO DISCO DUCHA DULCE ENERO FAROL FERIA FIBRA FIRMA FLACO FLOTA FOLIO FRESA FRUTA FUEGO GAFAS GALLO GANSO GATOS GENIO GLOBO GOLPE GORRA GRANO GRIFO GRUPO GUSTO HABLA HACHA HIELO HIGOS HOJAS HONGO HORNO HUESO HUEVO HUMOR ISLAS JABON JAULA JUEGO JUNIO LAPIZ LARGO LECHE LETRA LIBRO LIMON LLAMA LLAVE LLUVIA LOMOS LUCES MADRE MAGIA MANGO MANTA MARCO MARZO MELON MENTA MESAS METRO MIEDO MONTE MORAL MOTOR MUNDO MUSEO NARIZ NIEVE NOCHE NORTE NUBES OBRAS OLIVO ONDAS OREJA OSITO PADRE PAJAS PALMA PANDA PAPEL PARED PASTA PATIO PEINE PERRO PIANO PIEZA PINTA PISTA PLATO PLAYA PLAZA PLUMA POLLO PRADO PRIMO PUNTO QUESO RADIO RAMAS RATON REINA RELOJ REMOS RITMO ROBOT ROCAS RUEDA SABOR SALSA SELVA SIGLO SILLA SOBRE SUELO SUENO TABLA TACOS TARDE TECHO TIGRE TIMON TINTA TORRE TRAJE TRIGO TRUCO TUBOS UNIDO UVAS VAPOR VELAS VERDE VIAJE VIDRIO VIENTO VISTA VUELO YOGUR ZORRO'.split(' ').filter(function(w){ return w.length===5; });
+var ans,rows,cur,state='menu',t=0,msg='',msgT=0,kst={},flip=[],shakeRow=0,stats;
+var KB=['QWERTYUIOP','ASDFGHJKLÑ','⏎ZXCVBNM⌫'];
+function reset(){ ans=WORDS[K.ri(0,WORDS.length-1)]; rows=[]; cur=''; kst={}; flip=[]; state='play'; msg=''; }
+function score(g){ var r=[0,0,0,0,0],a=ans.split(''),i; for(i=0;i<5;i++) if(g[i]===a[i]){ r[i]=2; a[i]=null; } for(i=0;i<5;i++) if(!r[i]){ var k=a.indexOf(g[i]); if(k>=0){ r[i]=1; a[k]=null; } } return r; }
+function key(k){ if(state!=='play'||!K.playing) return; if(k==='⌫'){ cur=cur.slice(0,-1); K.tone(300,0.03,'square',0.06); return; } if(k==='⏎'){ if(cur.length<5){ msg='Faltan letras'; msgT=1.2; shakeRow=0.4; K.tone(150,0.12,'sawtooth',0.08); return; } var r=score(cur); rows.push({w:cur,r:r}); flip[rows.length-1]=0; for(var i=0;i<5;i++){ var c=cur[i]; kst[c]=Math.max(kst[c]==null?-1:kst[c],r[i]); } cur=''; K.sfx('click');
+    var won=r.every(function(x){return x===2;}); if(won||rows.length===6){ state='end'; stats=K.load('po-st',{p:0,w:0,s:0}); stats.p++; if(won){ stats.w++; stats.s++; } else stats.s=0; K.save('po-st',stats); setTimeout(function(){ K.sfx(won?'win':'lose'); if(won) K.burst(280,300,80,['#3dff8b','#ffd23f','#22e4ff'],320,1.1,6); K.menu({big:won?'🎉':'🔤',title:won?'¡Adivinada en '+rows.length+'!':'La palabra era '+ans,text:'Partidas: '+stats.p+' · Ganadas: '+stats.w+' · Racha: '+stats.s,btn:'↻ Otra palabra',onPlay:reset}); },1500); } return; }
+  if(cur.length<5){ cur+=k; K.tone(500,0.03,'triangle',0.08); } }
+K.on('*',function(e){ var c=e.code||''; if(/^Key[A-Z]$/.test(c)) key(c.slice(3)); else if(c==='Backspace') key('⌫'); else if(c==='Enter') key('⏎'); });
+window.addEventListener('keydown',function(e){ if(e.key==='ñ'||e.key==='Ñ') key('Ñ'); if(e.code==='Backspace'&&K.playing) e.preventDefault(); });
+var KY=640,KH=62,KW=50;
+cv.addEventListener('pointerdown',function(e){ var p=K.pos(e); KB.forEach(function(row,ri){ var n=row.length,x0=(560-n*KW-(n-1)*4)/2; for(var i=0;i<n;i++){ var x=x0+i*(KW+4),y=KY+ri*(KH+8); if(p.x>x&&p.x<x+KW&&p.y>y&&p.y<y+KH) key(row[i]); } }); });
+var CC=['#3a3a4c','#d9a520','#2aa84a'];
+function draw(dt){ K.base(); var g=ctx.createLinearGradient(0,0,0,860); g.addColorStop(0,'#15102e'); g.addColorStop(1,'#0c1f2e'); ctx.fillStyle=g; ctx.fillRect(0,0,560,860); K.text(ctx,'PALABRA OCULTA',280,36,28,'#ffd23f'); if(!ans) return;
+  var S=72,x0=(560-5*S-4*8)/2,y0=70; for(var r=0;r<6;r++){ var row=rows[r],dx=(r===rows.length&&shakeRow>0)?Math.sin(t*60)*8:0; for(var i=0;i<5;i++){ var x=x0+i*(S+8)+dx,y=y0+r*(S+8),ch='',col=null,sc=1;
+      if(row){ flip[r]=Math.min(5,(flip[r]||0)+dt*4); var f=K.clamp(flip[r]-i*0.5,0,1); sc=Math.abs(Math.cos(f*Math.PI)); ch=row.w[i]; if(f>0.5) col=CC[row.r[i]]; } else if(r===rows.length){ ch=cur[i]||''; }
+      ctx.save(); ctx.translate(x+S/2,y+S/2); ctx.scale(1,Math.max(0.05,sc)); ctx.fillStyle=col||'rgba(255,255,255,.06)'; K.rr(ctx,-S/2,-S/2,S,S,10); ctx.fill(); if(!col){ ctx.strokeStyle=ch?'#8f86c9':'#3a3560'; ctx.lineWidth=3; ctx.stroke(); } if(ch) K.text(ctx,ch,0,2,38,'#fff'); ctx.restore(); } }
+  if(shakeRow>0) shakeRow-=dt; if(msgT>0){ msgT-=dt; K.text(ctx,msg,280,612,20,'#ff6ad5'); }
+  KB.forEach(function(row,ri){ var n=row.length,x0=(560-n*KW-(n-1)*4)/2; for(var i=0;i<n;i++){ var k=row[i],x=x0+i*(KW+4),y=KY+ri*(KH+8),s=kst[k]; ctx.fillStyle=s==null?'#5b5680':s<0?'#2a2838':CC[s]; if(s===0) ctx.fillStyle='#2a2838'; K.rr(ctx,x,y,KW,KH,8); ctx.fill(); K.text(ctx,k,x+KW/2,y+KH/2+1,k.length>1?22:22,'#fff'); } }); }
+K.loop(function(dt){ t+=dt; K.stepParts(dt,300); draw(dt); K.drawParts(ctx); });
+reset(); state='menu';
+K.menu({big:'🔤',title:'Palabra Oculta',text:'Adivina la palabra española de 5 letras en 6 intentos. Verde: letra en su sitio · Amarillo: está pero en otro sitio · Gris: no está.',onPlay:reset,hint:'Escribe con el teclado o toca las teclas · Enter para comprobar'});
+window.__g={get state(){return state;},get ans(){return ans;},key:key,get rows(){return rows;}};
+})();

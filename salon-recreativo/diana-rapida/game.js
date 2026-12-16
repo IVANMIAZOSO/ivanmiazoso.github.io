@@ -1,0 +1,21 @@
+// Diana Rápida — revienta dianas antes de que desaparezcan. Entrena puntería. Código propio.
+(function(){"use strict";
+var K=window.K,cv=document.getElementById('c'),ctx=K.fit(cv,960,600);
+var tg,score,hits,shots,time,state='menu',t=0,spawnT,rings=[],mode=0,MODES=['30 segundos','Supervivencia'],lives;
+function reset(){ tg=[]; rings=[]; score=0; hits=0; shots=0; time=30; lives=3; spawnT=0; state='play'; }
+function spawn(){ var life=Math.max(0.9,2.4-hits*0.02); tg.push({x:K.rnd(60,900),y:K.rnd(110,560),r:K.rnd(26,44)*(mode===1?Math.max(0.6,1-hits*0.008):1),life:life,max:life,gold:Math.random()<0.08}); }
+cv.addEventListener('pointerdown',function(e){ if(!K.playing||state!=='play') return; var p=K.pos(e); shots++; for(var i=tg.length-1;i>=0;i--){ var g=tg[i],d=Math.hypot(p.x-g.x,p.y-g.y); if(d<g.r){ var pts=d<g.r*0.3?3:d<g.r*0.65?2:1; if(g.gold) pts*=5; score+=pts*10; hits++; K.burst(g.x,g.y,22,g.gold?'#ffd23f':['#ff3d6e','#fff'],260,0.5,5); rings.push({x:g.x,y:g.y,r:g.r,a:1,txt:'+'+pts*10}); K.tone(pts===3?1200:800,0.06,'square',0.1); tg.splice(i,1); return; } } K.tone(120,0.05,'triangle',0.08); });
+function opts(){ return '<div class="modes">'+MODES.map(function(n,i){ return '<button class="btn2'+(mode===i?' on':'')+'" data-drm="'+i+'">'+n+'</button>'; }).join('')+'</div>'; }
+document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.closest('[data-drm]'); if(!b) return; mode=+b.dataset.drm; document.querySelectorAll('[data-drm]').forEach(function(x){ x.classList.toggle('on',x===b); }); });
+function end(){ state='over'; K.sfx('lose'); var acc=shots?Math.round(hits*100/shots):0,b=K.best('dr'+mode,score); K.menu({big:'🎯',title:mode?'¡Sin vidas!':'¡Tiempo!',text:'Puntos: <b>'+score+'</b> · Dianas: '+hits+' · Precisión: '+acc+'%'+(b.record?'<br>🏆 ¡Nuevo récord!':'<br>Récord: '+b.best),btn:'↻ Otra vez',extra:opts(),onPlay:reset}); }
+function step(dt){ if(mode===0){ time-=dt; if(time<=0){ time=0; return end(); } } spawnT-=dt; var maxT=mode===0?3:2+Math.floor(hits/15); if(spawnT<=0&&tg.length<maxT){ spawn(); spawnT=mode===0?0.35:Math.max(0.3,0.9-hits*0.01); }
+  for(var i=tg.length-1;i>=0;i--){ tg[i].life-=dt; if(tg[i].life<=0){ tg.splice(i,1); if(mode===1){ lives--; K.sfx('hit'); K.shake(8,0.3); if(lives<=0) return end(); } } } }
+function draw(dt){ K.base(); var g=ctx.createLinearGradient(0,0,0,600); g.addColorStop(0,'#0c3b2e'); g.addColorStop(1,'#06201a'); ctx.fillStyle=g; ctx.fillRect(0,0,960,600); ctx.strokeStyle='rgba(255,255,255,.05)'; for(var x=0;x<960;x+=48){ ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,600); ctx.stroke(); }
+  if(!tg) return; ctx.save(); K.applyShake(ctx,dt); tg.forEach(function(g){ var s=Math.min(1,(g.max-g.life)*8)*(g.life<0.3?g.life/0.3:1); ctx.save(); ctx.translate(g.x,g.y); ctx.scale(s,s); [['#fff',1],['#ff3d6e',0.8],['#fff',0.6],['#ff3d6e',0.4],[g.gold?'#ffd23f':'#fff',0.2]].forEach(function(c){ ctx.fillStyle=g.gold&&c[0]==='#ff3d6e'?'#ffb000':c[0]; ctx.beginPath(); ctx.arc(0,0,g.r*c[1],0,7); ctx.fill(); }); ctx.strokeStyle='rgba(255,255,255,.7)'; ctx.lineWidth=3; ctx.beginPath(); ctx.arc(0,0,g.r+5,-Math.PI/2,-Math.PI/2+Math.PI*2*g.life/g.max); ctx.stroke(); ctx.restore(); });
+  rings.forEach(function(r){ r.a-=dt*2; r.r+=dt*80; ctx.strokeStyle='rgba(255,210,63,'+Math.max(0,r.a)+')'; ctx.lineWidth=3; ctx.beginPath(); ctx.arc(r.x,r.y,r.r,0,7); ctx.stroke(); K.text(ctx,r.txt,r.x,r.y-30-(1-r.a)*30,22,'rgba(255,255,255,'+Math.max(0,r.a)+')'); }); rings=rings.filter(function(r){ return r.a>0; });
+  K.drawParts(ctx); ctx.restore(); K.text(ctx,score+' pts',24,36,30,'#ffd23f','left'); K.text(ctx,mode===0?Math.ceil(time)+' s':'❤'.repeat(Math.max(0,lives)),936,36,28,mode?'#ff3d6e':'#fff','right'); K.text(ctx,'Precisión '+(shots?Math.round(hits*100/shots):100)+'%',480,36,20,'#fff'); }
+K.loop(function(dt){ t+=dt; if(state==='play'&&K.playing) step(dt); K.stepParts(dt,300); draw(dt); });
+reset(); state='menu';
+K.menu({big:'🎯',title:'Diana Rápida',text:'Haz clic o toca las dianas antes de que se cierren. El centro vale el triple y las doradas ×5. Modo 30 segundos o Supervivencia (cada diana que se escapa quita una vida).',extra:opts(),onPlay:reset,hint:'Ratón o dedo'});
+window.__g={get state(){return state;},get targets(){return tg;},get score(){return score;}};
+})();
