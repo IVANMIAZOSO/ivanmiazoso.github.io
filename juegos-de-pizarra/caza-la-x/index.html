@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Caza la X: toca las equis, no las oes</title>
+<meta name="description" content="En el tablero de tres en raya aparecen X y O de tiza.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/juegos-de-pizarra/caza-la-x/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Caza la X: toca las equis, no las oes"><meta property="og:description" content="En el tablero de tres en raya aparecen X y O de tiza.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/juegos-de-pizarra/caza-la-x/"><meta property="og:image" content="https://ivanmiazoso.github.io/juegos-de-pizarra/caza-la-x/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffe680">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/games.css"><link rel="stylesheet" href="../assets/theme.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Caza la X", "url": "https://ivanmiazoso.github.io/juegos-de-pizarra/caza-la-x/", "description": "En el tablero de tres en raya aparecen X y O de tiza.", "genre": "Arcade", "gamePlatform": "Navegador web", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://ivanmiazoso.github.io/juegos-de-pizarra/caza-la-x/thumb.jpg"}</script>
+</head>
+<body data-game="caza-la-x" class="piz" style="--c1:#ffe680;--c2:#ffadc8;--c3:#1d1b3a;--acc:#ffd23f;--ar:1.4333">
+<header class="bar"><a class="brand" href="../">🖍️ <span>Juegos de <span>Pizarra</span></span></a><span class="sp"></span>
+<button type="button" class="ib" id="mute" aria-label="Sonido">🔊</button><button type="button" class="ib" id="fs" aria-label="Pantalla completa">⛶</button></header>
+<main class="wrap">
+<div class="gtitle"><span class="em">❌</span><div><h1>Caza la X</h1><p>Solo las X</p></div></div>
+<div id="stage" class="tall"><canvas id="c" aria-label="Caza la X"></canvas><div id="hud"></div><div id="ov"><div class="ov-box"><div class="ov-big">❌</div><h2>Cargando…</h2></div></div></div>
+<section class="info">
+<div class="card"><h2>🎯 Cómo se juega</h2><p>En el tablero de tres en raya aparecen X y O de tiza. Toca las X antes de que se borren, pero no toques ninguna O. Tienes 45 segundos y 3 vidas.</p><p>Toca solo las X; las O quitan una vida. Las marcas desaparecen cada vez más rápido.</p></div>
+<div class="card"><h2>🕹️ Controles</h2><p>Toca las X.</p><p>Gratis, sin registro y sin descargas. Funciona en ordenador, tablet y móvil.</p></div>
+</section>
+<section class="more"><h2>🔥 Más juegos gratis</h2><div class="grid"><a class="tile" href="../tiza-voladora/" style="--tc:#f4f1e8" data-cat="Arcade" data-name="tiza voladora vuela entre borradores arcade"><span class="bdg">🆕</span><img src="../tiza-voladora/thumb.jpg" alt="Tiza Voladora" loading="lazy" width="320" height="200"><div class="tt"><b>✏️ Tiza Voladora</b><small>Arcade · Vuela entre borradores</small></div></a><a class="tile" href="../lluvia-de-borradores/" style="--tc:#9ad8ff" data-cat="Arcade" data-name="lluvia de borradores que no te borren arcade"><span class="bdg">🆕</span><img src="../lluvia-de-borradores/thumb.jpg" alt="Lluvia de Borradores" loading="lazy" width="320" height="200"><div class="tt"><b>🧽 Lluvia de Borradores</b><small>Arcade · Que no te borren</small></div></a><a class="tile" href="../compas-perfecto/" style="--tc:#ffe680" data-cat="Arcade" data-name="compás perfecto sin compás arcade"><span class="bdg">🆕</span><img src="../compas-perfecto/thumb.jpg" alt="Compás Perfecto" loading="lazy" width="320" height="200"><div class="tt"><b>⭕ Compás Perfecto</b><small>Arcade · Sin compás</small></div></a><a class="tile" href="../linea-recta/" style="--tc:#ffadc8" data-cat="Arcade" data-name="línea recta sin regla arcade"><span class="bdg">🆕</span><img src="../linea-recta/thumb.jpg" alt="Línea Recta" loading="lazy" width="320" height="200"><div class="tt"><b>📏 Línea Recta</b><small>Arcade · Sin regla</small></div></a><a class="tile" href="../rompe-tizas/" style="--tc:#ffadc8" data-cat="Arcade" data-name="rompe tizas rompe la pared arcade"><span class="bdg">🆕</span><img src="../rompe-tizas/thumb.jpg" alt="Rompe Tizas" loading="lazy" width="320" height="200"><div class="tt"><b>🧱 Rompe Tizas</b><small>Arcade · Rompe la pared</small></div></a><a class="tile" href="../reloj-de-arena/" style="--tc:#ffe680" data-cat="Arcade" data-name="reloj de arena siente el tiempo arcade"><span class="bdg">🆕</span><img src="../reloj-de-arena/thumb.jpg" alt="Reloj de Arena" loading="lazy" width="320" height="200"><div class="tt"><b>⏳ Reloj de Arena</b><small>Arcade · Siente el tiempo</small></div></a><a class="tile" href="../trazos-veloces/" style="--tc:#b8f0a0" data-cat="Arcade" data-name="trazos veloces flecha a flecha arcade"><span class="bdg">🆕</span><img src="../trazos-veloces/thumb.jpg" alt="Trazos Veloces" loading="lazy" width="320" height="200"><div class="tt"><b>↗️ Trazos Veloces</b><small>Arcade · Flecha a flecha</small></div></a><a class="tile" href="../par-o-impar/" style="--tc:#9ad8ff" data-cat="Arcade" data-name="par o impar clasifica rápido arcade"><span class="bdg">🆕</span><img src="../par-o-impar/thumb.jpg" alt="Par o Impar" loading="lazy" width="320" height="200"><div class="tt"><b>🔀 Par o Impar</b><small>Arcade · Clasifica rápido</small></div></a></div></section>
+</main>
+<footer><div class="wrap">
+<p>Juegos gratuitos hechos con código, gráficos y sonidos propios. Se juegan en tu navegador: sin descargas, sin registro. Las partidas y récords se guardan solo en tu dispositivo.</p>
+<p>🎮 <a href="../">Todos los juegos</a> · 🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" hidden></span></p>
+<p><a href="../privacidad.html">Privacidad</a> · <a href="../licencias.html">Licencias</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
