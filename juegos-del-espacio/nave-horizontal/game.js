@@ -1,0 +1,33 @@
+// Nave Horizontal — matamarcianos de scroll lateral con mejoras. Código propio.
+(function(){"use strict";
+var K=window.K,cv=document.getElementById('c'),ctx=K.fit(cv,960,540);
+var P,bul,ebul,en,pw,score,state='menu',t=0,spawnT,wave,stars=[],boss=null,tgt=null;
+for(var i=0;i<120;i++) stars.push({x:Math.random()*960,y:Math.random()*540,z:Math.random()*3+0.5});
+function reset(){ P={x:120,y:270,hp:5,inv:0,lv:1,cd:0}; bul=[]; ebul=[]; en=[]; pw=[]; score=0; spawnT=1; wave=0; boss=null; state='play'; }
+K.pad([{l:'▲',k:'ArrowUp'},{l:'▼',k:'ArrowDown'},{l:'◀',k:'ArrowLeft'},{l:'▶',k:'ArrowRight',pos:'r'}]);
+cv.addEventListener('pointerdown',function(e){ if(e.pointerType!=='mouse') tgt=K.pos(e); }); cv.addEventListener('pointermove',function(e){ if(tgt||e.pointerType==='mouse'&&e.buttons) tgt=K.pos(e); }); window.addEventListener('pointerup',function(){ tgt=null; });
+function spawnWave(){ wave++; if(wave%6===0){ boss={x:1060,y:270,hp:60+wave*8,max:60+wave*8,t:0}; return; } var type=K.ri(0,2),n=K.ri(4,7),y0=K.rnd(80,460); for(var i=0;i<n;i++) en.push({x:1000+i*60,y:type===2?K.rnd(50,490):y0,type:type,t:i*0.3,hp:type===1?3:1,y0:y0}); }
+function hurt(){ if(P.inv>0) return; P.hp--; P.inv=1.5; P.lv=Math.max(1,P.lv-1); K.sfx('hit'); K.shake(12,0.4); if(P.hp<=0){ state='over'; K.burst(P.x,P.y,70,['#22e4ff','#fff','#ff9a2e'],320,1,6); K.sfx('boom'); var b=K.best('nh',score); setTimeout(function(){ K.menu({big:'🛸',title:'Nave derribada',text:'Puntos: <b>'+score+'</b> · Oleada '+wave+(b.record?'<br>🏆 ¡Nuevo récord!':'<br>Récord: '+b.best),btn:'↻ Otra vez',onPlay:reset}); },900); } }
+function step(dt){ var sp=330,dx=0,dy=0; if(K.down('ArrowUp','KeyW')) dy=-1; if(K.down('ArrowDown','KeyS')) dy=1; if(K.down('ArrowLeft','KeyA')) dx=-1; if(K.down('ArrowRight','KeyD')) dx=1; P.x+=dx*sp*dt; P.y+=dy*sp*dt; if(tgt){ P.x+=K.clamp(tgt.x+60-P.x,-sp*dt*1.5,sp*dt*1.5); P.y+=K.clamp(tgt.y-P.y,-sp*dt*1.5,sp*dt*1.5); } P.x=K.clamp(P.x,30,700); P.y=K.clamp(P.y,30,510); P.inv-=dt;
+  P.cd-=dt; if(P.cd<=0){ P.cd=0.16; var a=P.lv>=3?[-0.18,0,0.18]:P.lv===2?[-0.06,0.06]:[0]; a.forEach(function(an){ bul.push({x:P.x+30,y:P.y,vx:Math.cos(an)*760,vy:Math.sin(an)*760}); }); if(P.lv>=4) bul.push({x:P.x,y:P.y,vx:-500,vy:0}); K.tone(900,0.03,'square',0.03); }
+  bul.forEach(function(b){ b.x+=b.vx*dt; b.y+=b.vy*dt; }); bul=bul.filter(function(b){ return b.x>-20&&b.x<980&&b.y>-20&&b.y<560; });
+  spawnT-=dt; if(spawnT<=0&&!boss&&en.length<4){ spawnWave(); spawnT=K.rnd(1.2,2.2); }
+  en.forEach(function(e){ e.t+=dt; e.x-=(e.type===2?240:170)*dt; if(e.type===0) e.y=e.y0+Math.sin(e.t*3)*70; if(e.type===1&&Math.random()<dt*0.8) ebul.push({x:e.x,y:e.y,vx:(P.x-e.x)/3,vy:(P.y-e.y)/3}); });
+  if(boss){ boss.t+=dt; boss.x+=(800-boss.x)*dt; boss.y=270+Math.sin(boss.t*1.2)*170; if(Math.random()<dt*3){ for(var k=-2;k<=2;k++) ebul.push({x:boss.x-60,y:boss.y,vx:-260,vy:k*60}); } }
+  ebul.forEach(function(b){ b.x+=b.vx*dt; b.y+=b.vy*dt; if(Math.hypot(b.x-P.x,b.y-P.y)<16){ b.dead=true; hurt(); } }); ebul=ebul.filter(function(b){ return !b.dead&&b.x>-20&&b.x<980&&b.y>-20&&b.y<560; });
+  bul.forEach(function(b){ en.forEach(function(e){ if(!b.dead&&e.hp>0&&Math.abs(b.x-e.x)<24&&Math.abs(b.y-e.y)<20){ b.dead=true; e.hp--; if(e.hp<=0){ score+=e.type===1?30:10; K.burst(e.x,e.y,18,['#ff9a2e','#ffd23f'],220,0.5,5); K.tone(200,0.1,'sawtooth',0.07,60); if(Math.random()<0.12) pw.push({x:e.x,y:e.y,k:Math.random()<0.7?'P':'V'}); } } }); if(boss&&!b.dead&&Math.abs(b.x-boss.x)<70&&Math.abs(b.y-boss.y)<60){ b.dead=true; boss.hp--; if(boss.hp<=0){ score+=500; K.burst(boss.x,boss.y,120,['#ff3d6e','#ffd23f','#fff'],400,1.3,7); K.sfx('boom'); K.shake(18,0.6); pw.push({x:boss.x,y:boss.y,k:'P'}); boss=null; } } }); bul=bul.filter(function(b){ return !b.dead; });
+  en.forEach(function(e){ if(e.hp>0&&Math.abs(e.x-P.x)<30&&Math.abs(e.y-P.y)<24){ e.hp=0; hurt(); } }); en=en.filter(function(e){ return e.hp>0&&e.x>-60; });
+  pw.forEach(function(p){ p.x-=120*dt; if(Math.hypot(p.x-P.x,p.y-P.y)<30){ p.dead=true; if(p.k==='P') P.lv=Math.min(4,P.lv+1); else P.hp=Math.min(5,P.hp+1); K.sfx('power'); score+=50; } }); pw=pw.filter(function(p){ return !p.dead&&p.x>-20; }); }
+function ship(x,y){ ctx.fillStyle='#22e4ff'; ctx.beginPath(); ctx.moveTo(x+30,y); ctx.lineTo(x-20,y-16); ctx.lineTo(x-12,y); ctx.lineTo(x-20,y+16); ctx.closePath(); ctx.fill(); ctx.fillStyle='#fff'; ctx.beginPath(); ctx.ellipse(x+6,y,8,5,0,0,7); ctx.fill(); ctx.fillStyle='#ff9a2e'; ctx.beginPath(); ctx.moveTo(x-14,y-6); ctx.lineTo(x-26-Math.random()*12,y); ctx.lineTo(x-14,y+6); ctx.fill(); }
+function draw(dt){ K.base(); ctx.fillStyle='#050318'; ctx.fillRect(0,0,960,540); stars.forEach(function(s){ s.x-=s.z*60*dt; if(s.x<0) s.x+=960; ctx.fillStyle='rgba(255,255,255,'+s.z/3.5+')'; ctx.fillRect(s.x,s.y,s.z*1.5,1.5); }); if(!P) return; ctx.save(); K.applyShake(ctx,dt);
+  ctx.fillStyle='#fff8a0'; bul.forEach(function(b){ ctx.fillRect(b.x-8,b.y-2,16,4); }); ctx.fillStyle='#ff4fa0'; ebul.forEach(function(b){ ctx.beginPath(); ctx.arc(b.x,b.y,6,0,7); ctx.fill(); });
+  en.forEach(function(e){ var c=['#ff3d6e','#b45cff','#ffd23f'][e.type]; ctx.fillStyle=c; ctx.beginPath(); if(e.type===1){ ctx.arc(e.x,e.y,20,0,7); } else { ctx.moveTo(e.x-22,e.y); ctx.lineTo(e.x+16,e.y-16); ctx.lineTo(e.x+8,e.y); ctx.lineTo(e.x+16,e.y+16); } ctx.fill(); ctx.fillStyle='#fff'; ctx.fillRect(e.x-4,e.y-3,6,6); });
+  if(boss){ ctx.fillStyle='#7a1dff'; ctx.beginPath(); ctx.ellipse(boss.x,boss.y,80,56,0,0,7); ctx.fill(); ctx.fillStyle='#ff3d6e'; ctx.beginPath(); ctx.arc(boss.x-40,boss.y,18+Math.sin(t*8)*3,0,7); ctx.fill(); ctx.fillStyle='#333'; ctx.fillRect(330,520,300,10); ctx.fillStyle='#ff3d6e'; ctx.fillRect(330,520,300*boss.hp/boss.max,10); }
+  pw.forEach(function(p){ ctx.fillStyle=p.k==='P'?'#3dff8b':'#ff6ad5'; ctx.beginPath(); ctx.arc(p.x,p.y,14,0,7); ctx.fill(); K.text(ctx,p.k==='P'?'⚡':'❤',p.x,p.y+1,16,'#fff'); });
+  if(state!=='over'&&(P.inv<=0||Math.floor(t*12)%2)) ship(P.x,P.y); K.drawParts(ctx); ctx.restore();
+  K.text(ctx,score+' pts',20,28,24,'#ffd23f','left'); K.text(ctx,'❤'.repeat(Math.max(0,P.hp))+'  ⚡'+P.lv,940,28,22,'#ff6ad5','right'); }
+K.loop(function(dt){ t+=dt; if(state==='play'&&K.playing) step(dt); K.stepParts(dt,0); draw(dt); });
+reset(); state='menu';
+K.menu({big:'🛸',title:'Nave Horizontal',text:'Pilota tu nave por el espacio: dispara sola, tú esquivas. Recoge ⚡ para mejorar el disparo (hasta 4 niveles) y ❤ para reparar. Cada 6 oleadas aparece una nave nodriza.',onPlay:reset,hint:'Flechas/WASD · en el móvil arrastra el dedo (la nave va delante de tu dedo)'});
+window.__g={get state(){return state;},get P(){return P;},get score(){return score;}};
+})();

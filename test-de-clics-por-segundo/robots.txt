@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanmiazoso.github.io/test-de-clics-por-segundo/sitemap.xml

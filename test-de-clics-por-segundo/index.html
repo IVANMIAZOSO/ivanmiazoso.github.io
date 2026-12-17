@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test de clics por segundo (CPS): mide tu velocidad de clic</title>
+<meta name="description" content="Test de CPS gratis: mide cuántos clics por segundo haces en 1, 5, 10, 30 o 60 segundos, con récord, gráfica segundo a segundo y versión para móvil.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/test-de-clics-por-segundo/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Test de clics por segundo (CPS): mide tu velocidad de clic">
+<meta property="og:description" content="Test de CPS gratis: mide cuántos clics por segundo haces en 1, 5, 10, 30 o 60 segundos, con récord, gráfica segundo a segundo y versión para móvil.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/test-de-clics-por-segundo/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/test-de-clics-por-segundo/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Test de clics por segundo", "url": "https://ivanmiazoso.github.io/test-de-clics-por-segundo/", "description": "Test de CPS gratis: mide cuántos clics por segundo haces en 1, 5, 10, 30 o 60 segundos, con récord, gráfica segundo a segundo y versión para móvil.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué son los CPS?", "acceptedAnswer": {"@type": "Answer", "text": "CPS significa «clics por segundo»: el número de clics que haces dividido entre los segundos que dura la prueba. Si haces 65 clics en 10 segundos, tu resultado es 6,5 CPS."}}, {"@type": "Question", "name": "¿Cuánto dura la prueba?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes elegir 1, 5, 10, 30 o 60 segundos. El tiempo empieza a contar con tu primer clic, no antes."}}, {"@type": "Question", "name": "¿Funciona en el móvil?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. En el móvil y la tablet cada toque en el botón cuenta como un clic. También puedes usar la barra espaciadora en el ordenador."}}, {"@type": "Question", "name": "¿Dónde se guarda mi récord?", "acceptedAnswer": {"@type": "Answer", "text": "Tu mejor resultado de cada duración se guarda solo en tu navegador (almacenamiento local). No se envía a ningún sitio y puedes borrarlo con el botón «Borrar récords»."}}, {"@type": "Question", "name": "¿Qué significa la gráfica?", "acceptedAnswer": {"@type": "Answer", "text": "Muestra cuántos clics hiciste en cada segundo de la prueba, para que veas si empiezas fuerte y luego te cansas o si mantienes el ritmo."}}]}</script>
+<style>
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--link,var(--accent))}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:2px}
+.wrap{max-width:var(--max,980px);margin:0 auto;padding:0 1rem}
+.seo{display:grid;gap:1rem;margin:2.5rem auto 0}
+.seo-card,.faq{background:var(--card);color:var(--card-ink,var(--ink));border-radius:var(--r,18px);padding:1.3rem 1.4rem;border:var(--card-border,0);box-shadow:var(--card-shadow,0 6px 24px rgba(0,0,0,.08))}
+.seo h2,.more h2{font-family:var(--fd),sans-serif;font-weight:var(--fdw,700);margin:.1rem 0 .6rem;font-size:1.35rem;line-height:1.2}
+.faq details{border-top:1px solid var(--line,rgba(0,0,0,.1));padding:.7rem 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.5rem 0 0;color:var(--card-muted,var(--muted))}
+.more{margin:2rem auto 0}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.more-grid a{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--card-ink,var(--ink));background:var(--card);border-radius:14px;padding:.75rem .9rem;font-weight:700;border:var(--card-border,0);box-shadow:0 3px 12px rgba(0,0,0,.07);transition:transform .15s}
+.more-grid a:hover{transform:translateY(-3px)}
+.more-grid a span{font-size:1.5rem}
+.foot{color:var(--muted);font-size:.88rem;padding:2rem 1rem 2.5rem;margin-top:1.5rem;text-align:center}
+.foot a{color:inherit}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media print{.more,.foot,.seo,.noprint{display:none!important}body{background:#fff!important}}
+
+
+:root{--bg:#f4f7f2;--ink:#14213d;--muted:#5c6b80;--card:#ffffff;--card-ink:#14213d;--accent:#ff5d5d;--fd:'Space Grotesk';--fb:'Space Grotesk';--line:#d5dfd0;--link:#e63946}
+body{background-color:#f4f7f2;background-image:linear-gradient(rgba(20,33,61,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,.06) 1px,transparent 1px),linear-gradient(rgba(20,33,61,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,.03) 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px;color:#14213d;font-family:'Space Grotesk',sans-serif}
+.top{background:#14213d;color:#fff}.topin{display:flex;justify-content:space-between;align-items:center;padding:.7rem 1rem;gap:.5rem}
+.logo{color:#fff;text-decoration:none;font:700 1.5rem 'Space Grotesk';white-space:nowrap}.logo i{font-style:normal;display:inline-block;background:#2ec4b6;border-radius:50%;width:1.6em;height:1.6em;text-align:center;line-height:1.6em;font-size:.8em;margin-right:.2rem}.logo b{color:#2ec4b6}
+.pill{font:400 .9rem 'Space Mono',monospace;color:#cfe;border:1px dashed #2ec4b6;padding:.15rem .6rem;border-radius:3px}
+.hero{text-align:center;padding:1.8rem 1rem .4rem}.hero h1{font:700 clamp(2.1rem,7vw,3.6rem) 'Space Grotesk';margin:0;letter-spacing:-.02em}.hero h1 span{background:linear-gradient(transparent 62%,#ffd6d6 62%);color:#e63946}
+.hero p{color:var(--muted);font-size:1.05rem;max-width:600px;margin:.5rem auto}
+.modes{display:flex;justify-content:center;gap:.4rem;margin:1rem 0;flex-wrap:wrap}.modes button{background:#fff;color:#14213d;border:2px solid #14213d;border-radius:3px;padding:.45rem 1rem;font:700 1rem 'Space Mono',monospace;cursor:pointer;box-shadow:3px 3px 0 #14213d}.modes button.on{background:#2ec4b6;color:#fff;box-shadow:3px 3px 0 #0b7a70;border-color:#0b7a70}.modes button:disabled{opacity:.45;cursor:default}
+.lab{max-width:820px;margin:0 auto 1rem;background:#fff;border:2px solid #14213d;border-radius:6px;box-shadow:8px 8px 0 #14213d;padding:1.2rem}
+.read{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-bottom:1rem}.read div{background:#f0f6ef;border:1px solid #cfe0cc;border-radius:4px;padding:.5rem;text-align:center}.read small{display:block;font:700 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.1em;color:#5c6b80}.read b{font:700 clamp(1.4rem,5vw,2.2rem) 'Space Mono',monospace;color:#14213d;font-variant-numeric:tabular-nums}
+.pad{display:block;width:100%;height:clamp(220px,40vh,340px);border:3px dashed #2ec4b6;border-radius:10px;background:radial-gradient(circle at 50% 50%,#e7fbf8,#ffffff 70%);color:#0b7a70;font:700 clamp(1.3rem,4vw,2rem) 'Space Grotesk';cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:background .08s;position:relative;overflow:hidden}
+.pad.go{border-style:solid;border-color:#ff5d5d;color:#e63946;background:radial-gradient(circle at 50% 50%,#fff0f0,#fff 70%)}.pad.hit{background:radial-gradient(circle at 50% 50%,#ffd6d6,#fff 70%)}.pad.done{border-color:#94a3b8;color:#64748b;cursor:default}
+.pad .rp{position:absolute;border:2px solid #ff5d5d;border-radius:50%;width:20px;height:20px;margin:-10px 0 0 -10px;animation:rp .5s ease-out forwards;pointer-events:none}
+@keyframes rp{to{transform:scale(6);opacity:0}}
+.res{margin-top:1rem;text-align:center}.res h2{font:700 1.8rem 'Space Grotesk';margin:.2rem 0}.res p{color:#5c6b80;margin:.2rem 0 .8rem}.res canvas{width:100%;height:auto;max-height:200px;background:#f8fbf7;border:1px solid #d5dfd0;border-radius:4px}
+.rb{display:flex;gap:.6rem;justify-content:center;margin-top:.8rem;flex-wrap:wrap}.b{background:#14213d;color:#fff;border:0;border-radius:3px;padding:.7rem 1.3rem;font:700 1rem 'Space Grotesk';cursor:pointer;box-shadow:3px 3px 0 #2ec4b6}.b.ghost{background:#fff;color:#14213d;border:2px solid #14213d;box-shadow:none}
+.keys{text-align:center;color:var(--muted);font-size:.9rem}.keys kbd{background:#fff;border:1px solid #14213d;border-radius:3px;padding:.05rem .4rem;font-family:'Space Mono',monospace}
+@media(max-width:560px){.pill{display:none}.read{grid-template-columns:repeat(2,1fr)}.lab{padding:.8rem;box-shadow:5px 5px 0 #14213d}.modes button{padding:.4rem .7rem}}
+
+</style>
+
+</head>
+<body class="themed custom t-test-de-clics-por-segundo "><!--custom-design-->
+
+<header class="top"><div class="wrap topin"><a class="logo" href="./"><i>⚡</i> Lab<b>CPS</b></a><span class="pill">prueba nº <span id="runs">0</span></span></div></header>
+<section class="hero wrap"><h1>Test de clics <span>por segundo</span></h1><p>¿Cuántos clics haces en un segundo? Elige el tiempo, haz clic sin parar y mira tu resultado.</p></section>
+<main class="wrap">
+ <div class="modes" role="group" aria-label="Duración"><button type="button" data-s="1">1 s</button><button type="button" data-s="5">5 s</button><button type="button" class="on" data-s="10">10 s</button><button type="button" data-s="30">30 s</button><button type="button" data-s="60">60 s</button></div>
+ <section class="lab">
+  <div class="read"><div><small>Tiempo</small><b id="tm">10,0</b></div><div><small>Clics</small><b id="ck">0</b></div><div><small>CPS</small><b id="cps">0,0</b></div><div><small>Récord</small><b id="rec">—</b></div></div>
+  <button type="button" class="pad" id="pad" aria-label="Haz clic aquí"><span id="padt">Haz clic o toca para empezar</span></button>
+  <div class="res" id="res" hidden><h2 id="rt"></h2><p id="rp"></p><canvas id="ch" width="720" height="200" aria-label="Clics por segundo"></canvas><div class="rb"><button type="button" class="b" id="again">↺ Repetir</button><button type="button" class="b ghost" id="clr">Borrar récords</button></div></div>
+ </section>
+ <p class="keys">También vale la <kbd>barra espaciadora</kbd>. El tiempo empieza con el primer clic.</p>
+</main>
+
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Test de clics por segundo (CPS)</h2>
+<p>Mide cuántos <b>clics por segundo</b> eres capaz de hacer con el ratón, el panel táctil o el dedo. Elige la duración, pulsa el botón lo más rápido que puedas y al terminar verás tus CPS, el total de clics, tu récord y una gráfica segundo a segundo.</p>
+<p>Es útil para calentar antes de jugar, comparar ratones o técnicas (clic normal, con dos dedos…) o simplemente para retar a tus amigos. Funciona en ordenador, tablet y móvil, gratis y sin registro.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Qué son los CPS?</summary><p>CPS significa «clics por segundo»: el número de clics que haces dividido entre los segundos que dura la prueba. Si haces 65 clics en 10 segundos, tu resultado es 6,5 CPS.</p></details><details><summary>¿Cuánto dura la prueba?</summary><p>Puedes elegir 1, 5, 10, 30 o 60 segundos. El tiempo empieza a contar con tu primer clic, no antes.</p></details><details><summary>¿Funciona en el móvil?</summary><p>Sí. En el móvil y la tablet cada toque en el botón cuenta como un clic. También puedes usar la barra espaciadora en el ordenador.</p></details><details><summary>¿Dónde se guarda mi récord?</summary><p>Tu mejor resultado de cada duración se guarda solo en tu navegador (almacenamiento local). No se envía a ningún sitio y puedes borrarlo con el botón «Borrar récords».</p></details><details><summary>¿Qué significa la gráfica?</summary><p>Muestra cuántos clics hiciste en cada segundo de la prueba, para que veas si empiezas fuerte y luego te cansas o si mantienes el ritmo.</p></details></div></section>
+<nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/test-de-reflejos/"><span>⚡</span>Test de reflejos</a><a href="https://ivanmiazoso.github.io/test-de-mecanografia/"><span>⌨️</span>Test de mecanografía</a><a href="https://ivanmiazoso.github.io/cronometro-online/"><span>⏱️</span>Cronómetro online</a><a href="https://ivanmiazoso.github.io/generador-nombres-gamer/"><span>🎮</span>Generador de nombres gamer</a></div></nav>
+<footer class="foot wrap">
+<p>Web gratuita. Todo funciona en tu navegador: no guardamos tus datos.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
