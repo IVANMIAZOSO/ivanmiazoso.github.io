@@ -14,7 +14,7 @@ const SLUG="foca-malabarista",NAME="Foca Malabarista",EMO="🦭",UNIT="segundos"
 let f,b,wind,el;
 function init(){f={x:300,v:0};b={off:0,v:0};wind=0;el=0;}
 function update(dt){el+=dt;score=Math.floor(el);let tx=f.x;if(K.down('ArrowLeft'))tx=f.x-80;if(K.down('ArrowRight'))tx=f.x+80;if(ptr)tx=ptr.x;const nv=K.clamp((tx-f.x)*6,-500,500);const acc=(nv-f.v);f.v=nv;f.x=K.clamp(f.x+f.v*dt,80,520);
- wind=Math.sin(el*.7)*(20+el*2)+Math.sin(el*2.3)*(10+el);b.v+=(b.off*3.2-acc*.9+wind)*dt;b.off+=b.v*dt;if(Math.abs(b.off)>60){K.sfx('hit');over();}}
+ wind=Math.sin(el*.7)*(20+el*2)+Math.sin(el*2.3)*(10+el);b.v+=(b.off*1.8-acc*.9+wind*.6)*dt;b.off+=b.v*dt;if(Math.abs(b.off)>60){K.sfx('hit');over();}}
 function draw(){sea('#a2d2ff','#0077b6');ctx.fillStyle='#adb5bd';ctx.beginPath();ctx.ellipse(300,840,340,90,0,0,7);ctx.fill();if(!f)return;const x=f.x;ctx.fillStyle='#6c757d';ctx.beginPath();ctx.ellipse(x,700,55,95,0,0,7);ctx.fill();ctx.beginPath();ctx.arc(x,580,40,0,7);ctx.fill();ctx.fillStyle='#495057';ctx.beginPath();ctx.ellipse(x,612,16,10,0,0,7);ctx.fill();ctx.fillStyle='#123';ctx.beginPath();ctx.arc(x-14,570,5,0,7);ctx.arc(x+14,570,5,0,7);ctx.fill();ctx.beginPath();ctx.arc(x,556,7,0,7);ctx.fill();
  const ang=b.off/60*1.2,bx=x+Math.sin(ang)*70,by=550-Math.cos(ang)*70+20;ctx.fillStyle='#ef476f';ctx.beginPath();ctx.arc(bx,by-20,34,0,7);ctx.fill();ctx.fillStyle='#ffd166';ctx.beginPath();ctx.moveTo(bx,by-20);ctx.arc(bx,by-20,34,t*3,t*3+1.2);ctx.fill();ctx.fillStyle='#06d6a0';ctx.beginPath();ctx.moveTo(bx,by-20);ctx.arc(bx,by-20,34,t*3+2.1,t*3+3.3);ctx.fill();
  K.text(ctx,(wind>0?'💨→ ':'← 💨 ')+Math.abs(Math.round(wind)),300,120,26,'#fff');hud('🦭 '+score+' s');}
