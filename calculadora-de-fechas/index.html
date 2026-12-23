@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Calculadora de fechas: días entre fechas, sumar días y edad exacta</title>
-<meta name="description" content="Calculadora de fechas online gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.">
+<title>Calcular días entre dos fechas (naturales y hábiles) – Calculadora de fechas</title>
+<meta name="description" content="¿Cuántos días hay entre dos fechas? Calculadora gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/calculadora-de-fechas/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Calculadora de fechas: días entre fechas, sumar días y edad exacta">
-<meta property="og:description" content="Calculadora de fechas online gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.">
+<meta property="og:title" content="Calcular días entre dos fechas (naturales y hábiles) – Calculadora de fechas">
+<meta property="og:description" content="¿Cuántos días hay entre dos fechas? Calculadora gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/calculadora-de-fechas/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/calculadora-de-fechas/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#e63946">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de fechas", "url": "https://ivanmiazoso.github.io/calculadora-de-fechas/", "description": "Calculadora de fechas online gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de fechas", "url": "https://ivanmiazoso.github.io/calculadora-de-fechas/", "description": "¿Cuántos días hay entre dos fechas? Calculadora gratis: cuenta los días entre dos fechas (naturales y laborables), suma o resta días, calcula tu edad exacta y descubre qué día de la semana fue. Sin registro.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se cuentan los días entre dos fechas?", "acceptedAnswer": {"@type": "Answer", "text": "Restamos la fecha inicial de la final. Por defecto no se cuenta el día de inicio (del 1 al 3 de enero van 2 días), igual que al calcular plazos. Si marcas «Incluir el último día» se suma uno más (1, 2 y 3 de enero = 3 días)."}}, {"@type": "Question", "name": "¿Qué son los días laborables en esta calculadora?", "acceptedAnswer": {"@type": "Answer", "text": "Los días de lunes a viernes. Los sábados y domingos se cuentan aparte. Como los festivos cambian según la comunidad autónoma y el municipio, puedes escribir tus festivos y la calculadora también los descontará."}}, {"@type": "Question", "name": "¿Cómo se calcula la edad exacta?", "acceptedAnswer": {"@type": "Answer", "text": "Contamos los años completos cumplidos, después los meses completos desde el último cumpleaños y por último los días que sobran. También te damos el total de días vividos y cuánto falta para tu próximo cumpleaños."}}, {"@type": "Question", "name": "¿Tiene en cuenta los años bisiestos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Todas las cuentas se hacen con el calendario gregoriano real: un año es bisiesto si es divisible entre 4, salvo los que terminan en 00 y no son divisibles entre 400 (2000 sí fue bisiesto; 1900 no)."}}, {"@type": "Question", "name": "¿Qué es el número de semana?", "acceptedAnswer": {"@type": "Answer", "text": "Usamos la norma ISO 8601, la habitual en Europa: las semanas empiezan en lunes y la semana 1 es la que contiene el primer jueves del año. Por eso algunos días de finales de diciembre o principios de enero pertenecen a la semana de otro año."}}, {"@type": "Question", "name": "¿Se guardan mis fechas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo se calcula en tu navegador y no enviamos ni guardamos ninguna fecha."}}]}</script>
 <style>
 @font-face {
@@ -138,7 +138,7 @@ body{background:#fbf3e4;background-image:radial-gradient(circle at 10% 10%,rgba(
 <header class="top"><div class="wrap topin"><a class="logo" href="./"><span class="mini"><i id="lgM">DIC</i><b id="lgD">16</b></span>Calcula<b>Fechas</b></a><span class="today" id="today"></span></div></header>
 <section class="hero wrap">
  <div class="taco" aria-hidden="true"><div class="rings"><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i></div><div class="sheet" id="sheet"><div class="sm" id="shM">DIC</div><div class="sd" id="shD">16</div><div class="sw" id="shW">miércoles</div></div><div class="sheet back"></div><div class="sheet back b2"></div></div>
- <div class="htxt"><h1>Calculadora de <span>fechas</span></h1><p>Días entre fechas, días laborables, sumar o restar días, edad exacta y qué día de la semana fue. Rápida, gratis y sin registro.</p></div>
+ <div class="htxt"><h1>Calcular <span>días entre fechas</span></h1><p>¿Cuántos días faltan o han pasado? Días naturales y hábiles entre dos fechas, días laborables, sumar o restar días, edad exacta y qué día de la semana fue. Rápida, gratis y sin registro.</p></div>
 </section>
 <nav class="tabs wrap" role="tablist">
  <button type="button" class="on" data-t="dif">📆 Entre fechas</button><button type="button" data-t="sum">➕ Sumar días</button><button type="button" data-t="edad">🎂 Edad</button><button type="button" data-t="info">🔎 Info de un día</button>
