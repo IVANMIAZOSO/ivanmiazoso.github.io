@@ -1,4 +1,4 @@
-window.THEME={"fx": ["entrance", "float"], "confetti": ["#b8860b", "#f5e6b8", "#ffd700", "#ffffff"], "game": false, "sound": false, "deco": ["✨", "👑", "🥂", "💎"], "seasonal": null};
+window.THEME={"fx": ["entrance", "float"], "confetti": ["#8d5a2b", "#2a9d8f", "#ffe066", "#ffffff"], "game": false, "sound": false, "deco": ["📦", "✏️", "🏷️", "📜"], "seasonal": null};
 
 (function(){
   var C=window.THEME||{}; var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
