@@ -1,0 +1,46 @@
+
+.dulces{background:#fff0f6;background-image:radial-gradient(circle at 12% 18%,rgba(255,141,171,.35) 0 90px,transparent 92px),radial-gradient(circle at 88% 12%,rgba(199,125,255,.28) 0 110px,transparent 112px),radial-gradient(circle at 70% 80%,rgba(255,209,102,.30) 0 120px,transparent 122px),linear-gradient(180deg,#ffe3ef 0,#fff5fa 50%,#f9d7ea 100%);color:#5a2140;font-family:"Nunito",sans-serif}
+.dulces h1,.dulces h2,.dulces h3,.dulces .brand,.dulces .ov-box h2,.dulces .gtitle h1{font-family:"Pacifico",cursive;font-weight:400}
+.dulces .tile b,.dulces .play,.dulces .chip{font-family:"Fredoka",Nunito,sans-serif;font-weight:600}
+.dulces a{color:#c2185b}
+.dulces .bar{background:linear-gradient(90deg,#ff5d8f,#c77dff);border-bottom:0;position:relative;box-shadow:0 6px 18px rgba(194,24,91,.25)}
+.dulces .bar::after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:16px;background:radial-gradient(circle at 16px 0,#ff5d8f 0 15px,transparent 16px) 0 0/32px 16px,radial-gradient(circle at 16px 0,#c77dff 0 15px,transparent 16px) 16px 0/32px 16px;pointer-events:none;z-index:3}
+.dulces .brand{color:#fff;font-size:1.6rem;text-shadow:2px 2px 0 rgba(90,33,64,.35)}
+.dulces .brand span{background:none;color:#fff3b0;-webkit-text-fill-color:#fff3b0}
+.dulces .ib{background:#fff;color:#c2185b;border:2px solid #fff3b0;border-radius:50%}
+.dulces .search{background:#fff;border:3px solid #ff8fab;border-radius:999px}
+.dulces .search input{color:#5a2140;font-family:Nunito,sans-serif}.dulces .search input::placeholder{color:#a0607f;opacity:1}
+.dulces .phero{padding-top:2.4rem}
+.dulces .phero h1{color:#ff5d8f;font-size:clamp(2.6rem,8vw,5rem);line-height:1.05;text-shadow:3px 3px 0 #fff,5px 5px 0 #ffd166}
+.dulces .phero h1 .ds{color:#9b5de5;display:inline-block;animation:dwob 3s ease-in-out infinite}
+@keyframes dwob{50%{transform:rotate(3deg) scale(1.04)}}
+.dulces .phero p{color:#6b2a4c;font-size:1.14rem;max-width:740px}
+.dulces .phero .tag{display:inline-block;margin-top:.7rem;background:#fff;color:#c2185b;border:3px dashed #ff8fab;padding:.2rem 1.1rem;border-radius:999px;font:600 1.05rem Fredoka,sans-serif}
+.dulces .chip{background:#fff;color:#5a2140;border:2px solid #ffb3cc;border-radius:999px;font-size:1.02rem;box-shadow:0 3px 0 #ffd6e8}
+.dulces .chip.on{background:linear-gradient(90deg,#ff5d8f,#c77dff);color:#fff;border-color:#fff}
+.dulces .more h2,.dulces .card h2{color:#c2185b;font-size:2rem}.dulces .more h2 small{color:#8a4a6a;font-family:Nunito,sans-serif;font-size:1rem}
+.dulces .grid.big{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.6rem 1.1rem}
+.dulces .tile{position:relative;background:#fff;color:#5a2140;border:3px solid #ffb3cc;border-radius:26px 26px 18px 18px;padding:20px 9px 10px;box-shadow:0 8px 18px -8px rgba(194,24,91,.45);transition:transform .2s;overflow:hidden}
+.dulces .tile::before{content:"";position:absolute;left:-3px;right:-3px;top:-3px;height:22px;background:radial-gradient(circle at 12px 0,#fff 0 11px,transparent 12px) 0 0/24px 22px,#ff8fab;border-bottom:2px solid #ffb3cc}
+.dulces .tile:nth-child(3n+2)::before{background:radial-gradient(circle at 12px 0,#fff 0 11px,transparent 12px) 0 0/24px 22px,#c77dff}
+.dulces .tile:nth-child(3n)::before{background:radial-gradient(circle at 12px 0,#fff 0 11px,transparent 12px) 0 0/24px 22px,#ffd166}
+.dulces .tile:hover{transform:translateY(-6px) rotate(-1deg)}
+.dulces .tile img{border-radius:14px;margin-top:4px}
+.dulces .tile .tt{background:transparent;padding:.45rem .2rem .2rem}
+.dulces .tile b{color:#5a2140;font-size:1.12rem}.dulces .tile small,.dulces .tile p{color:#8a4a6a;font-family:Nunito,sans-serif}
+.dulces .tile .bdg{background:#9b5de5;color:#fff;border-radius:999px}
+.dulces .card{background:#fff;color:#5a2140;border:3px solid #ffd6e8;border-radius:22px;box-shadow:0 8px 20px -10px rgba(194,24,91,.4)}
+.dulces details summary{color:#c2185b}
+.dulces .play{background:linear-gradient(90deg,#ff5d8f,#c77dff);color:#fff;border:0;border-radius:999px;font-size:1.15rem;box-shadow:0 4px 0 #c2185b}
+.dulces #stage{border-radius:24px;box-shadow:0 0 0 8px #fff,0 0 0 14px #ff8fab,0 0 0 18px #c77dff,0 22px 40px rgba(194,24,91,.3);background:#ffe3ef}
+.dulces .gtitle h1{background:none;color:#ff5d8f;-webkit-text-fill-color:#ff5d8f;font-size:clamp(2rem,5.5vw,3.2rem);text-shadow:2px 2px 0 #fff}
+.dulces .gtitle p{color:#6b2a4c}
+.dulces #ov{background:rgba(90,33,64,.35);backdrop-filter:blur(3px)}
+.dulces .ov-box{background:#fff8fb;color:#5a2140;border:4px solid #ff8fab;border-radius:26px;padding:1rem 1.2rem;box-shadow:0 8px 0 #c77dff}
+.dulces .ov-box h2{background:none;color:#ff5d8f;-webkit-text-fill-color:#ff5d8f;font-size:2.2rem}
+.dulces footer{background:#5a2140;color:#ffe3ef;border-top:8px solid #ff8fab}
+.dulces .bgfx i{opacity:.5}
+.dulces .info .card p,.dulces .card li{color:#5a2140}
+.dulces .feat{color:#fff;border-radius:24px;border:4px solid #fff;box-shadow:0 10px 24px -8px rgba(194,24,91,.5)}.dulces .feat .fx{background:linear-gradient(0deg,rgba(90,33,64,.9) 40%,transparent)}.dulces .feat h2{color:#fff3b0}
+@media(max-width:640px){.dulces .bar .brand span{display:inline}.dulces .bar .brand{font-size:1.15rem;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}.dulces .search input{width:24vw;min-width:0}.dulces .grid.big{grid-template-columns:repeat(2,1fr);gap:1.4rem .8rem}.dulces .tile b{font-size:1rem}.dulces .tile small{font-size:.8rem}}
+@media(max-width:560px){.dulces .bar:has(#fs) .brand{flex:1 1 auto}.dulces .bar .ib{flex:0 0 auto}}
