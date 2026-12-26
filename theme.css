@@ -315,6 +315,12 @@ body.themed a.tile[href$="/conversor-numeros-romanos/"] strong{font-family:"Patr
 body.themed a.tile[href$="/test-velocidad-lectura/"]{background:linear-gradient(135deg,#006d77,#0a9396 55%,#94d2bd);color:#ffffff;border:0}
 body.themed a.tile[href$="/test-velocidad-lectura/"] .muted{color:#ffffff;opacity:.9}
 body.themed a.tile[href$="/test-velocidad-lectura/"] strong{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/calculadora-del-sueno/"]{background:linear-gradient(135deg,#0b0c2a,#2b2d6e 60%,#5a4fcf);color:#ffffff;border:0}
+body.themed a.tile[href$="/calculadora-del-sueno/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/calculadora-del-sueno/"] strong{font-family:"Orbitron",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/generador-nombres-mascotas/"]{background:linear-gradient(135deg,#1b4332,#2d6a4f 55%,#95d5b2);color:#ffffff;border:0}
+body.themed a.tile[href$="/generador-nombres-mascotas/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/generador-nombres-mascotas/"] strong{font-family:"Fredoka",sans-serif;font-weight:700;font-size:1.15rem}
 body.themed a.tile{border-radius:20px;padding:1.1rem 1.1rem 1.2rem;box-shadow:0 8px 20px rgba(0,0,0,.15);position:relative;overflow:hidden;transition:transform .18s,box-shadow .18s}
 body.themed a.tile::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.14)}
 body.themed a.tile:hover{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 16px 30px rgba(0,0,0,.22)}
