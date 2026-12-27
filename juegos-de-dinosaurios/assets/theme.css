@@ -1,0 +1,42 @@
+
+.dinos{background:#2a1714;background-image:radial-gradient(circle at 82% 8%,rgba(255,183,3,.22),transparent 34%),linear-gradient(180deg,#3d1a16 0,#6e2b1f 36%,#36221c 100%);background-attachment:fixed;color:#fff5e4;font-family:"Nunito",sans-serif}
+.dinos h1,.dinos h2,.dinos h3,.dinos .brand,.dinos .ov-box h2,.dinos .gtitle h1{font-family:"Baloo 2","Fredoka",cursive;font-weight:800}
+.dinos .tile b,.dinos .play,.dinos .chip{font-family:"Baloo 2",cursive;font-weight:700}
+.dinos a{color:#f4c95d}
+.dinos .bar{background:linear-gradient(90deg,#7a2318,#b83b24,#7a2318);border-bottom:6px solid #f4c95d;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.dinos .brand{color:#fff7e8;font-size:1.72rem;text-shadow:2px 2px 0 #3a120c}
+.dinos .brand span{background:none;color:#f4c95d;-webkit-text-fill-color:#f4c95d}
+.dinos .ib{background:#fff7e8;color:#7a2318;border:2px solid #3a120c;border-radius:12px}
+.dinos .search{background:#fff7e8;border:3px solid #3a120c;border-radius:14px}
+.dinos .search input{color:#2c1810;font-family:Nunito,sans-serif}.dinos .search input::placeholder{color:#7a5646;opacity:1}
+.dinos .phero{padding-top:2.4rem}
+.dinos .phero h1{color:#fff7e8;font-size:clamp(2.5rem,8vw,5rem);line-height:1.02;text-shadow:3px 3px 0 #b83b24,6px 6px 0 #240d09}
+.dinos .phero h1 .ds{color:#f4c95d;display:inline-block;animation:dbob 2.6s ease-in-out infinite}
+@keyframes dbob{50%{transform:translateY(-6px) rotate(1.5deg)}}
+.dinos .phero p{color:#fde6c8;font-size:1.12rem;max-width:740px;font-weight:600}
+.dinos .phero .tag{display:inline-block;margin-top:.7rem;background:#f4c95d;color:#2c1810;border:3px solid #3a120c;padding:.2rem 1.1rem;border-radius:999px;font:800 1.02rem "Baloo 2",cursive;box-shadow:0 4px 0 #3a120c}
+.dinos .chip{background:#4b231b;color:#fff7e8;border:2px solid #e07a2f;border-radius:999px;box-shadow:0 3px 0 #240d09}
+.dinos .chip.on,.dinos .chip:hover{background:#f4c95d;color:#2c1810;border-color:#b83b24}
+.dinos .grid.big{gap:1.3rem}
+.dinos .tile{background:#fff7e8;color:#2c1810;border:3px solid #5c3a2e;border-radius:16px;box-shadow:0 7px 0 #240d09;overflow:hidden}
+.dinos .tile:hover{transform:translateY(-4px);box-shadow:0 11px 0 #240d09}
+.dinos .tile .th{border-bottom:3px solid #5c3a2e}
+.dinos .tile b{color:#2c1810;font-size:1.08rem}
+.dinos .tile small{color:#7a4b3a}
+.dinos .tile .bdg{background:#2a9d8f;color:#fff;border-radius:999px}
+.dinos .card{background:#fff7e8;color:#2c1810;border:3px solid #5c3a2e;border-radius:18px;box-shadow:0 6px 0 #240d09}
+.dinos details summary{color:#b83b24}
+.dinos .play{background:#b83b24;color:#fff;border:3px solid #3a120c;border-radius:12px;box-shadow:0 4px 0 #3a120c;font-size:1.18rem}
+.dinos #stage{border-radius:18px;box-shadow:0 0 0 8px #f4c95d,0 0 0 14px #7a2318,0 22px 40px rgba(0,0,0,.55);background:#4a1c1a}
+.dinos .gtitle h1{background:none;color:#f4c95d;-webkit-text-fill-color:#f4c95d;font-size:clamp(2rem,6vw,3.3rem);text-shadow:2px 2px 0 #240d09}
+.dinos .gtitle p{color:#fde6c8}
+.dinos #ov{background:rgba(36,13,9,.58);backdrop-filter:blur(3px)}
+.dinos .ov-box{background:#fff7e8;color:#2c1810;border:4px solid #5c3a2e;border-radius:20px;padding:1rem 1.2rem;box-shadow:0 8px 0 #b83b24}
+.dinos .ov-box h2{background:none;color:#b83b24;-webkit-text-fill-color:#b83b24;font-size:2.3rem}
+.dinos footer{background:#1f0d0a;color:#fde6c8;border-top:6px solid #f4c95d}
+.dinos .bgfx i{opacity:.4}
+.dinos .info .card p,.dinos .card li{color:#2c1810}
+.dinos .feat{color:#fff;border-radius:20px;border:4px solid #f4c95d;box-shadow:0 8px 0 #240d09}.dinos .feat .fx{background:linear-gradient(0deg,rgba(36,13,9,.92) 40%,transparent)}.dinos .feat h2{color:#f4c95d}
+@media(max-width:640px){.dinos .bar .brand span{display:inline}.dinos .bar .brand{font-size:1.1rem;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}.dinos .search input{width:22vw;min-width:0}.dinos .grid.big{grid-template-columns:repeat(2,1fr);gap:1.1rem .75rem}.dinos .tile b{font-size:1rem}.dinos .tile small{font-size:.8rem}}
+@media(max-width:560px){.dinos .bar:has(#fs) .brand{flex:1 1 auto}.dinos .bar .ib{flex:0 0 auto}}
+@media(max-width:480px){.dinos .bar .brand{font-size:.88rem;letter-spacing:0}.dinos .search input{width:15vw}.dinos .search{padding:.1rem .45rem}}
