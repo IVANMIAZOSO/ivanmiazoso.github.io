@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cartones de bingo para imprimir gratis + bombo online con voz</title>
-<meta name="description" content="Generador de cartones de bingo de 90 bolas para imprimir gratis (6 por hoja, todos distintos) y bombo online que canta los números en voz alta y comprueba línea y bingo. Para Navidad, clase o familia.">
+<title>Bingo online gratis: cartones de bingo para imprimir y bombo con voz</title>
+<meta name="description" content="Bingo online gratis para Nochevieja, Reyes, clase o familia: crea cartones de bingo de 90 bolas para imprimir y juega con el bombo que canta los números en voz alta.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/generador-cartones-bingo/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Cartones de bingo para imprimir gratis + bombo online con voz">
-<meta property="og:description" content="Generador de cartones de bingo de 90 bolas para imprimir gratis (6 por hoja, todos distintos) y bombo online que canta los números en voz alta y comprueba línea y bingo. Para Navidad, clase o familia.">
+<meta property="og:title" content="Bingo online gratis: cartones de bingo para imprimir y bombo con voz">
+<meta property="og:description" content="Bingo online gratis para Nochevieja, Reyes, clase o familia: crea cartones de bingo de 90 bolas para imprimir y juega con el bombo que canta los números en voz alta.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/generador-cartones-bingo/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/generador-cartones-bingo/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1a0b2e">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de cartones de bingo", "url": "https://ivanmiazoso.github.io/generador-cartones-bingo/", "description": "Generador de cartones de bingo de 90 bolas para imprimir gratis (6 por hoja, todos distintos) y bombo online que canta los números en voz alta y comprueba línea y bingo. Para Navidad, clase o familia.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de cartones de bingo", "url": "https://ivanmiazoso.github.io/generador-cartones-bingo/", "description": "Bingo online gratis para Nochevieja, Reyes, clase o familia: crea cartones de bingo de 90 bolas para imprimir y juega con el bombo que canta los números en voz alta.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo son los cartones?", "acceptedAnswer": {"@type": "Answer", "text": "Son cartones de bingo español de 90 bolas: 3 filas y 9 columnas, 15 números por cartón y 5 por fila. La primera columna va del 1 al 9, la segunda del 10 al 19… y la última del 80 al 90."}}, {"@type": "Question", "name": "¿Cuántos cartones puedo imprimir?", "acceptedAnswer": {"@type": "Answer", "text": "Hasta 60 a la vez, todos distintos. Se imprimen 6 por hoja A4. También puedes jugar con el cartón en el móvil tocando los números para marcarlos."}}, {"@type": "Question", "name": "¿Cómo funciona el bombo?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa «Sacar bola» (o activa el modo automático) y el bombo saca un número al azar sin repetir, lo canta en voz alta si lo activas y lo marca en el panel del 1 al 90."}}, {"@type": "Question", "name": "¿Cómo compruebo si un cartón tiene línea o bingo?", "acceptedAnswer": {"@type": "Answer", "text": "Cada cartón lleva su serie y su número. En la pestaña «Bombo», escribe el número del cartón en «Comprobar cartón» y verás qué números han salido y si ya tiene línea o bingo."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, totalmente gratis y sin registro. No es un juego de apuestas: es para jugar en familia, en clase o con amigos."}}]}</script>
 <style>
 @font-face {
@@ -165,6 +165,9 @@ h1 span{display:block;font-family:var(--fb);font-weight:800;font-size:.45em;colo
   <div class="cols" id="cols" aria-label="Color"></div>
   <button type="button" id="gen" class="pri">🎲 Generar</button><button type="button" id="prt" class="sec">🖨️ Imprimir / PDF</button>
  </div>
+<div class="noprint" id="bingoOcc" style="display:flex;gap:.45rem;flex-wrap:wrap;align-items:center;margin:0 0 1rem"><span style="font-weight:800">Título rápido:</span><button type="button" data-o="Bingo de Nochevieja 🎆">🎆 Nochevieja</button><button type="button" data-o="Bingo de Reyes 👑">👑 Reyes</button><button type="button" data-o="Bingo de cumpleaños 🎂">🎂 Cumpleaños</button><button type="button" data-o="Bingo en clase 📚">📚 Clase</button><button type="button" data-o="Bingo en familia ❤️">❤️ Familia</button></div>
+<style>#bingoOcc button{border:1px solid rgba(255,209,102,.7);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:.35rem .8rem;font:inherit;font-size:.9rem;cursor:pointer}#bingoOcc button:hover,#bingoOcc button[aria-pressed=true]{background:#ffd166;color:#2a1440}</style>
+<script>document.addEventListener('DOMContentLoaded',function(){const bs=[...document.querySelectorAll('#bingoOcc button')];bs.forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.o;document.getElementById('ti').value=t;document.querySelectorAll('#cards .ch b').forEach(x=>x.textContent=t);bs.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}));});</script>
  <p class="hint noprint">Consejo: en el móvil, toca los números de tu cartón para marcarlos mientras juegas.</p>
  <div id="cards" class="cards"></div>
 </section>
