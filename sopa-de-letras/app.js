@@ -14,13 +14,14 @@ function dayNum(){ const d=new Date(); return Math.floor((Date.UTC(d.getFullYear
 let _ac=null; function beep(f=660,ms=120,type='sine',vol=.08){ try{ _ac=_ac||new (window.AudioContext||window.webkitAudioContext)(); const o=_ac.createOscillator(),g=_ac.createGain(); o.type=type;o.frequency.value=f;g.gain.value=vol;o.connect(g);g.connect(_ac.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,_ac.currentTime+ms/1000);o.stop(_ac.currentTime+ms/1000+.02);}catch(e){} }
 function shuffle(a,r=Math.random){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(r()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 
-const TH={"Navidad": ["TURRÓN", "VILLANCICO", "BELÉN", "REYES", "ESTRELLA", "CAMPANA", "REGALO", "NIEVE", "ZAMBOMBA", "MAZAPÁN", "PASTORES", "ÁRBOL"], "Animales": ["ELEFANTE", "JIRAFA", "CANGURO", "PINGÜINO", "TORTUGA", "DELFÍN", "LEÓN", "CEBRA", "BÚHO", "ARDILLA", "MURCIÉLAGO", "LINCE"], "Cocina española": ["PAELLA", "TORTILLA", "GAZPACHO", "CROQUETA", "JAMÓN", "CHURROS", "FABADA", "PULPO", "CALAMARES", "SALMOREJO", "COCIDO", "ALIOLI"], "Deportes": ["FÚTBOL", "TENIS", "PÁDEL", "BALONCESTO", "NATACIÓN", "CICLISMO", "BALONMANO", "GOLF", "RUGBY", "ESGRIMA", "ATLETISMO", "VOLEIBOL"], "Países": ["ESPAÑA", "PORTUGAL", "FRANCIA", "ITALIA", "MÉXICO", "ARGENTINA", "PERÚ", "JAPÓN", "CHINA", "EGIPTO", "CANADÁ", "GRECIA"], "Profesiones": ["MÉDICO", "MAESTRA", "BOMBERO", "CARPINTERO", "ENFERMERA", "PANADERO", "PILOTO", "ABOGADA", "COCINERO", "FONTANERO", "DENTISTA", "POLICÍA"], "En el cole": ["PIZARRA", "LÁPIZ", "MOCHILA", "CUADERNO", "RECREO", "ESTUCHE", "GOMA", "REGLA", "COMPÁS", "PUPITRE", "TIJERAS", "PATIO"], "Naturaleza": ["MONTAÑA", "RÍO", "BOSQUE", "VOLCÁN", "CASCADA", "DESIERTO", "PLAYA", "SELVA", "LAGO", "PRADERA", "ISLA", "GLACIAR"]};
+const TH={"Navidad": ["TURRÓN", "VILLANCICO", "BELÉN", "REYES", "ESTRELLA", "CAMPANA", "REGALO", "NIEVE", "ZAMBOMBA", "MAZAPÁN", "PASTORES", "ÁRBOL"], "Animales": ["ELEFANTE", "JIRAFA", "CANGURO", "PINGÜINO", "TORTUGA", "DELFÍN", "LEÓN", "CEBRA", "BÚHO", "ARDILLA", "MURCIÉLAGO", "LINCE"], "Cocina española": ["PAELLA", "TORTILLA", "GAZPACHO", "CROQUETA", "JAMÓN", "CHURROS", "FABADA", "PULPO", "CALAMARES", "SALMOREJO", "COCIDO", "ALIOLI"], "Deportes": ["FÚTBOL", "TENIS", "PÁDEL", "BALONCESTO", "NATACIÓN", "CICLISMO", "BALONMANO", "GOLF", "RUGBY", "ESGRIMA", "ATLETISMO", "VOLEIBOL"], "Países": ["ESPAÑA", "PORTUGAL", "FRANCIA", "ITALIA", "MÉXICO", "ARGENTINA", "PERÚ", "JAPÓN", "CHINA", "EGIPTO", "CANADÁ", "GRECIA"], "Profesiones": ["MÉDICO", "MAESTRA", "BOMBERO", "CARPINTERO", "ENFERMERA", "PANADERO", "PILOTO", "ABOGADA", "COCINERO", "FONTANERO", "DENTISTA", "POLICÍA"], "En el cole": ["PIZARRA", "LÁPIZ", "MOCHILA", "CUADERNO", "RECREO", "ESTUCHE", "GOMA", "REGLA", "COMPÁS", "PUPITRE", "TIJERAS", "PATIO"], "Naturaleza": ["MONTAÑA", "RÍO", "BOSQUE", "VOLCÁN", "CASCADA", "DESIERTO", "PLAYA", "SELVA", "LAGO", "PRADERA", "ISLA", "GLACIAR"], "Reyes Magos": ["ROSCÓN", "CAMELLO", "CARROZA", "CORONA", "MELCHOR", "GASPAR", "BALTASAR", "CARAMELO", "PAJE", "ZAPATO", "JUGUETE", "CARTA"], "Año Nuevo": ["ENERO", "PROPÓSITO", "UVAS", "CAMPANADAS", "FIESTA", "BRINDIS", "DESEO", "CALENDARIO", "INVIERNO", "CONFETI", "ABRAZO", "FUEGOS"], "Espacio": ["PLANETA", "COMETA", "SATURNO", "GALAXIA", "COHETE", "LUNA", "ESTRELLA", "METEORO", "ÓRBITA", "NEPTUNO", "MARTE", "SOL"]};
 
 const LV=[{n:10,dirs:[[0,1],[1,0],[1,1]],max:7},{n:12,dirs:[[0,1],[1,0],[1,1],[-1,1],[0,-1]],max:9},{n:14,dirs:[[0,1],[1,0],[1,1],[-1,1],[0,-1],[-1,0],[-1,-1],[1,-1]],max:10}];
 const COLS=['#ffd23f','#7bdff2','#f49cbb','#b2f7a1','#ffb347','#c3a6ff','#ff6b6b','#5ce1e6','#ffe066','#a0e426','#f4a261','#9bf6ff'];
 const norm=w=>w.toUpperCase().normalize('NFD').replace(/(?!\u0303)[\u0300-\u036f]/g,'').normalize('NFC').replace(/[^A-ZÑ]/g,'');
 const KEYS=Object.keys(TH); const day=dayNum();
-let lvl=+(localStorage.getItem('sopa-lvl')||1), theme=KEYS[((day%KEYS.length)+KEYS.length)%KEYS.length], seed=day+1000, daily=true;
+const DAILY29=KEYS.slice(0,8);
+let lvl=+(localStorage.getItem('sopa-lvl')||1), theme=DAILY29[((day%DAILY29.length)+DAILY29.length)%DAILY29.length], seed=day+1000, daily=true;
 let G,W,found,t0,timer,N;
 const ABC='AAAAABCDEEEEEFGHIIIJLLMNNÑOOOOPQRRRSSSTTUUUVYZ';
 function build(){ const L=LV[lvl]; N=L.n; const r=rng(seed*31+lvl*7+KEYS.indexOf(theme));
@@ -35,7 +36,7 @@ function build(){ const L=LV[lvl]; N=L.n; const r=rng(seed*31+lvl*7+KEYS.indexOf
     if(ok){ W=placed; break; } }
   for(let i=0;i<N;i++) for(let j=0;j<N;j++) if(!G[i][j]) G[i][j]=ABC[Math.floor(r()*ABC.length)];
   found=new Set(); render(); clearInterval(timer); t0=null; $('#time').textContent='0:00'; $('#win').classList.add('hidden'); showBest(); }
-function render(){ const g=$('#grid'); g.style.gridTemplateColumns=`repeat(${N},1fr)`; g.innerHTML='';
+function render(){ const g=$('#grid'); g.style.gridTemplateColumns=`repeat(${N},minmax(0,1fr))`; g.innerHTML='';
   G.forEach((row,i)=>row.forEach((ch,j)=>{ const d=document.createElement('div'); d.className='cell'; d.textContent=ch; d.dataset.r=i; d.dataset.c=j; g.appendChild(d); }));
   $('#ov').setAttribute('viewBox',`0 0 ${N} ${N}`); $('#ov').innerHTML='';
   const ws=W.slice().sort((a,b)=>a.d.localeCompare(b.d,'es'));
@@ -71,6 +72,6 @@ $('#hint').onclick=()=>{ const o=W.find(o=>!found.has(o.w)); if(!o) return; cons
 $('#newb').onclick=()=>{ daily=false; seed=Math.floor(Math.random()*1e9); theme=$('#tsel').value==='hoy'?KEYS[Math.floor(Math.random()*KEYS.length)]:$('#tsel').value; build(); };
 $('#prt').onclick=()=>print();
 $('#tsel').innerHTML='<option value="hoy">📅 Sopa del día</option>'+KEYS.map(k=>`<option>${k}</option>`).join('');
-$('#tsel').onchange=e=>{ if(e.target.value==='hoy'){ daily=true; seed=day+1000; theme=KEYS[((day%KEYS.length)+KEYS.length)%KEYS.length]; } else { daily=false; theme=e.target.value; seed=Math.floor(Math.random()*1e9); } build(); };
+$('#tsel').onchange=e=>{ if(e.target.value==='hoy'){ daily=true; seed=day+1000; theme=DAILY29[((day%DAILY29.length)+DAILY29.length)%DAILY29.length]; } else { daily=false; theme=e.target.value; seed=Math.floor(Math.random()*1e9); } build(); };
 $$('#lvl button').forEach(b=>{ b.classList.toggle('on',+b.dataset.l===lvl); b.onclick=()=>{ lvl=+b.dataset.l; localStorage.setItem('sopa-lvl',lvl); $$('#lvl button').forEach(x=>x.classList.toggle('on',x===b)); build(); }; });
 build();

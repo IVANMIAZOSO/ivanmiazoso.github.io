@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sopa de letras online gratis: reto diario por temas</title>
-<meta name="description" content="Sopa de letras online gratis en español: una sopa nueva cada día con tema distinto, sopas ilimitadas, 3 niveles, pistas, récord y versión para imprimir. Juega en el móvil o en el ordenador.">
+<title>Sopas de letras online gratis para imprimir: niños, adultos y Reyes</title>
+<meta name="description" content="Sopas de letras en español gratis: elige entre 11 temas, como Reyes Magos, Año Nuevo o animales, activa la letra grande e imprime las que quieras.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/sopa-de-letras/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Sopa de letras online gratis: reto diario por temas">
-<meta property="og:description" content="Sopa de letras online gratis en español: una sopa nueva cada día con tema distinto, sopas ilimitadas, 3 niveles, pistas, récord y versión para imprimir. Juega en el móvil o en el ordenador.">
+<meta property="og:title" content="Sopas de letras online gratis para imprimir: niños, adultos y Reyes">
+<meta property="og:description" content="Sopas de letras en español gratis: elige entre 11 temas, como Reyes Magos, Año Nuevo o animales, activa la letra grande e imprime las que quieras.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/sopa-de-letras/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/sopa-de-letras/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2b2118">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Sopa de letras", "url": "https://ivanmiazoso.github.io/sopa-de-letras/", "description": "Sopa de letras online gratis en español: una sopa nueva cada día con tema distinto, sopas ilimitadas, 3 niveles, pistas, récord y versión para imprimir. Juega en el móvil o en el ordenador.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Sopa de letras", "url": "https://ivanmiazoso.github.io/sopa-de-letras/", "description": "Sopas de letras en español gratis: elige entre 11 temas, como Reyes Magos, Año Nuevo o animales, activa la letra grande e imprime las que quieras.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se juega a la sopa de letras?", "acceptedAnswer": {"@type": "Answer", "text": "Busca en la cuadrícula las palabras de la lista. Pueden estar en horizontal, vertical o diagonal, y también al revés. Arrastra el dedo o el ratón desde la primera hasta la última letra (o toca la primera y luego la última)."}}, {"@type": "Question", "name": "¿Hay una sopa de letras nueva cada día?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La sopa del día cambia a medianoche y es igual para todos, con un tema distinto. También puedes generar sopas ilimitadas de cualquier tema."}}, {"@type": "Question", "name": "¿Las tildes cuentan?", "acceptedAnswer": {"@type": "Answer", "text": "En la cuadrícula las letras van sin tilde, como en las sopas de letras de los periódicos; la Ñ sí se mantiene."}}, {"@type": "Question", "name": "¿Se puede imprimir?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: pulsa «Imprimir» y saldrá la cuadrícula con la lista de palabras, ideal para clase o para mayores."}}, {"@type": "Question", "name": "¿Sirve para niños?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, hay temas sencillos como animales o el cole, y el nivel fácil usa una cuadrícula más pequeña y sin palabras al revés."}}]}</script>
 <style>
 @font-face {
@@ -152,6 +152,15 @@ select{font:inherit;font-weight:600;padding:.55rem .7rem;border:2px solid #2b211
 <main class="wrap">
 <section class="head"><div><p class="date" id="date"></p><h1>Sopa de letras de hoy: <span id="theme"></span></h1></div>
 <div class="opts noprint"><select id="tsel" aria-label="Tema"></select><div class="seg" id="lvl"><button type="button" data-l="0">Fácil</button><button type="button" data-l="1" class="on">Normal</button><button type="button" data-l="2">Difícil</button></div></div></section>
+<div id="sopaQuick" class="noprint" aria-label="Temas rápidos"><span>Elige un tema:</span><button type="button" data-theme29="Reyes Magos">Reyes Magos</button><button type="button" data-theme29="Año Nuevo">Año Nuevo</button><button type="button" data-theme29="Espacio">Espacio</button><button type="button" data-theme29="Navidad">Navidad</button><button type="button" data-theme29="Animales">Animales</button><button type="button" data-theme29="En el cole">En el cole</button><button type="button" data-theme29="Naturaleza">Naturaleza</button><button type="button" id="sopaBig" aria-pressed="false">Aa Letra grande</button></div>
+<style>#sopaQuick{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center;margin:0 0 1rem}#sopaQuick span{font-weight:800;font-size:.9rem}#sopaQuick button{border:2px solid #173f5f;background:#fff;color:#173f5f;border-radius:99px;padding:.3rem .75rem;font-size:.85rem;font-weight:700}#sopaQuick button[aria-pressed=true],#sopaQuick button:hover{background:#ffd23f}body.sopa-big .cell{font-weight:900;font-size:clamp(1.1rem,4.5vw,1.65rem);min-width:0}body.sopa-big .words{font-size:1.2rem;font-weight:800}</style>
+<script>document.addEventListener('DOMContentLoaded',function(){
+document.querySelectorAll('[data-theme29]').forEach(b=>b.addEventListener('click',function(){const s=document.getElementById('tsel');s.value=b.dataset.theme29;s.dispatchEvent(new Event('change',{bubbles:true}));}));
+const big=document.getElementById('sopaBig');
+function setBig(on){document.body.classList.toggle('sopa-big',on);big.setAttribute('aria-pressed',String(on));try{localStorage.setItem('sopa-big',on?'1':'0');}catch(e){}}
+let saved=false;try{saved=localStorage.getItem('sopa-big')==='1';}catch(e){}setBig(saved);
+big.addEventListener('click',function(){setBig(!document.body.classList.contains('sopa-big'));});
+});</script>
 <section class="board">
  <div class="paper"><div class="gwrap" id="gwrap"><div id="grid" class="grid"></div><svg id="ov" class="ov" aria-hidden="true"></svg></div></div>
  <aside class="side">
