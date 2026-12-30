@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generador de equipos aleatorios y equilibrados (gratis)</title>
-<meta name="description" content="Generador de equipos aleatorios: pega la lista y haz equipos al azar o equilibrados por nivel, con porteros repartidos. Para fútbol sala, pádel, clase o juegos. Comparte por WhatsApp, sin registro.">
+<title>Hacer equipos aleatorios online: sorteo de grupos y parejas gratis</title>
+<meta name="description" content="¿Cómo hacer equipos aleatorios online? Escribe los nombres y sortea equipos equilibrados, grupos para clase o parejas de pádel. Guarda tus listas y compártelas gratis, sin registro.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/generador-de-equipos/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Generador de equipos aleatorios y equilibrados (gratis)">
-<meta property="og:description" content="Generador de equipos aleatorios: pega la lista y haz equipos al azar o equilibrados por nivel, con porteros repartidos. Para fútbol sala, pádel, clase o juegos. Comparte por WhatsApp, sin registro.">
+<meta property="og:title" content="Hacer equipos aleatorios online: sorteo de grupos y parejas gratis">
+<meta property="og:description" content="¿Cómo hacer equipos aleatorios online? Escribe los nombres y sortea equipos equilibrados, grupos para clase o parejas de pádel. Guarda tus listas y compártelas gratis, sin registro.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/generador-de-equipos/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/generador-de-equipos/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2a9d4b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de equipos", "url": "https://ivanmiazoso.github.io/generador-de-equipos/", "description": "Generador de equipos aleatorios: pega la lista y haz equipos al azar o equilibrados por nivel, con porteros repartidos. Para fútbol sala, pádel, clase o juegos. Comparte por WhatsApp, sin registro.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de equipos", "url": "https://ivanmiazoso.github.io/generador-de-equipos/", "description": "¿Cómo hacer equipos aleatorios online? Escribe los nombres y sortea equipos equilibrados, grupos para clase o parejas de pádel. Guarda tus listas y compártelas gratis, sin registro.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo hago equipos al azar?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe o pega los nombres (uno por línea, o separados por comas), elige cuántos equipos quieres o cuántas personas por equipo y pulsa «Sortear equipos». Puedes repetir el sorteo las veces que quieras."}}, {"@type": "Question", "name": "¿Cómo hago equipos equilibrados?", "acceptedAnswer": {"@type": "Answer", "text": "Añade un nivel del 1 al 5 detrás de cada nombre (por ejemplo «Lucía 5» o «Pablo 2») y activa «Equilibrar por nivel». El generador reparte primero a los mejores para que la suma de nivel de cada equipo quede lo más pareja posible."}}, {"@type": "Question", "name": "¿Y los porteros?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe (P) junto al nombre de los porteros, por ejemplo «Marta (P)». Se reparten primero, uno por equipo, para que ningún equipo se quede con dos y otro con ninguno."}}, {"@type": "Question", "name": "¿Puedo pegar la lista del grupo de WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Se ignoran números de lista, guiones, emojis de confirmación (✅) y líneas vacías, así que puedes pegar la lista tal cual."}}, {"@type": "Question", "name": "¿Sirve para clase?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: para hacer grupos de trabajo, parejas o equipos de educación física. Al terminar, copia o comparte el resultado para que todo el mundo lo vea."}}]}</script>
 <style>
 @font-face {
@@ -138,7 +138,7 @@ textarea:focus{outline:none;border-color:var(--accent)}
 <body class="themed custom t-generador-de-equipos "><!--custom-design-->
 
 <header class="pitchtop"><div class="wrap ptin"><a class="logo" href="./"><span class="ball">⚽</span>SORTEO<b>FC</b></a><span class="board"><span id="sb1">0</span><i>:</i><span id="sb2">0</span></span></div>
-<div class="wrap hero"><h1>Generador de equipos aleatorios</h1><p>Pega la lista, elige cuántos equipos y… ¡que ruede el balón! Equipos al azar o equilibrados por nivel, con porteros repartidos.</p></div>
+<div class="wrap hero"><h1>Hacer equipos aleatorios online</h1><p>Pega la lista, elige cuántos equipos y… ¡que ruede el balón! Equipos al azar o equilibrados por nivel, con porteros repartidos.</p></div>
 <div class="lines" aria-hidden="true"><span class="cc"></span><span class="mid"></span></div></header>
 <main class="wrap">
 <section class="panel">
@@ -166,9 +166,60 @@ Iker 2</textarea>
  </div>
 </section>
 <section id="out" class="out hidden" aria-live="polite"><div class="oh"><h2>Equipos</h2><div class="oa"><button type="button" id="again">🔁 Repetir sorteo</button><button type="button" id="copy">📋 Copiar</button><a id="wa" target="_blank" rel="noopener">WhatsApp</a></div></div><div id="teams" class="teams"></div></section>
+<section class="extra30" id="extra30"><h2>Guarda tus grupos y reutiliza las listas</h2>
+<p>Guarda el grupo actual para no volver a escribir los nombres en el próximo partido, clase o fiesta.</p>
+<div class="e30row"><button type="button" data-preset="2">⚽ Fútbol: 2 equipos</button><button type="button" data-preset="2,2">🏸 Pádel: 4 jugadores</button><button type="button" data-pairs="1">📚 Clase: parejas</button></div>
+<div class="e30row" style="margin-top:.8rem"><button type="button" id="e30save">💾 Guardar lista actual</button><button type="button" id="e30clear">🧹 Vaciar para escribir mi lista</button></div>
+<div class="e30row" id="e30saved" style="margin-top:.8rem"></div>
+<p id="e30msg" role="status"></p></section><style>
+.extra30{border:2px solid var(--card-border,rgba(100,100,120,.25));background:var(--card,#fff);color:var(--ink,#222);border-radius:18px;padding:1.2rem;margin:1.2rem 0}
+.extra30 h2{margin:0 0 .5rem;font-size:1.35rem;line-height:1.2}
+.extra30 p{margin:.4rem 0 .8rem}
+.extra30 .e30row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.extra30 button{border:2px solid currentColor;background:transparent;color:inherit;border-radius:99px;padding:.4rem .85rem;font-weight:700;font-size:.9rem;max-width:100%}
+.extra30 button:hover{filter:brightness(.95)}
+.extra30 .e30table{width:100%;border-collapse:collapse;font-size:.94rem}
+.extra30 th,.extra30 td{padding:.4rem .35rem;border-bottom:1px solid rgba(120,120,120,.25);text-align:center}
+.extra30 li{margin:.25rem 0}
+#e30msg{min-height:1.3em;margin-top:.6rem;font-weight:700}
+</style><script>
+document.addEventListener('DOMContentLoaded',function(){
+const g=id=>document.getElementById(id),key='equipos-listas-guardadas';
+let saved=[];try{const v=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(v))saved=v.filter(x=>x&&typeof x.name==='string'&&typeof x.text==='string');}catch(e){}
+function persist(){try{localStorage.setItem(key,JSON.stringify(saved));return true;}catch(e){g('e30msg').textContent='No se pudo guardar la lista en este navegador.';return false;}}
+function setText(t){g('names').value=t;g('names').dispatchEvent(new Event('input',{bubbles:true}));}
+function render(){const box=g('e30saved');box.textContent='';saved.forEach((x,i)=>{
+ const wrap=document.createElement('span');wrap.className='e30row';
+ const b=document.createElement('button');b.type='button';b.textContent='📂 '+x.name;b.style.overflowWrap='anywhere';
+ b.onclick=()=>{setText(x.text);g('e30msg').textContent='Lista cargada: '+x.name;};
+ const d=document.createElement('button');d.type='button';d.textContent='×';d.setAttribute('aria-label','Eliminar lista '+x.name);
+ d.onclick=()=>{saved.splice(i,1);persist();render();};wrap.append(b,d);box.appendChild(wrap);});}
+g('e30save').onclick=()=>{const text=g('names').value.trim();if(!text){g('e30msg').textContent='Escribe al menos un nombre antes de guardar.';return;}
+ const name=(prompt('Nombre para esta lista:','Mi grupo '+(saved.length+1))||'').trim().slice(0,40);if(!name)return;
+ const ex=saved.findIndex(x=>x.name===name);if(ex>=0)saved[ex].text=text;else{if(saved.length>=10){g('e30msg').textContent='Puedes guardar hasta 10 listas. Elimina una para guardar otra.';return;}saved.push({name,text});}
+ if(persist())g('e30msg').textContent='Lista guardada en este navegador: '+name;render();};
+g('e30clear').onclick=()=>{setText('');g('out').classList.add('hidden');g('names').focus();g('e30msg').textContent='Lista vacía. Escribe los nombres de los participantes.';};
+document.querySelectorAll('#extra30 [data-preset]').forEach(b=>b.onclick=()=>{
+ const teams=document.querySelector('#modeSeg [data-m="t"]');if(teams)teams.click();
+ let guard=0;while(Number(g('nv').textContent)>2&&guard++<100)g('dn').click();guard=0;
+ while(Number(g('nv').textContent)<2&&guard++<100)g('up').click();
+ if(b.dataset.preset==='2,2'){setText('Jugador A\nJugador B\nJugador C\nJugador D');g('e30msg').textContent='Preparado para dos parejas de pádel. Cambia los nombres y pulsa «Sortear equipos».';}
+ else g('e30msg').textContent='Preparado para sortear 2 equipos.';
+ g('names').scrollIntoView({block:'center',behavior:'smooth'});
+});
+document.querySelector('#extra30 [data-pairs]').onclick=()=>{
+ document.querySelector('#modeSeg [data-m="p"]').click();
+ let guard=0;while(Number(g('nv').textContent)>2&&guard++<100)g('dn').click();guard=0;
+ while(Number(g('nv').textContent)<2&&guard++<100)g('up').click();
+ g('gk').checked=false;g('e30msg').textContent='Preparado para formar parejas. Pulsa «Sortear equipos».';
+ g('names').scrollIntoView({block:'center',behavior:'smooth'});
+};
+render();
+});
+</script>
 </main>
 
-<section class="seo wrap" id="info"><article class="seo-card"><h2>Generador de equipos aleatorios y equilibrados</h2>
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Hacer equipos aleatorios online y equilibrados</h2>
 <p>¿Pachanga de fútbol sala el jueves, grupos de trabajo en clase o un torneo de pádel por parejas? Pega la lista, elige el número de equipos y deja que el sorteo decida, sin discusiones. Cada equipo recibe un color y un nombre divertido, y el resultado se comparte por WhatsApp con un toque.</p>
 <p>Si quieres partidos igualados, puntúa a cada jugador del 1 al 5 y activa <b>Equilibrar por nivel</b>; si hay porteros, márcalos con <b>(P)</b> para que se repartan uno por equipo.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo hago equipos al azar?</summary><p>Escribe o pega los nombres (uno por línea, o separados por comas), elige cuántos equipos quieres o cuántas personas por equipo y pulsa «Sortear equipos». Puedes repetir el sorteo las veces que quieras.</p></details><details><summary>¿Cómo hago equipos equilibrados?</summary><p>Añade un nivel del 1 al 5 detrás de cada nombre (por ejemplo «Lucía 5» o «Pablo 2») y activa «Equilibrar por nivel». El generador reparte primero a los mejores para que la suma de nivel de cada equipo quede lo más pareja posible.</p></details><details><summary>¿Y los porteros?</summary><p>Escribe (P) junto al nombre de los porteros, por ejemplo «Marta (P)». Se reparten primero, uno por equipo, para que ningún equipo se quede con dos y otro con ninguno.</p></details><details><summary>¿Puedo pegar la lista del grupo de WhatsApp?</summary><p>Sí. Se ignoran números de lista, guiones, emojis de confirmación (✅) y líneas vacías, así que puedes pegar la lista tal cual.</p></details><details><summary>¿Sirve para clase?</summary><p>Sí: para hacer grupos de trabajo, parejas o equipos de educación física. Al terminar, copia o comparte el resultado para que todo el mundo lo vea.</p></details></div></section>
 <nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/ruleta-de-menus/"><span>🍽️</span>Ruleta de menús</a><a href="https://ivanmiazoso.github.io/amigo-invisible/"><span>🎁</span>Amigo invisible online</a><a href="https://ivanmiazoso.github.io/dividir-cuenta-restaurante/"><span>🧾</span>Divide la cuenta</a><a href="https://ivanmiazoso.github.io/generador-cartones-bingo/"><span>🎱</span>Cartones de bingo + bombo</a></div></nav>

@@ -1,0 +1,80 @@
+
+.cocina30{--ink:#3b211b;background:#fff8e8;color:#3b211b;font-family:"Rubik",sans-serif}
+.cocina30 h1,.cocina30 h2,.cocina30 h3,.cocina30 .brand,.cocina30 .ov-box h2,.cocina30 .gtitle h1{font-family:"Lobster","Pacifico",cursive;font-weight:700}
+.cocina30 a{color:#176b6b}
+.cocina30 .bar{background:#b83232;border-bottom:4px solid #ffca58;box-shadow:0 4px 15px rgba(0,0,0,.15)}
+.cocina30 .brand{color:#fffdf5;font-size:1.35rem}
+.cocina30 .brand span,.cocina30 .brand span span{background:none;color:#fffdf5;-webkit-text-fill-color:#fffdf5}
+.cocina30 .ib{background:#fffdf5;color:#3b211b;border:2px solid #176b6b;border-radius:12px}
+.cocina30 .search{background:#fffdf5;border:2px solid #ffca58;border-radius:12px}
+.cocina30 .search input{color:#3b211b}.cocina30 .search input::placeholder{color:#685448;opacity:1}
+.cocina30 .phero{position:relative;margin-top:1.2rem;text-align:left;padding:3rem 42% 3rem 2.5rem;min-height:370px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border:3px solid #176b6b}
+.cocina30 .phero h1{font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:1.05;text-shadow:none;letter-spacing:0}
+.cocina30 .phero p{margin:1rem 0 0;max-width:560px;opacity:1}
+.cocina30 .phero .tag{display:inline-block;margin-top:.9rem;padding:.25rem 1rem;background:#ffca58;color:#3b211b;font-weight:800;border-radius:12px}
+.cocina30 .phero::after{content:"";position:absolute;right:3%;top:50%;width:min(34%,350px);aspect-ratio:360/340;transform:translateY(-50%);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20360%20340%27%3E%0A%3Ccircle%20cx%3D%27180%27%20cy%3D%27180%27%20r%3D%27150%27%20fill%3D%27%23ffca58%27%2F%3E%0A%3Cg%20fill%3D%27none%27%20stroke%3D%27%23b83232%27%20stroke-width%3D%273%27%20stroke-dasharray%3D%272%2012%27%20stroke-linecap%3D%27round%27%3E%3Ccircle%20cx%3D%27180%27%20cy%3D%27180%27%20r%3D%27136%27%2F%3E%3C%2Fg%3E%0A%3Cpath%20d%3D%27M120%2065q-15-20%200-35M180%2055q-15-20%200-35M240%2065q-15-20%200-35%27%20fill%3D%27none%27%20stroke%3D%27%23fffdf2%27%20stroke-width%3D%278%27%20stroke-linecap%3D%27round%27%2F%3E%0A%3Cg%20stroke%3D%27%233b211b%27%20stroke-width%3D%276%27%20stroke-linejoin%3D%27round%27%3E%0A%3Cpath%20d%3D%27M255%20235L335%20200Q350%20198%20348%20214L270%20265Z%27%20fill%3D%27%233b211b%27%2F%3E%0A%3Cellipse%20cx%3D%27175%27%20cy%3D%27235%27%20rx%3D%27125%27%20ry%3D%2772%27%20fill%3D%27%233b211b%27%2F%3E%0A%3Cellipse%20cx%3D%27175%27%20cy%3D%27222%27%20rx%3D%27108%27%20ry%3D%2755%27%20fill%3D%27%2355504a%27%2F%3E%0A%3Cpath%20d%3D%27M100%20220C88%20190%20125%20174%20150%20183C180%20157%20235%20177%20230%20198C270%20207%20265%20250%20225%20258C190%20278%20125%20267%20115%20248C100%20245%2092%20232%20100%20220Z%27%20fill%3D%27%23fffdf2%27%2F%3E%0A%3Ccircle%20cx%3D%27174%27%20cy%3D%27218%27%20r%3D%2728%27%20fill%3D%27%23ffb627%27%2F%3E%3C%2Fg%3E%0A%3Cg%20stroke%3D%27%233b211b%27%20stroke-width%3D%275%27%20stroke-linejoin%3D%27round%27%3E%0A%3Cpath%20d%3D%27M116%20145Q75%20144%2083%20112Q87%2088%20112%2093Q116%2061%20151%2070Q173%2048%20198%2069Q231%2060%20237%2091Q270%2091%20270%20119Q269%20145%20235%20146Z%27%20fill%3D%27%23fffdf2%27%2F%3E%0A%3Cpath%20d%3D%27M119%20145H234L228%20174H125Z%27%20fill%3D%27%23fffdf2%27%2F%3E%3C%2Fg%3E%0A%3Cpath%20d%3D%27M148%20110V137M179%20108V137M210%20110V137%27%20stroke%3D%27%23d8c7b0%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%0A%3Cg%20transform%3D%27translate%2865%20282%29%27%3E%3Ccircle%20r%3D%2730%27%20fill%3D%27%23d94436%27%20stroke%3D%27%233b211b%27%20stroke-width%3D%275%27%2F%3E%3Cpath%20d%3D%27M-13-23L0-17L14-25L7-13L18-10L0-5L-15-10L-7-15Z%27%20fill%3D%27%23247f80%27%20stroke%3D%27%233b211b%27%20stroke-width%3D%273%27%2F%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%27translate%28290%20105%29%20rotate%2825%29%27%3E%3Cpath%20d%3D%27M-15%200L15%200L0%2065Z%27%20fill%3D%27%23f08a24%27%20stroke%3D%27%233b211b%27%20stroke-width%3D%275%27%20stroke-linejoin%3D%27round%27%2F%3E%3Cpath%20d%3D%27M0%200Q-25-30-20-38Q0-25%200-5Q5-35%2022-35Q25-15%200%200%27%20fill%3D%27%234e9c61%27%20stroke%3D%27%233b211b%27%20stroke-width%3D%274%27%2F%3E%3C%2Fg%3E%0A%3C%2Fsvg%3E") center/contain no-repeat;animation:cocina30float 5s ease-in-out infinite;pointer-events:none}
+@keyframes cocina30float{0%,100%{transform:translateY(-50%) rotate(-1.5deg)}50%{transform:translateY(-54%) rotate(1.5deg)}}
+.cocina30 .chip{background:#fffdf5;color:#3b211b;border:2px solid #176b6b;border-radius:12px;box-shadow:0 3px 0 #b9d8ce}
+.cocina30 .chip.on,.cocina30 .chip:hover{background:#176b6b;color:#fff;border-color:#176b6b}
+.cocina30 .more h2,.cocina30 .crumbs,.cocina30 main>p{color:#3b211b}
+.cocina30 .tile{background:#fffdf5;color:#3b211b;border:2px solid #176b6b;border-radius:12px;box-shadow:4px 4px 0 #b9d8ce;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.cocina30 .tile:hover{transform:translateY(-5px);box-shadow:6px 8px 0 #b9d8ce}
+.cocina30 .tile b{color:#3b211b;font-family:"Lobster","Pacifico",cursive}
+.cocina30 .tile small{color:#685448;opacity:1}
+.cocina30 .tile .bdg{background:#ffca58;color:#3b211b;border-radius:12px}
+.cocina30 .tile img{display:block}
+.cocina30 .card{background:#fffdf5;color:#3b211b;border:2px solid #176b6b;border-radius:12px}
+.cocina30 .card h2,.cocina30 details summary{color:#176b6b}
+.cocina30 details summary{font-weight:700}
+.cocina30 .play{background:#176b6b;color:#fff;border:2px solid #176b6b;border-radius:12px;box-shadow:0 4px 0 #b9d8ce}
+.cocina30 .btn2{background:#fffdf5;color:#3b211b}
+.cocina30 #stage{border-radius:12px;box-shadow:0 0 0 5px #176b6b,0 0 0 9px #ffca58;margin-left:auto;margin-right:auto}
+.cocina30 .gtitle h1{background:none;color:#176b6b;-webkit-text-fill-color:#176b6b}
+.cocina30 .gtitle p{color:#685448}
+.cocina30 footer{background:#b83232;color:#fffdf5;border-top:4px solid #ffca58;opacity:1;text-align:center}
+.cocina30 footer a{color:#fffdf5;text-decoration:underline}
+.cocina30 .bgfx i{opacity:.12}
+.cocina30 .feat{background:#fffdf5;color:#3b211b;border:3px solid #176b6b;border-radius:12px;box-shadow:6px 6px 0 #b9d8ce;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.cocina30 .feat img{height:100%;aspect-ratio:auto;min-height:230px;object-fit:cover}
+.cocina30 .feat .fx{position:static;background:#fffdf5;padding:1rem;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.cocina30 .feat h2{color:#176b6b;font-size:1.35rem;line-height:1.2;overflow-wrap:anywhere}
+.cocina30 .feat p{color:#3b211b;font-size:.92rem;line-height:1.35}
+.cocina30 .feat .play{padding:.35rem .9rem;font-size:.95rem;margin-top:.3rem}
+@media(max-width:850px){.cocina30 .feats{grid-template-columns:1fr}}
+@media(max-width:640px){
+.cocina30 .bar{flex-wrap:wrap;gap:.4rem .6rem}
+.cocina30 .bar .brand{font-size:.95rem;flex:1 1 auto;min-width:0;white-space:normal}
+.cocina30 .bar .brand span{display:inline}
+.cocina30 .bar .search{order:3;flex:1 1 100%}
+.cocina30 .bar .search input{width:100%;flex:1;min-width:0}
+.cocina30 .phero{text-align:center;align-items:center;padding:1.5rem 1rem 215px;margin:1rem 2px 0}
+.cocina30 .phero::after{right:auto;left:50%;top:auto;bottom:8px;width:210px;margin-left:-105px;animation:none;transform:none}
+.cocina30 .grid.big{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem .75rem}
+.cocina30 .tile b{font-size:.9rem;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){.cocina30 .phero::after{animation:none}}
+
+.cocina30{background-color:#fff8e8;background-image:linear-gradient(rgba(23,107,107,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(23,107,107,.09) 2px,transparent 2px);background-size:32px 32px}
+.cocina30 .bar{background:#b83232 repeating-linear-gradient(90deg,rgba(255,255,255,.13) 0 22px,transparent 22px 44px);border-bottom:8px solid #fffdf5;box-shadow:0 4px 0 #176b6b}
+.cocina30 .brand{font-size:1.8rem;font-weight:400}
+.cocina30 .phero{padding:3rem 2.5rem 3rem 43%;background:#bfe5d9;border:4px dashed #176b6b;border-radius:24px;box-shadow:0 0 0 6px #fff8e8;margin-left:3px;margin-right:3px}
+.cocina30 .phero::after{right:auto;left:4%}
+.cocina30 .phero h1{font-weight:400;color:#a92d2d;font-size:clamp(3rem,6.5vw,5.6rem);line-height:1.15;margin:0;text-shadow:2px 3px 0 #fffdf5}
+.cocina30 .phero h1 span{display:block;color:#174f50}
+.cocina30 .phero p{color:#3b211b}
+.cocina30 .phero .tag{background:#fffdf5;border:2px solid #b83232;border-radius:4px;transform:rotate(-2deg)}
+.cocina30 .tile{border:2px solid #176b6b;border-top:12px solid #b83232;border-radius:8px;background:#fffdf5}
+.cocina30 .tile:nth-child(even){border-top-color:#e3ad35}
+.cocina30 .tile b{font-family:"Rubik",sans-serif;font-weight:800}
+.cocina30 .chip{border-radius:4px;border-style:dashed;border-color:#b83232}
+.cocina30 .chip.on,.cocina30 .chip:hover{background:#b83232;border-color:#b83232;color:#fff}
+.cocina30 .card,.cocina30 .feat{border:2px dashed #176b6b}
+.cocina30 .play{background:#b83232;border-color:#b83232;border-radius:99px}
+.cocina30 footer{border-top:12px solid #fffdf5;box-shadow:inset 0 5px 0 #176b6b}
+@media(max-width:640px){.cocina30 .phero{padding:1.5rem 1rem 215px}.cocina30 .phero::after{left:50%;right:auto}.cocina30 .phero h1{font-size:3.2rem}.cocina30 .bar .brand{font-size:1.5rem}}
+
+.cocina30 .feat p,.cocina30 .tile small{white-space:normal;overflow:visible;text-overflow:clip;display:block;-webkit-line-clamp:unset}
+.cocina30 .feat img{height:auto;aspect-ratio:16/10;min-height:0}
+.cocina30 .feat h2,.cocina30 .gtitle h1{font-family:"Rubik",sans-serif}
+@media(max-width:560px){.cocina30 .feat{grid-template-columns:1fr}.cocina30 .feat img{height:auto;min-height:0}}
+@media(prefers-reduced-motion:reduce){.cocina30 .phero::before{animation:none}}

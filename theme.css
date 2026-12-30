@@ -339,6 +339,12 @@ body.themed a.tile[href$="/calendario-2027/"] strong{font-family:"Chewy",sans-se
 body.themed a.tile[href$="/propositos-de-ano-nuevo/"]{background:linear-gradient(120deg,#0f1f3d 0%,#1d3557 60%,#3a5a80 100%);color:#ffffff;border:0}
 body.themed a.tile[href$="/propositos-de-ano-nuevo/"] .muted{color:#ffffff;opacity:.9}
 body.themed a.tile[href$="/propositos-de-ano-nuevo/"] strong{font-family:"Cinzel",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/felicitaciones-ano-nuevo/"]{background:linear-gradient(135deg,#f4845f 0%,#f6a35d 50%,#f7c873 100%);color:#3b1f0d;border:0}
+body.themed a.tile[href$="/felicitaciones-ano-nuevo/"] .muted{color:#3b1f0d;opacity:.9}
+body.themed a.tile[href$="/felicitaciones-ano-nuevo/"] strong{font-family:"Chewy",sans-serif;font-weight:700;font-size:1.15rem}
+body.themed a.tile[href$="/cuenta-atras-reyes/"]{background:linear-gradient(120deg,#020a05 0%,#06351c 60%,#0b6b3a 100%);color:#ffffff;border:0}
+body.themed a.tile[href$="/cuenta-atras-reyes/"] .muted{color:#ffffff;opacity:.9}
+body.themed a.tile[href$="/cuenta-atras-reyes/"] strong{font-family:"Share Tech Mono",sans-serif;font-weight:700;font-size:1.15rem}
 body.themed a.tile{border-radius:20px;padding:1.1rem 1.1rem 1.2rem;box-shadow:0 8px 20px rgba(0,0,0,.15);position:relative;overflow:hidden;transition:transform .18s,box-shadow .18s}
 body.themed a.tile::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.14)}
 body.themed a.tile:hover{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 16px 30px rgba(0,0,0,.22)}
