@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Test de mecanografía: velocidad de escritura en español (PPM)</title>
-<meta name="description" content="Test de mecanografía gratis en español: mide tus palabras por minuto (ppm) y tu precisión en 15, 30, 60 o 120 segundos, con palabras, frases o sin tildes. Gráfica de ritmo, récord y teclado virtual.">
+<title>Test de mecanografía en español: practica tildes, ñ y velocidad</title>
+<meta name="description" content="Mide tus palabras por minuto y tu precisión escribiendo en español. Incluye ejercicios de tildes, ñ, puntuación y números para practicar sin límite de tiempo.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/test-de-mecanografia/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Test de mecanografía: velocidad de escritura en español (PPM)">
-<meta property="og:description" content="Test de mecanografía gratis en español: mide tus palabras por minuto (ppm) y tu precisión en 15, 30, 60 o 120 segundos, con palabras, frases o sin tildes. Gráfica de ritmo, récord y teclado virtual.">
+<meta property="og:title" content="Test de mecanografía en español: practica tildes, ñ y velocidad">
+<meta property="og:description" content="Mide tus palabras por minuto y tu precisión escribiendo en español. Incluye ejercicios de tildes, ñ, puntuación y números para practicar sin límite de tiempo.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/test-de-mecanografia/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/test-de-mecanografia/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#232429">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Test de mecanografía", "url": "https://ivanmiazoso.github.io/test-de-mecanografia/", "description": "Test de mecanografía gratis en español: mide tus palabras por minuto (ppm) y tu precisión en 15, 30, 60 o 120 segundos, con palabras, frases o sin tildes. Gráfica de ritmo, récord y teclado virtual.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Test de mecanografía", "url": "https://ivanmiazoso.github.io/test-de-mecanografia/", "description": "Mide tus palabras por minuto y tu precisión escribiendo en español. Incluye ejercicios de tildes, ñ, puntuación y números para practicar sin límite de tiempo.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calculan las palabras por minuto (ppm)?", "acceptedAnswer": {"@type": "Answer", "text": "Como en la mayoría de tests de mecanografía: cada 5 caracteres correctos (contando los espacios) equivalen a una palabra. Solo cuentan las palabras escritas bien."}}, {"@type": "Question", "name": "¿Qué es la precisión?", "acceptedAnswer": {"@type": "Answer", "text": "El porcentaje de pulsaciones correctas sobre el total. Una precisión alta (por encima del 95 %) importa más que la velocidad: corregir errores cuesta tiempo."}}, {"@type": "Question", "name": "¿Funciona en el móvil?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, toca el texto para abrir el teclado. Ten en cuenta que en el móvil se escribe más despacio que con un teclado físico, así que compara tus resultados con los del mismo dispositivo."}}, {"@type": "Question", "name": "¿Cuenta las tildes y la ñ?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Las palabras y frases están en español real, con tildes, ñ y signos de apertura. Si tu teclado no está en español, elige el modo «sin tildes»."}}, {"@type": "Question", "name": "¿Cómo puedo mejorar?", "acceptedAnswer": {"@type": "Answer", "text": "Coloca los índices en la F y la J, no mires el teclado y practica 10 minutos al día priorizando la precisión. La velocidad llega sola."}}]}</script>
 <style>
 @font-face {
@@ -126,7 +126,7 @@ kbd{background:#3a3c42;border-radius:4px;padding:.05rem .35rem;color:var(--ink);
  <div class="grp" id="md"><button type="button" data-m="w" class="on">palabras</button><button type="button" data-m="f">frases</button><button type="button" data-m="n">sin tildes</button></div>
 </nav></header>
 <main class="wrap">
-<h1 class="h1">Test de mecanografía <span>¿cuántas palabras por minuto escribes?</span></h1>
+<h1 class="h1">Test de mecanografía en español <span>¿cuántas palabras por minuto escribes?</span></h1>
 <section class="test" id="test">
  <div class="live"><span id="left">30</span><span id="lwpm" class="lw"></span></div>
  <div class="tbox" id="tbox" tabindex="0" aria-label="Texto para escribir. Empieza a escribir para comenzar."><div id="words" class="words"></div><div id="caret" class="caret"></div>
@@ -137,6 +137,49 @@ kbd{background:#3a3c42;border-radius:4px;padding:.05rem .35rem;color:var(--ink);
 </section>
 <section id="res" class="res hidden" aria-live="polite"></section>
 <section class="kb" aria-hidden="true"><div class="kr"><span class="k" data-k="Q">Q</span><span class="k" data-k="W">W</span><span class="k" data-k="E">E</span><span class="k" data-k="R">R</span><span class="k" data-k="T">T</span><span class="k" data-k="Y">Y</span><span class="k" data-k="U">U</span><span class="k" data-k="I">I</span><span class="k" data-k="O">O</span><span class="k" data-k="P">P</span></div><div class="kr"><span class="k" data-k="A">A</span><span class="k" data-k="S">S</span><span class="k" data-k="D">D</span><span class="k" data-k="F">F</span><span class="k" data-k="G">G</span><span class="k" data-k="H">H</span><span class="k" data-k="J">J</span><span class="k" data-k="K">K</span><span class="k" data-k="L">L</span><span class="k" data-k="Ñ">Ñ</span></div><div class="kr"><span class="k" data-k="Z">Z</span><span class="k" data-k="X">X</span><span class="k" data-k="C">C</span><span class="k" data-k="V">V</span><span class="k" data-k="B">B</span><span class="k" data-k="N">N</span><span class="k" data-k="M">M</span><span class="k" data-k=",">,</span><span class="k" data-k=".">.</span><span class="k" data-k="-">-</span></div><div class="kr"><span class="k sp" data-k=" ">espacio</span></div></section>
+<section class="extra31" id="extra31"><h2>Practica tildes, eñes y signos de puntuación</h2>
+<p>Copia uno de estos textos en español sin límite de tiempo. Es un ejercicio útil antes de un examen de mecanografía o de volver a clase.</p>
+<div class="row31"><button type="button" data-p31="0">Tildes y ñ</button><button type="button" data-p31="1">Puntuación</button><button type="button" data-p31="2">Números y fechas</button></div>
+<div class="practice31" id="p31text"></div>
+<label for="p31input" style="display:block;margin-bottom:.3rem;font-weight:700">Escribe aquí el texto</label>
+<textarea id="p31input" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+<p class="res31" id="p31out" role="status" aria-live="polite" style="margin-top:.6rem"></p>
+<div class="row31"><button type="button" id="p31next">Otro texto</button><button type="button" id="p31reset">Empezar de nuevo</button></div></section><style>
+.extra31{background:var(--card,#fff);color:var(--ink,#222);border:1px solid rgba(120,120,120,.35);border-radius:18px;padding:1.2rem;margin:1.2rem auto;max-width:100%;box-sizing:border-box}
+.extra31 h2{margin:0 0 .5rem;font-size:1.35rem;line-height:1.2}.extra31 p{margin:.4rem 0 .8rem}
+.extra31 .row31{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end}
+.extra31 label{display:flex;flex-direction:column;gap:.3rem;flex:1 1 140px;min-width:0;font-weight:700}
+.extra31 input,.extra31 textarea{box-sizing:border-box;width:100%;font:inherit;padding:.6rem;border:1px solid #999;border-radius:9px;background:#fff;color:#222}
+.extra31 button{border:2px solid currentColor;background:transparent;color:inherit;border-radius:99px;padding:.4rem .85rem;font-weight:700;font-size:.9rem;max-width:100%;cursor:pointer}
+.extra31 .res31{margin-top:1rem;font-weight:700}.extra31 .scroll31{overflow-x:auto}
+.extra31 table{width:100%;border-collapse:collapse;margin-top:.7rem}.extra31 th,.extra31 td{padding:.5rem .35rem;border-bottom:1px solid rgba(120,120,120,.3);text-align:right;font-size:.94rem}
+.extra31 th:first-child,.extra31 td:first-child{text-align:left}
+.extra31 .practice31{padding:1rem;border-radius:10px;background:#fff;color:#222;font-size:1.2rem;line-height:1.6;margin:.8rem 0;overflow-wrap:anywhere}
+</style><script>
+document.addEventListener('DOMContentLoaded',function(){
+const data=[
+['El pingüino pequeño caminó por la montaña después de la lluvia.','Mi abuela añadió azúcar al café y preparó un desayuno riquísimo.','Mañana iré al jardín con mi compañera Lucía para leer una canción.'],
+['¿Quieres venir esta tarde? ¡Podemos llevar galletas, libros y música!','En la mesa había tres cosas: un lápiz, una libreta y una carta.','«Vuelve pronto», dijo Marta; luego cerró la puerta (sin hacer ruido).'],
+['La reunión empieza el 6 de enero de 2027 a las 10:30.','Compré 12 manzanas, 3 barras de pan y 2 litros de leche por 8,50 €.','El tren de las 18:45 sale de la vía 4 y llega 25 minutos después.']
+];
+const g=id=>document.getElementById(id);let cat=0,idx=0,start=null;
+function show(){start=null;g('p31text').textContent=data[cat][idx];g('p31input').value='';g('p31out').textContent='Empieza a escribir para comprobar tu precisión.';}
+g('p31input').addEventListener('input',function(e){
+const target=g('p31text').textContent,v=e.target.value;
+if(start===null&&v.length)start=Date.now();
+let ok=0;for(let i=0;i<v.length;i++)if(v[i]===target[i])ok++;
+const den=Math.max(v.length,v.length>=target.length?target.length:0);
+const acc=den?Math.round(ok/den*100):100;
+if(!v.length){g('p31out').textContent='Empieza a escribir para comprobar tu precisión.';return;}
+let msg=v.length+' / '+target.length+' caracteres · precisión '+acc+' %';
+if(v===target){const sec=Math.max(1,(Date.now()-start)/1000);msg='¡Perfecto! '+Math.round((target.length/5)/(sec/60))+' palabras por minuto · precisión 100 %.';}
+g('p31out').textContent=msg;});
+document.querySelectorAll('[data-p31]').forEach(b=>b.onclick=()=>{cat=Number(b.dataset.p31);idx=0;show();g('p31input').focus();});
+g('p31next').onclick=()=>{idx=(idx+1)%data[cat].length;show();g('p31input').focus();};
+g('p31reset').onclick=()=>{show();g('p31input').focus();};
+show();
+});
+</script>
 </main>
 
 <section class="seo wrap" id="info"><article class="seo-card"><h2>Test de mecanografía en español: mide tu velocidad de escritura</h2>

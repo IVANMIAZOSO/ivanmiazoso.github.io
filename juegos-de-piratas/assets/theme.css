@@ -1,0 +1,83 @@
+
+.piratas31{--ink:#f7e8c6;background:#102c3b;color:#f7e8c6;font-family:"Rubik",sans-serif}
+.piratas31 h1,.piratas31 h2,.piratas31 h3,.piratas31 .brand,.piratas31 .ov-box h2,.piratas31 .gtitle h1{font-family:"Pirata One","Alfa Slab One",serif;font-weight:700}
+.piratas31 a{color:#f0c66c}
+.piratas31 .bar{background:#3a281e;border-bottom:4px solid #f0c66c;box-shadow:0 4px 15px rgba(0,0,0,.15)}
+.piratas31 .brand{color:#fff3d6;font-size:1.35rem}
+.piratas31 .brand span,.piratas31 .brand span span{background:none;color:#fff3d6;-webkit-text-fill-color:#fff3d6}
+.piratas31 .ib{background:#193e50;color:#f7e8c6;border:2px solid #f0c66c;border-radius:6px}
+.piratas31 .search{background:#193e50;border:2px solid #f0c66c;border-radius:6px}
+.piratas31 .search input{color:#f7e8c6}.piratas31 .search input::placeholder{color:#d5c9ae;opacity:1}
+.piratas31 .phero{position:relative;margin-top:1.2rem;text-align:left;padding:3rem 42% 3rem 2.5rem;min-height:370px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border:3px solid #f0c66c}
+.piratas31 .phero h1{font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:1.05;text-shadow:none;letter-spacing:0}
+.piratas31 .phero p{margin:1rem 0 0;max-width:560px;opacity:1}
+.piratas31 .phero .tag{display:inline-block;margin-top:.9rem;padding:.25rem 1rem;background:#f0c66c;color:#f7e8c6;font-weight:800;border-radius:6px}
+.piratas31 .phero::after{content:"";position:absolute;right:3%;top:50%;width:min(34%,350px);aspect-ratio:360/340;transform:translateY(-50%);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20360%20340%27%3E%0A%3Ccircle%20cx%3D%27180%27%20cy%3D%27165%27%20r%3D%27145%27%20fill%3D%27%23efbd72%27%20stroke%3D%27%23fff3d6%27%20stroke-width%3D%278%27%2F%3E%0A%3Ccircle%20cx%3D%27180%27%20cy%3D%27165%27%20r%3D%27128%27%20fill%3D%27none%27%20stroke%3D%27%23b87843%27%20stroke-width%3D%272%27%20stroke-dasharray%3D%273%209%27%2F%3E%0A%3Cg%20stroke%3D%27%23172b3a%27%20stroke-width%3D%275%27%20stroke-linejoin%3D%27round%27%20stroke-linecap%3D%27round%27%3E%0A%3Cpath%20d%3D%27M177%20267V45%27%20stroke%3D%27%234c3028%27%20stroke-width%3D%2712%27%2F%3E%0A%3Cpath%20d%3D%27M182%2046L238%2059L182%2077Z%27%20fill%3D%27%23b83f36%27%2F%3E%0A%3Cpath%20d%3D%27M188%2084Q270%20120%20282%20211H188Z%27%20fill%3D%27%23fff3d6%27%2F%3E%0A%3Cpath%20d%3D%27M165%20101Q99%20143%2085%20211H165Z%27%20fill%3D%27%23f5dfb1%27%2F%3E%0A%3Cpath%20d%3D%27M188%20155H267M188%20184H278%27%20stroke%3D%27%23c89b62%27%20stroke-width%3D%274%27%2F%3E%0A%3Cpath%20d%3D%27M167%20157H110%27%20stroke%3D%27%23c89b62%27%20stroke-width%3D%274%27%2F%3E%0A%3Cpath%20d%3D%27M57%20218H307L270%20285Q180%20307%2094%20285Z%27%20fill%3D%27%23805334%27%2F%3E%0A%3Cpath%20d%3D%27M65%20238H298%27%20stroke%3D%27%23e9b949%27%20stroke-width%3D%278%27%2F%3E%0A%3Ccircle%20cx%3D%27121%27%20cy%3D%27262%27%20r%3D%279%27%20fill%3D%27%23fff3d6%27%2F%3E%3Ccircle%20cx%3D%27180%27%20cy%3D%27265%27%20r%3D%279%27%20fill%3D%27%23fff3d6%27%2F%3E%3Ccircle%20cx%3D%27239%27%20cy%3D%27262%27%20r%3D%279%27%20fill%3D%27%23fff3d6%27%2F%3E%0A%3C%2Fg%3E%0A%3Cpath%20d%3D%27M12%20295Q45%20275%2080%20295T148%20295T216%20295T284%20295T350%20295V325H12Z%27%20fill%3D%27%23176879%27%2F%3E%0A%3Cpath%20d%3D%27M25%20318Q65%20304%20105%20318T185%20318T265%20318T340%20318%27%20fill%3D%27none%27%20stroke%3D%27%23bce4d9%27%20stroke-width%3D%275%27%2F%3E%0A%3Cg%20transform%3D%27translate%28302%2065%29%27%20stroke%3D%27%23172b3a%27%20stroke-width%3D%274%27%3E%3Ccircle%20r%3D%2740%27%20fill%3D%27%23fff3d6%27%2F%3E%3Cpath%20d%3D%27M0-31L12%200L0%2031L-12%200Z%27%20fill%3D%27%23b83f36%27%2F%3E%3Cpath%20d%3D%27M-31%200L0-10L31%200L0%2010Z%27%20fill%3D%27%23234e70%27%2F%3E%3C%2Fg%3E%0A%3Cpath%20d%3D%27M40%20111q15-15%2029%200q14-15%2029%200M25%20145q10-10%2020%200q10-10%2020%200%27%20fill%3D%27none%27%20stroke%3D%27%23172b3a%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%0A%3C%2Fsvg%3E") center/contain no-repeat;animation:piratas31float 5s ease-in-out infinite;pointer-events:none}
+@keyframes piratas31float{0%,100%{transform:translateY(-50%) rotate(-1.5deg)}50%{transform:translateY(-54%) rotate(1.5deg)}}
+.piratas31 .chip{background:#193e50;color:#f7e8c6;border:2px solid #f0c66c;border-radius:6px;box-shadow:0 3px 0 #071923}
+.piratas31 .chip.on,.piratas31 .chip:hover{background:#f0c66c;color:#fff;border-color:#f0c66c}
+.piratas31 .more h2,.piratas31 .crumbs,.piratas31 main>p{color:#f7e8c6}
+.piratas31 .tile{background:#193e50;color:#f7e8c6;border:2px solid #f0c66c;border-radius:6px;box-shadow:4px 4px 0 #071923;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.piratas31 .tile:hover{transform:translateY(-5px);box-shadow:6px 8px 0 #071923}
+.piratas31 .tile b{color:#f7e8c6;font-family:"Pirata One","Alfa Slab One",serif}
+.piratas31 .tile small{color:#d5c9ae;opacity:1}
+.piratas31 .tile .bdg{background:#f0c66c;color:#f7e8c6;border-radius:6px}
+.piratas31 .tile img{display:block}
+.piratas31 .card{background:#193e50;color:#f7e8c6;border:2px solid #f0c66c;border-radius:6px}
+.piratas31 .card h2,.piratas31 details summary{color:#f0c66c}
+.piratas31 details summary{font-weight:700}
+.piratas31 .play{background:#f0c66c;color:#fff;border:2px solid #f0c66c;border-radius:6px;box-shadow:0 4px 0 #071923}
+.piratas31 .btn2{background:#193e50;color:#f7e8c6}
+.piratas31 #stage{border-radius:6px;box-shadow:0 0 0 5px #f0c66c,0 0 0 9px #f0c66c;margin-left:auto;margin-right:auto}
+.piratas31 .gtitle h1{background:none;color:#f0c66c;-webkit-text-fill-color:#f0c66c}
+.piratas31 .gtitle p{color:#d5c9ae}
+.piratas31 footer{background:#3a281e;color:#fff3d6;border-top:4px solid #f0c66c;opacity:1;text-align:center}
+.piratas31 footer a{color:#fff3d6;text-decoration:underline}
+.piratas31 .bgfx i{opacity:.12}
+.piratas31 .feat{background:#193e50;color:#f7e8c6;border:3px solid #f0c66c;border-radius:6px;box-shadow:6px 6px 0 #071923;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.piratas31 .feat img{height:100%;aspect-ratio:auto;min-height:230px;object-fit:cover}
+.piratas31 .feat .fx{position:static;background:#193e50;padding:1rem;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.piratas31 .feat h2{color:#f0c66c;font-size:1.35rem;line-height:1.2;overflow-wrap:anywhere}
+.piratas31 .feat p{color:#f7e8c6;font-size:.92rem;line-height:1.35}
+.piratas31 .feat .play{padding:.35rem .9rem;font-size:.95rem;margin-top:.3rem}
+@media(max-width:850px){.piratas31 .feats{grid-template-columns:1fr}}
+@media(max-width:640px){
+.piratas31 .bar{flex-wrap:wrap;gap:.4rem .6rem}
+.piratas31 .bar .brand{font-size:.95rem;flex:1 1 auto;min-width:0;white-space:normal}
+.piratas31 .bar .brand span{display:inline}
+.piratas31 .bar .search{order:3;flex:1 1 100%}
+.piratas31 .bar .search input{width:100%;flex:1;min-width:0}
+.piratas31 .phero{text-align:center;align-items:center;padding:1.5rem 1rem 215px;margin:1rem 2px 0}
+.piratas31 .phero::after{right:auto;left:50%;top:auto;bottom:8px;width:210px;margin-left:-105px;animation:none;transform:none}
+.piratas31 .grid.big{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem .75rem}
+.piratas31 .tile b{font-size:.9rem;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){.piratas31 .phero::after{animation:none}}
+
+.piratas31{background:#102c3b radial-gradient(ellipse at 20% 10%,#234b59 0,transparent 55%),radial-gradient(#ffffff0b 1px,transparent 1px);color:#f7e8c6}
+.piratas31 .phero{background:radial-gradient(ellipse at center,#fff3d6 0,#f2ddaF 65%,#d9b77e 100%);border:8px double #805334;border-radius:4px;box-shadow:0 0 0 3px #e9b949,0 10px 25px #0007;color:#172b3a}
+.piratas31 .phero h1{font-size:clamp(3rem,6.5vw,5.8rem);line-height:.98;margin:0;color:#3a281e}
+.piratas31 .phero h1 span{display:block;color:#9d392b;font-size:1.15em}
+.piratas31 .phero p{color:#34291f;font-weight:500}
+.piratas31 .phero .tag{background:#234e70;color:#fff3d6;border-radius:3px;transform:rotate(-2deg)}
+.piratas31 h2,.piratas31 h3{color:#f0c66c}
+.piratas31 .chip{border-style:dashed;border-color:#c9a766;box-shadow:none}
+.piratas31 .chip.on,.piratas31 .chip:hover{background:#f0c66c;color:#172b3a;border-color:#f0c66c}
+.piratas31 .tile{background:#193e50;border:1px solid #b99d65;box-shadow:0 5px 0 #071923;border-radius:5px}
+.piratas31 .tile .bdg,.piratas31 .ib{color:#172b3a;background:#f0c66c}
+.piratas31 .play{background:#f0c66c;border-color:#f0c66c;color:#172b3a;border-radius:4px;font-weight:800}
+.piratas31 .btn2{color:#fff3d6}
+.piratas31 .search input{color:#fff3d6}
+.piratas31 .search input::placeholder{color:#d5c9ae}
+.piratas31 .feat{background:#fff3d6;color:#172b3a;border:3px solid #c9a766}
+.piratas31 .feat .fx{background:#fff3d6}.piratas31 .feat h2{color:#9d392b}.piratas31 .feat p{color:#34291f}
+.piratas31 .card{background:#fff3d6;color:#172b3a}.piratas31 .card h2,.piratas31 details summary{color:#805334}
+.piratas31 .card a{color:#234e70}
+@media(max-width:640px){.piratas31 .phero h1{font-size:3.6rem}.piratas31 .phero{padding:1.5rem 1rem 215px}}
+
+.piratas31 .feat p,.piratas31 .tile small{white-space:normal;overflow:visible;text-overflow:clip;display:block;-webkit-line-clamp:unset}
+.piratas31 .feat img{height:auto;aspect-ratio:16/10;min-height:0}
+.piratas31 .feat h2,.piratas31 .gtitle h1{font-family:"Rubik",sans-serif;font-weight:800}
+.piratas31 .phero h1,.piratas31 .brand{font-weight:400}
+.piratas31 .phero h1{overflow-wrap:normal}
+@media(max-width:560px){.piratas31 .feat{grid-template-columns:1fr}.piratas31 .feat img{height:auto;min-height:0}}
