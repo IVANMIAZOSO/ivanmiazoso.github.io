@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanmiazoso.github.io/disena-tu-antifaz/sitemap.xml

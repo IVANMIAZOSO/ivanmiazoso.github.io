@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Control de devoluciones y compras en rebajas: fechas límite y presupuesto</title>
+<meta name="description" content="Organiza tus compras de rebajas, calcula hasta cuándo puedes devolver cada producto, controla tu presupuesto y descarga los plazos a tu calendario.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/control-devoluciones-rebajas/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Control de devoluciones y compras en rebajas: fechas límite y presupuesto">
+<meta property="og:description" content="Organiza tus compras de rebajas, calcula hasta cuándo puedes devolver cada producto, controla tu presupuesto y descarga los plazos a tu calendario.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/control-devoluciones-rebajas/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/control-devoluciones-rebajas/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#161616">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Ticket al Día", "url": "https://ivanmiazoso.github.io/control-devoluciones-rebajas/", "description": "Organiza tus compras de rebajas, calcula hasta cuándo puedes devolver cada producto, controla tu presupuesto y descarga los plazos a tu calendario.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Desde cuándo cuentan los días en una compra online?", "acceptedAnswer": {"@type": "Answer", "text": "El plazo de desistimiento de los bienes empieza, con carácter general, cuando recibes el producto. Por eso te pedimos la fecha de recepción y no la del pedido."}}, {"@type": "Question", "name": "¿Qué ocurre si el último día es festivo?", "acceptedAnswer": {"@type": "Answer", "text": "Algunos plazos legales se amplían si terminan en un día inhábil. Esta herramienta muestra la suma directa de días naturales; consulta las condiciones de la tienda y, por seguridad, no esperes al último día."}}, {"@type": "Question", "name": "¿Puedo devolver cualquier compra hecha en rebajas?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de dónde y qué hayas comprado. En tiendas físicas se aplica la política comercial si el producto no tiene defectos. La garantía por defectos sigue existiendo."}}, {"@type": "Question", "name": "¿Dónde puedo consultar mis derechos?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes consultar el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios en el BOE: https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555."}}]}</script>
+<style>
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/XRXV3I6Li01BKofIO-aBXso.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(fonts/XRXV3I6Li01BKofINeaB.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Bebas Neue';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/d0101-bebas-neue.woff) format('woff');
+}
+
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--link,var(--accent))}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:2px}
+.wrap{max-width:var(--max,980px);margin:0 auto;padding:0 1rem}
+.seo{display:grid;gap:1rem;margin:2.5rem auto 0}
+.seo-card,.faq{background:var(--card);color:var(--card-ink,var(--ink));border-radius:var(--r,18px);padding:1.3rem 1.4rem;border:var(--card-border,0);box-shadow:var(--card-shadow,0 6px 24px rgba(0,0,0,.08))}
+.seo h2,.more h2{font-family:var(--fd),sans-serif;font-weight:var(--fdw,700);margin:.1rem 0 .6rem;font-size:1.35rem;line-height:1.2}
+.faq details{border-top:1px solid var(--line,rgba(0,0,0,.1));padding:.7rem 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.5rem 0 0;color:var(--card-muted,var(--muted))}
+.more{margin:2rem auto 0}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.more-grid a{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--card-ink,var(--ink));background:var(--card);border-radius:14px;padding:.75rem .9rem;font-weight:700;border:var(--card-border,0);box-shadow:0 3px 12px rgba(0,0,0,.07);transition:transform .15s}
+.more-grid a:hover{transform:translateY(-3px)}
+.more-grid a span{font-size:1.5rem}
+.foot{color:var(--muted);font-size:.88rem;padding:2rem 1rem 2.5rem;margin-top:1.5rem;text-align:center}
+.foot a{color:inherit}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media print{.more,.foot,.seo,.noprint{display:none!important}body{background:#fff!important}}
+
+
+*{min-width:0}.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1.2rem;padding-bottom:1.2rem}
+.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--ink);font:700 1.45rem var(--fd);line-height:1}
+.top nav{display:flex;gap:1.1rem}.top nav a{font-weight:700;text-decoration:none;color:var(--ink);font-size:.94rem}
+h1,h2,h3{font-family:var(--fd),sans-serif;line-height:1.08;margin:0;overflow-wrap:break-word}
+h2{font-size:clamp(1.6rem,3vw,2.2rem)}h3{font-size:1.2rem}
+p{margin:.65rem 0}.eyebrow{display:inline-block;font-size:.75rem;letter-spacing:.12em;font-weight:800;text-transform:uppercase}
+section{scroll-margin-top:1rem}.section{margin-top:2.2rem}
+.panel{background:var(--card);border:1px solid var(--line,transparent);border-radius:var(--r);padding:1.5rem;box-shadow:var(--card-shadow,0 8px 28px rgba(0,0,0,.07))}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:1.5rem;position:relative;overflow:hidden;border-radius:var(--r);padding:2.6rem;min-height:390px}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.8rem);margin:.8rem 0 1rem}.hero p{font-size:1.12rem;max-width:540px;margin-bottom:1.4rem}
+.hero-art{width:100%;max-width:440px;justify-self:center;display:block;filter:drop-shadow(0 18px 18px rgba(0,0,0,.12));animation:float31 6s ease-in-out infinite}
+@keyframes float31{50%{transform:translateY(-9px) rotate(.6deg)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:45px;border:2px solid var(--accent);background:var(--accent);color:var(--on, #fff);border-radius:var(--br,12px);padding:.55rem 1rem;font-weight:800;text-decoration:none;line-height:1.2;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}.btn.soft{background:transparent;color:var(--accent)}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;align-items:center}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.2rem 0}
+label.f{display:flex;flex-direction:column;gap:.35rem;font-size:.9rem;font-weight:700}
+input,select,textarea{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--input,#b7c0ce);border-radius:10px;padding:.6rem .7rem;width:100%;min-height:44px}
+input[type=checkbox]{width:20px;min-height:20px;accent-color:var(--accent)}
+input[type=range]{padding:0;accent-color:var(--accent)}
+.muted{color:var(--muted);font-size:.92rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;align-items:start}
+.status{text-align:center;min-height:1.5rem;font-weight:700;color:var(--muted);margin-top:1rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:1.6rem 1.2rem;text-align:center;gap:.7rem}.hero h1{font-size:2.8rem}.hero-art{max-width:240px}.grid2{grid-template-columns:1fr}.panel{padding:1.1rem}.top{flex-wrap:wrap;gap:.6rem}.top nav{gap:.8rem}}
+@media(max-width:380px){.fields{grid-template-columns:1fr}.hero h1{font-size:2.5rem}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.panel{box-shadow:none;break-inside:avoid}}
+
+fieldset{border:0;padding:0;margin:1.2rem 0}legend{font-weight:800;margin-bottom:.55rem;padding:0}
+.choices{display:flex;flex-wrap:wrap;gap:.5rem}
+.choices button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:var(--br,12px);padding:.5rem .85rem;font-weight:700;font-size:.92rem;min-height:44px}
+.choices button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on,#fff)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.check{display:flex;gap:.65rem;align-items:flex-start;font-weight:600;cursor:pointer;padding:.65rem 0}
+.check input{flex:0 0 20px;margin-top:.25rem}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.3rem 0}
+.metrics div{background:var(--soft);padding:.9rem .5rem;border-radius:12px;text-align:center}
+.metrics b{display:block;font:700 2.2rem/1.1 var(--fd);overflow-wrap:anywhere}.metrics span{font-size:.85rem}
+.big{font:700 clamp(3rem,6vw,4.8rem)/1.05 var(--fd);color:var(--accent);margin:1rem 0 .3rem;overflow-wrap:anywhere}
+.hero-art svg,.preview svg{width:100%;display:block}
+.hints{padding-left:1.3rem}.hints li{margin:.6rem 0}
+.empty{padding:1.5rem;text-align:center;color:var(--muted);border:1.5px dashed var(--line);border-radius:12px}
+@media(max-width:480px){.metrics b{font-size:1.7rem}}
+
+.sw{display:inline-block;width:1rem;height:1rem;border-radius:50%;margin-right:.4rem;vertical-align:-.15rem;border:1px solid rgba(0,0,0,.25)}
+
+:root{--bg:#ffe14d;--ink:#161616;--accent:#161616;--link:#161616;--on:#fffdf2;--card:#fffdf2;--muted:#514e43;--fd:"Bebas Neue";--fb:"Nunito";--max:1160px;--r:0px;--line:#161616;--input:#161616;--br:0px;--soft:#fffdf2;--card-shadow:6px 6px 0 #161616}
+body{background-color:#ffe14d;background-image:radial-gradient(rgba(22,22,22,.12) 1.3px,transparent 1.5px);background-size:18px 18px}
+.brand{font-size:2rem;letter-spacing:.03em}.top{border-bottom:3px solid #161616;margin-bottom:1.5rem}
+h1,h2,h3{font-weight:400;letter-spacing:.015em}h2{font-size:clamp(2.2rem,4vw,3.2rem)}h3{font-size:1.8rem}
+.hero{background:#fffdf2;border:3px solid #161616;box-shadow:10px 10px 0 #161616;padding:2rem 3rem;margin-right:10px}
+.hero h1{font-size:clamp(4rem,9vw,7.5rem);line-height:.83;text-transform:uppercase;color:#161616}.hero .eyebrow{background:#ff5b35;padding:.3rem .6rem;transform:rotate(-3deg)}
+.btn{border:2px solid #161616;box-shadow:3px 3px 0 #ff5b35}.btn.soft{box-shadow:none;background:var(--card)}.btn:hover{transform:translate(-1px,-1px)}
+.panel{border:3px solid #161616}input,select{border:2px solid #161616;border-radius:0;background:#fff}
+.choices button{border:2px solid #161616}
+.metrics div{border:3px solid #161616;box-shadow:4px 4px 0 #161616;border-radius:0;background:#fffdf2}.metrics b{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:400}
+.tag{transform-origin:100px 80px;animation:swing01 3s ease-in-out infinite}@keyframes swing01{50%{transform:rotate(8deg)}}
+.bar{height:24px;border:2px solid #161616;margin-top:1.5rem;background:#fff}.bar i{display:block;height:100%;width:0;background:#161616}.bar.over i{background:#ff5b35}
+hr{border:0;border-top:2px dashed #161616;margin:1.6rem 0}
+.import{position:relative;overflow:hidden;cursor:pointer}.import input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.head{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem;flex-wrap:wrap}
+.purchase{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1rem;padding:1.2rem 0;border-top:2px dashed #161616;align-items:center;overflow-wrap:anywhere}
+.purchase h3{font-size:1.7rem}.purchase p{margin:.2rem 0}.badge{display:inline-block;padding:.2rem .55rem;border:2px solid #161616;font-weight:800;font-size:.85rem;background:#e0edbd}.badge.soon,.badge.today{background:#ffb39e}.badge.expired,.badge.closed{background:#e5e2d6}.badge.returned{background:#c9e4f5}
+.purchase .actions{margin:0;justify-content:flex-end;gap:.4rem}.purchase .btn{min-height:38px;padding:.35rem .6rem;font-size:.82rem;box-shadow:none}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}.rules .big{font-size:4.5rem;font-weight:400;margin:0}
+.empty{color:var(--muted);border-color:#161616}
+@media(max-width:760px){.hero{padding:1.6rem 1rem;margin-right:6px;box-shadow:6px 6px 0 #161616}.hero h1{font-size:4.7rem}.metrics{gap:.4rem}.metrics div{padding:.7rem .2rem;border-width:2px;box-shadow:2px 2px 0 #161616}.metrics span{font-size:.75rem;line-height:1.2;display:block}.metrics b{font-size:1.8rem}.panel{box-shadow:3px 3px 0 #161616;border-width:2px}.purchase{grid-template-columns:1fr 1fr}.purchase>.info{grid-column:1/-1}.purchase .actions{grid-column:1/-1;justify-content:flex-start}.rules{grid-template-columns:1fr}}
+
+</style>
+
+</head>
+<body class="themed custom t-control-devoluciones-rebajas "><!--custom-design-->
+<header class="top wrap noprint"><a class="brand" href="./"><span aria-hidden="true">🛍️</span>Ticket al Día</a><nav><a href="#nueva">Añadir compra</a><a href="#compras">Mis compras</a><a href="#plazos">Plazos</a></nav></header><main class="wrap">
+<section class="hero">
+<div><span class="eyebrow">★ Rebajas de invierno ★</span><h1>Compra hoy.<br>Devuelve<br>a tiempo.</h1>
+<p>Apunta tus compras, controla los plazos de devolución y no pierdas de vista el presupuesto de las rebajas.</p>
+<a href="#nueva" class="btn">Apuntar una compra ↓</a></div>
+<div class="hero-art"><svg viewBox="0 0 430 360" aria-hidden="true">
+<g transform="rotate(-12 150 180)"><path d="M55 125h190l18 195H40z" fill="#ff5b35" stroke="#161616" stroke-width="5" stroke-linejoin="round"/><path d="M105 145v-35a45 45 0 0 1 90 0v35" fill="none" stroke="#161616" stroke-width="9"/><path d="M95 220l105-20" stroke="#161616" stroke-width="5"/><circle cx="115" cy="185" r="12" fill="#ffe14d"/></g>
+<g transform="rotate(9 290 180)"><rect x="205" y="65" width="180" height="245" rx="8" fill="#fffdf2" stroke="#161616" stroke-width="5"/><path d="M205 115h180" stroke="#161616" stroke-width="5"/><path d="M245 48v38M345 48v38" stroke="#161616" stroke-width="10" stroke-linecap="round"/>
+<g fill="#161616"><circle cx="240" cy="145" r="7"/><circle cx="277" cy="145" r="7"/><circle cx="314" cy="145" r="7"/><circle cx="351" cy="145" r="7"/><circle cx="240" cy="183" r="7"/><circle cx="277" cy="183" r="7"/><circle cx="351" cy="183" r="7"/><circle cx="240" cy="221" r="7"/><circle cx="314" cy="221" r="7"/><circle cx="351" cy="221" r="7"/></g>
+<circle cx="277" cy="221" r="18" fill="#ffe14d" stroke="#161616" stroke-width="4"/><path d="M238 270l18 16 35-30" fill="none" stroke="#161616" stroke-width="7" stroke-linecap="round"/></g>
+<g class="tag"><path d="M55 35l75-15 35 65-65 58-65-42z" fill="#ffe14d" stroke="#161616" stroke-width="5" stroke-linejoin="round"/><circle cx="69" cy="52" r="7" fill="#fffdf2" stroke="#161616" stroke-width="3"/><text x="80" y="108" transform="rotate(-12 100 90)" font-family="sans-serif" font-size="47" font-weight="900" fill="#161616">%</text></g>
+</svg></div>
+</section>
+
+<section class="section metrics" aria-live="polite">
+<div><b id="spent">0 €</b><span>gasto neto de compras</span></div>
+<div><b id="pending">0</b><span>compras con devolución abierta</span></div>
+<div><b id="refunded">0 €</b><span>importe de compras devueltas</span></div>
+</section>
+
+<section class="section grid2 layout" id="nueva">
+<div class="panel"><span class="eyebrow">Ticket nuevo</span><h2>Añade una compra</h2>
+<form id="form">
+<div class="fields">
+<label class="f">Artículo<input id="item" maxlength="70" required placeholder="Abrigo, zapatillas…"></label>
+<label class="f">Tienda<input id="shop" maxlength="50" required placeholder="Nombre de la tienda"></label>
+<label class="f">Precio pagado (€)<input id="price" type="number" min="0" max="1000000" step=".01" required placeholder="29,90"></label>
+<label class="f">Tipo de compra<select id="type"><option value="online">Online o a distancia</option><option value="tienda">Tienda física</option></select></label>
+<label class="f"><span id="dateLabel">Fecha de recepción</span><input id="date" type="date" required></label>
+<label class="f">Días para devolver<input id="days" type="number" min="0" max="365" step="1" value="14" required></label>
+</div>
+<p class="muted" id="explain"></p>
+<label class="f">Nota (opcional)<input id="note" maxlength="120" placeholder="Dónde guardaste el ticket, talla…"></label>
+<div class="actions"><button class="btn" id="submit" type="submit">Guardar compra</button><button class="btn soft hidden" id="cancel" type="button">Cancelar edición</button></div>
+</form></div>
+<div class="panel budget"><span class="eyebrow">Tu límite</span><h2>Presupuesto de rebajas</h2>
+<label class="f" style="margin-top:1.2rem">Cuánto quieres gastar como máximo (€)<input id="budget" type="number" min="0" max="1000000" step=".01" placeholder="Escribe tu presupuesto"></label>
+<div class="bar"><i id="bar"></i></div><p id="budgetText" aria-live="polite">Añade un presupuesto para seguir tus gastos.</p>
+<hr><h3>Guarda tu registro</h3><p class="muted">Las compras se guardan solo en este navegador. Descarga una copia para conservarlas o añadir las fechas a tu calendario.</p>
+<div class="actions"><button class="btn" id="calendar" type="button">Descargar calendario</button><button class="btn soft" id="backup" type="button">Copia de seguridad</button><label class="btn soft import">Importar copia<input id="import" type="file" accept=".json,application/json"></label></div>
+</div></section>
+
+<section class="section panel" id="compras"><div class="head"><div><span class="eyebrow">Tu cajón de tickets</span><h2>Mis compras</h2></div><div class="choices" id="filter"></div></div>
+<div id="list"></div></section>
+
+<section class="section rules" id="plazos">
+<div class="panel"><span class="big">14</span><h3>Compras a distancia</h3><p>En general, tienes 14 días naturales desde que recibes el producto para comunicar el desistimiento. Hay excepciones, como los bienes personalizados o determinados productos precintados.</p></div>
+<div class="panel"><span class="big">↻</span><h3>Compras en tienda</h3><p>Si el producto no tiene defectos, la devolución depende de la política del comercio. Consulta las condiciones del ticket y apunta aquí el plazo que te ofrezcan.</p></div>
+<div class="panel"><span class="big">3</span><h3>Años de garantía</h3><p>Los productos nuevos comprados a un profesional tienen, con carácter general, tres años de garantía legal desde la entrega, también si los compraste en rebajas.</p></div>
+</section>
+<p id="status" class="status" role="status" aria-live="polite"></p></main>
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Todas tus compras de rebajas bajo control</h2><p>Conserva siempre los tickets y las etiquetas. Cuando marques una compra como devuelta, su importe dejará de contar en el gasto neto. Esta página es una ayuda para organizarte y no sustituye las condiciones de cada venta.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Desde cuándo cuentan los días en una compra online?</summary><p>El plazo de desistimiento de los bienes empieza, con carácter general, cuando recibes el producto. Por eso te pedimos la fecha de recepción y no la del pedido.</p></details><details><summary>¿Qué ocurre si el último día es festivo?</summary><p>Algunos plazos legales se amplían si terminan en un día inhábil. Esta herramienta muestra la suma directa de días naturales; consulta las condiciones de la tienda y, por seguridad, no esperes al último día.</p></details><details><summary>¿Puedo devolver cualquier compra hecha en rebajas?</summary><p>Depende de dónde y qué hayas comprado. En tiendas físicas se aplica la política comercial si el producto no tiene defectos. La garantía por defectos sigue existiendo.</p></details><details><summary>¿Dónde puedo consultar mis derechos?</summary><p>Puedes consultar el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios en el BOE: https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555.</p></details></div></section>
+<nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/calculadora-porcentajes-descuentos/"><span>％</span>Calculadora de porcentajes</a><a href="https://ivanmiazoso.github.io/presupuesto-mensual/"><span>💶</span>Presupuesto mensual</a><a href="https://ivanmiazoso.github.io/calculadora-de-fechas/"><span>📅</span>Calculadora de fechas</a><a href="https://ivanmiazoso.github.io/generador-de-outfits/"><span>👕</span>Generador de outfits</a></div></nav>
+<footer class="foot wrap">
+<p>Web gratuita. Tus datos se quedan en tu navegador y no necesitas registrarte.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: enero de 2027</p>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

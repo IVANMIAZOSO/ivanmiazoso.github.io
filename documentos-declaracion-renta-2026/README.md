@@ -1,0 +1,1 @@
+Prepara gratis la lista de documentos para la declaración de la Renta 2026, que se presenta en 2027. Elige tu situación, marca lo que tienes e imprime la lista.
