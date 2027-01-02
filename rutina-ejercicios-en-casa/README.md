@@ -1,0 +1,1 @@
+Genera gratis una rutina de ejercicios en casa para principiantes o avanzados, sin material o con mancuernas. Temporizador guiado, calentamiento y estiramientos.

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rutina de ejercicios en casa: genera tu entrenamiento con temporizador</title>
+<meta name="description" content="Genera gratis una rutina de ejercicios en casa para principiantes o avanzados, sin material o con mancuernas. Temporizador guiado, calentamiento y estiramientos.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/rutina-ejercicios-en-casa/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Rutina de ejercicios en casa: genera tu entrenamiento con temporizador">
+<meta property="og:description" content="Genera gratis una rutina de ejercicios en casa para principiantes o avanzados, sin material o con mancuernas. Temporizador guiado, calentamiento y estiramientos.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/rutina-ejercicios-en-casa/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/rutina-ejercicios-en-casa/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#151515">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Activa Casa", "url": "https://ivanmiazoso.github.io/rutina-ejercicios-en-casa/", "description": "Genera gratis una rutina de ejercicios en casa para principiantes o avanzados, sin material o con mancuernas. Temporizador guiado, calentamiento y estiramientos.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo entrenar sin hacer ruido?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Activa la opción de entrenamiento sin saltos para eliminar los ejercicios con impacto, como los saltos de tijera."}}, {"@type": "Question", "name": "¿Qué ocurre si cambio una opción durante el entrenamiento?", "acceptedAnswer": {"@type": "Answer", "text": "La página te pedirá confirmación antes de detener la sesión y crear una rutina nueva."}}, {"@type": "Question", "name": "¿Se guarda mi progreso?", "acceptedAnswer": {"@type": "Answer", "text": "Las sesiones completadas y tus preferencias se guardan en el navegador de este dispositivo."}}, {"@type": "Question", "name": "¿Cómo adapto los ejercicios si algo me molesta?", "acceptedAnswer": {"@type": "Answer", "text": "Reduce el ritmo o detente si sientes dolor, mareo o una fatiga anormal. Si tienes una lesión o dudas de salud, consulta a un profesional sanitario."}}]}</script>
+<style>
+@font-face {
+  font-family: 'Anton';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/d0201-anton.woff) format('woff');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/d0201-manrope.woff) format('woff');
+}
+
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--link,var(--accent))}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:2px}
+.wrap{max-width:var(--max,980px);margin:0 auto;padding:0 1rem}
+.seo{display:grid;gap:1rem;margin:2.5rem auto 0}
+.seo-card,.faq{background:var(--card);color:var(--card-ink,var(--ink));border-radius:var(--r,18px);padding:1.3rem 1.4rem;border:var(--card-border,0);box-shadow:var(--card-shadow,0 6px 24px rgba(0,0,0,.08))}
+.seo h2,.more h2{font-family:var(--fd),sans-serif;font-weight:var(--fdw,700);margin:.1rem 0 .6rem;font-size:1.35rem;line-height:1.2}
+.faq details{border-top:1px solid var(--line,rgba(0,0,0,.1));padding:.7rem 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.5rem 0 0;color:var(--card-muted,var(--muted))}
+.more{margin:2rem auto 0}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.more-grid a{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--card-ink,var(--ink));background:var(--card);border-radius:14px;padding:.75rem .9rem;font-weight:700;border:var(--card-border,0);box-shadow:0 3px 12px rgba(0,0,0,.07);transition:transform .15s}
+.more-grid a:hover{transform:translateY(-3px)}
+.more-grid a span{font-size:1.5rem}
+.foot{color:var(--muted);font-size:.88rem;padding:2rem 1rem 2.5rem;margin-top:1.5rem;text-align:center}
+.foot a{color:inherit}
+.tconf{position:fixed;inset:0;pointer-events:none;z-index:9999}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media print{.more,.foot,.seo,.noprint{display:none!important}body{background:#fff!important}}
+
+
+*{min-width:0}.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1.2rem;padding-bottom:1.2rem}
+.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--ink);font:700 1.45rem var(--fd);line-height:1}
+.top nav{display:flex;gap:1.1rem}.top nav a{font-weight:700;text-decoration:none;color:var(--ink);font-size:.94rem}
+h1,h2,h3{font-family:var(--fd),sans-serif;line-height:1.08;margin:0;overflow-wrap:break-word}
+h2{font-size:clamp(1.6rem,3vw,2.2rem)}h3{font-size:1.2rem}
+p{margin:.65rem 0}.eyebrow{display:inline-block;font-size:.75rem;letter-spacing:.12em;font-weight:800;text-transform:uppercase}
+section{scroll-margin-top:1rem}.section{margin-top:2.2rem}
+.panel{background:var(--card);border:1px solid var(--line,transparent);border-radius:var(--r);padding:1.5rem;box-shadow:var(--card-shadow,0 8px 28px rgba(0,0,0,.07))}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:1.5rem;position:relative;overflow:hidden;border-radius:var(--r);padding:2.6rem;min-height:390px}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.8rem);margin:.8rem 0 1rem}.hero p{font-size:1.12rem;max-width:540px;margin-bottom:1.4rem}
+.hero-art{width:100%;max-width:440px;justify-self:center;display:block;filter:drop-shadow(0 18px 18px rgba(0,0,0,.12));animation:float31 6s ease-in-out infinite}
+@keyframes float31{50%{transform:translateY(-9px) rotate(.6deg)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:45px;border:2px solid var(--accent);background:var(--accent);color:var(--on, #fff);border-radius:var(--br,12px);padding:.55rem 1rem;font-weight:800;text-decoration:none;line-height:1.2;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}.btn.soft{background:transparent;color:var(--accent)}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;align-items:center}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.2rem 0}
+label.f{display:flex;flex-direction:column;gap:.35rem;font-size:.9rem;font-weight:700}
+input,select,textarea{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--input,#b7c0ce);border-radius:10px;padding:.6rem .7rem;width:100%;min-height:44px}
+input[type=checkbox]{width:20px;min-height:20px;accent-color:var(--accent)}
+input[type=range]{padding:0;accent-color:var(--accent)}
+.muted{color:var(--muted);font-size:.92rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;align-items:start}
+.status{text-align:center;min-height:1.5rem;font-weight:700;color:var(--muted);margin-top:1rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:1.6rem 1.2rem;text-align:center;gap:.7rem}.hero h1{font-size:2.8rem}.hero-art{max-width:240px}.grid2{grid-template-columns:1fr}.panel{padding:1.1rem}.top{flex-wrap:wrap;gap:.6rem}.top nav{gap:.8rem}}
+@media(max-width:380px){.fields{grid-template-columns:1fr}.hero h1{font-size:2.5rem}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.panel{box-shadow:none;break-inside:avoid}}
+
+fieldset{border:0;padding:0;margin:1.2rem 0}legend{font-weight:800;margin-bottom:.55rem;padding:0}
+.choices{display:flex;flex-wrap:wrap;gap:.5rem}
+.choices button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:var(--br,12px);padding:.5rem .85rem;font-weight:700;font-size:.92rem;min-height:44px}
+.choices button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on,#fff)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.check{display:flex;gap:.65rem;align-items:flex-start;font-weight:600;cursor:pointer;padding:.65rem 0}
+.check input{flex:0 0 20px;margin-top:.25rem}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.3rem 0}
+.metrics div{background:var(--soft);padding:.9rem .5rem;border-radius:12px;text-align:center}
+.metrics b{display:block;font:700 2.2rem/1.1 var(--fd);overflow-wrap:anywhere}.metrics span{font-size:.85rem}
+.big{font:700 clamp(3rem,6vw,4.8rem)/1.05 var(--fd);color:var(--accent);margin:1rem 0 .3rem;overflow-wrap:anywhere}
+.hero-art svg,.preview svg{width:100%;display:block}
+.hints{padding-left:1.3rem}.hints li{margin:.6rem 0}
+.empty{padding:1.5rem;text-align:center;color:var(--muted);border:1.5px dashed var(--line);border-radius:12px}
+@media(max-width:480px){.metrics b{font-size:1.7rem}}
+
+.sw{display:inline-block;width:1rem;height:1rem;border-radius:50%;margin-right:.4rem;vertical-align:-.15rem;border:1px solid rgba(0,0,0,.25)}
+
+:root{--bg:#f1efea;--ink:#161616;--accent:#c93608;--link:#b83208;--on:#fff;--card:#fff;--muted:#5c5853;--fd:"Anton";--fb:"Manrope";--max:1180px;--r:4px;--line:#d9d5cc;--input:#aaa69e;--br:100px;--soft:#f1efea;--card-shadow:none;--focus:#1769ff}
+body{background:#f1efea}.top{border-bottom:2px solid #161616;margin-bottom:1rem}.brand{font-size:2rem;text-transform:uppercase;font-weight:400;letter-spacing:.02em}.top nav a{text-transform:uppercase;font-size:.78rem;letter-spacing:.06em}
+h1,h2,h3{font-weight:400;text-transform:uppercase;letter-spacing:.015em}h2{font-size:2.6rem}
+.hero{background:#151515;color:#fff;padding:3rem;min-height:450px;background-image:linear-gradient(115deg,transparent 65%,#222 65.2% 67%,transparent 67.2%),linear-gradient(115deg,transparent 72%,#222 72.2% 73%,transparent 73.2%)}
+.hero h1{font-size:clamp(4rem,8vw,7rem);line-height:.9;margin:1.2rem 0}.hero h1 em{font-style:normal;color:#ff6b32}.hero .eyebrow{color:#ff9b70}
+.hero .btn{background:#ff5a1f;border-color:#ff5a1f;color:#141414}.hero-art{max-width:470px;animation:none}.speed{animation:speed 1.8s ease-in-out infinite}@keyframes speed{50%{transform:translateX(-12px);opacity:.4}}
+.btn{text-transform:uppercase;font-size:.82rem;letter-spacing:.04em}.eyebrow{color:#a8320b}
+.metrics b{font-weight:400}.timer{background:#151515;color:#fff;--line:#555}.timer .eyebrow{color:#ff9b70}.timer .btn{background:#ff5a1f;border-color:#ff5a1f;color:#141414}.timer .btn.soft{background:transparent;color:#fff;border-color:#777}
+.timer-center{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1rem;margin:1rem 0}.clock{font:400 clamp(4rem,8vw,6.5rem)/1 var(--fd);text-align:center;font-variant-numeric:tabular-nums;color:#fff}
+.instruction{min-height:3.2rem;color:#eee}.next{color:#bbb;font-size:.9rem}.progress{height:8px;background:#444;margin-top:1.2rem;overflow:hidden}.progress i{display:block;height:100%;width:0;background:#ff5a1f}
+.workout-list{list-style:none;padding:0;counter-reset:w;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.workout-list li{border:1px solid var(--line);padding:.8rem 1rem;display:flex;justify-content:space-between;gap:.8rem;align-items:center;counter-increment:w}
+.workout-list li:before{content:counter(w,decimal-leading-zero);font:400 1.5rem var(--fd);color:#c93608}.workout-list li div{flex:1}.workout-list small{display:block;color:var(--muted);font-size:.8rem}.workout-list li.current{outline:2px solid #c93608;background:#fff2eb}
+.swap{border:1px solid var(--line);background:#fff;border-radius:100px;padding:.35rem .7rem;font-size:.8rem;min-height:36px}.head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.ex-body{transform-origin:120px 120px}.running #exerciseArt .ex-body{animation:exercise .9s ease-in-out infinite alternate}@keyframes exercise{to{transform:translateY(7px) scale(1.02,.96)}}
+.history-row{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:.75rem 0;gap:1rem}.choices button{border-radius:100px}
+@media(max-width:760px){.hero{padding:2rem 1.2rem}.hero h1{font-size:4.5rem}.hero-art{max-width:280px}.workout-list{grid-template-columns:1fr}.timer-center{grid-template-columns:1fr 1fr}}
+@media(max-width:380px){.hero h1{font-size:3.7rem}.metrics b{font-size:1.8rem}}
+@media print{#crear,#historial,.hero,.swap{display:none!important}.panel{break-inside:auto}}
+
+</style>
+
+</head>
+<body class="themed custom t-rutina-ejercicios-en-casa "><!--custom-design-->
+<header class="top wrap noprint"><a class="brand" href="./"><span aria-hidden="true">⚡</span>Activa Casa</a><nav><a href="#crear">Crear rutina</a><a href="#entrenar">Temporizador</a><a href="#historial">Historial</a></nav></header><main class="wrap">
+<section class="hero">
+<div><span class="eyebrow">ENTRENA EN CASA · A TU RITMO</span><h1>Muévete.<br><em>Sin excusas</em><br>de espacio.</h1>
+<p>Crea tu rutina de ejercicios según tu nivel, el tiempo que tienes y el material disponible. Empieza el año moviéndote a tu manera.</p>
+<a href="#crear" class="btn">Crear mi entrenamiento ↗</a></div>
+<div class="hero-art"><svg viewBox="0 0 430 380" aria-hidden="true">
+<circle cx="225" cy="190" r="157" fill="#ff5a1f"/><circle cx="225" cy="190" r="128" fill="none" stroke="#ff8a5d" stroke-width="2"/>
+<g class="speed" stroke="#fff4e8" stroke-width="5" stroke-linecap="round"><path d="M15 145h65M30 175h45M10 205h55M350 95h55M365 120h45"/></g>
+<path d="M75 335h300" stroke="#171717" stroke-width="12" stroke-linecap="round"/>
+<g fill="none" stroke="#141414" stroke-width="25" stroke-linecap="round" stroke-linejoin="round">
+<path d="M230 145L211 225 158 265 116 318M211 225l72 42 22 51M226 153l-65 25-39-54M228 151l57 24 48-48"/>
+</g>
+<circle cx="240" cy="99" r="29" fill="#141414"/>
+<path d="M211 94q30-43 59-5l-12 10z" fill="#fff4e8"/>
+<path d="M190 205l43 11" stroke="#fff4e8" stroke-width="10"/>
+<g transform="translate(327 285) rotate(20)"><path d="M-35 0h70" stroke="#fff4e8" stroke-width="12"/><rect x="-43" y="-25" width="18" height="50" rx="5" fill="#141414"/><rect x="25" y="-25" width="18" height="50" rx="5" fill="#141414"/></g>
+<circle cx="87" cy="72" r="35" fill="#171717"/><path d="M87 53v21l15 9" fill="none" stroke="#fff4e8" stroke-width="5" stroke-linecap="round"/>
+</svg></div>
+</section>
+
+<section class="section grid2" id="crear">
+<div class="panel settings"><span class="eyebrow">01 / Configura</span><h2>Tu sesión empieza aquí</h2>
+<fieldset><legend>Nivel</legend><div class="choices" id="level"></div></fieldset>
+<fieldset><legend>Zona de trabajo</legend><div class="choices" id="focus"></div></fieldset>
+<div class="fields">
+<label class="f">Duración aproximada<select id="duration"><option value="10">10 minutos</option><option value="15" selected>15 minutos</option><option value="20">20 minutos</option><option value="30">30 minutos</option></select></label>
+<label class="f">Material<select id="equip"><option value="none">Sin material</option><option value="chair">Una silla estable</option><option value="weights">Mancuernas o botellas</option><option value="all">Silla y mancuernas</option></select></label>
+</div>
+<label class="check"><input type="checkbox" id="quiet"> Entrenamiento sin saltos ni ruido</label>
+<label class="check"><input type="checkbox" id="sound" checked> Avisos sonoros del temporizador</label>
+<div class="actions"><button class="btn" id="generate">Generar otra rutina ↻</button></div>
+</div>
+<div class="panel timer" id="entrenar"><span class="eyebrow">02 / Entrena</span><h2 id="phase">Preparado para empezar</h2>
+<div class="timer-center">
+<svg id="exerciseArt" viewBox="0 0 240 220" role="img" aria-label="Ilustración del ejercicio"></svg>
+<div class="clock" id="clock" aria-label="Tiempo restante">00:00</div>
+</div>
+<p id="instruction" class="instruction"></p>
+<div class="progress"><i id="progress"></i></div>
+<p id="next" class="next"></p>
+<div class="actions"><button class="btn" id="start">▶ Empezar entrenamiento</button><button class="btn soft" id="skip" disabled>Saltar fase</button><button class="btn soft" id="stop" disabled>Terminar</button></div>
+</div>
+</section>
+
+<section class="section panel" id="rutina"><div class="head"><div><span class="eyebrow">03 / Tu plan</span><h2>Rutina de hoy</h2></div><div class="actions"><button class="btn soft" onclick="window.print()">Imprimir</button><button class="btn soft" id="export">Descargar rutina</button></div></div>
+<div class="metrics"><div><b id="total">—</b><span>duración total</span></div><div><b id="count">—</b><span>intervalos de ejercicio</span></div><div><b id="rest">—</b><span>descanso entre ejercicios</span></div></div>
+<ol id="list" class="workout-list"></ol>
+</section>
+
+<section class="section panel" id="historial"><div class="head"><div><span class="eyebrow">04 / Constancia</span><h2>Mis entrenamientos</h2></div><button class="btn soft" id="clear">Borrar historial</button></div>
+<p class="muted">Cada sesión completada se guarda únicamente en este navegador.</p><div id="history"></div></section>
+<p id="status" class="status" role="status" aria-live="polite"></p></main>
+<section class="seo wrap" id="info"><article class="seo-card"><h2>Una rutina adaptada al tiempo que tienes</h2><p>Cada sesión incluye calentamiento, intervalos de ejercicio separados por descansos y una vuelta a la calma. Puedes sustituir cualquier ejercicio antes de empezar. Prepara una superficie estable y, si utilizas una silla, colócala contra una pared.</p></article><div class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Puedo entrenar sin hacer ruido?</summary><p>Sí. Activa la opción de entrenamiento sin saltos para eliminar los ejercicios con impacto, como los saltos de tijera.</p></details><details><summary>¿Qué ocurre si cambio una opción durante el entrenamiento?</summary><p>La página te pedirá confirmación antes de detener la sesión y crear una rutina nueva.</p></details><details><summary>¿Se guarda mi progreso?</summary><p>Las sesiones completadas y tus preferencias se guardan en el navegador de este dispositivo.</p></details><details><summary>¿Cómo adapto los ejercicios si algo me molesta?</summary><p>Reduce el ritmo o detente si sientes dolor, mareo o una fatiga anormal. Si tienes una lesión o dudas de salud, consulta a un profesional sanitario.</p></details></div></section>
+<nav class="more wrap" aria-label="Más webs"><h2>Más webs gratis</h2><div class="more-grid"><a href="https://ivanmiazoso.github.io/calculadora-de-calorias/"><span>🔥</span>Calculadora de calorías y macros</a><a href="https://ivanmiazoso.github.io/calculadora-imc/"><span>⚖️</span>Calculadora de IMC</a><a href="https://ivanmiazoso.github.io/calculadora-del-sueno/"><span>🌙</span>Calculadora del sueño</a><a href="https://ivanmiazoso.github.io/propositos-de-ano-nuevo/"><span>🌱</span>Propósitos de año nuevo</a></div></nav>
+<footer class="foot wrap">
+<p>Web gratuita. Tus datos se quedan en tu navegador y no necesitas registrarte.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: enero de 2027</p>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

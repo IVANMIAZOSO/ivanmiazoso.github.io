@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generador de códigos QR gratis: web, WiFi, WhatsApp y contacto</title>
-<meta name="description" content="Crea códigos QR gratis y sin registro para tu web, WiFi, WhatsApp, contacto (vCard), email, SMS o ubicación. Elige colores y forma, añade un emoji y descarga en PNG o SVG. No caducan.">
+<title>Generador de códigos QR gratis: individuales y etiquetas para imprimir</title>
+<meta name="description" content="Crea códigos QR gratis para web, WiFi, WhatsApp o contacto. Genera hasta 30 etiquetas QR a la vez para imprimir o descarga tu código en PNG o SVG.">
 <link rel="canonical" href="https://ivanmiazoso.github.io/generador-codigo-qr/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Generador de códigos QR gratis: web, WiFi, WhatsApp y contacto">
-<meta property="og:description" content="Crea códigos QR gratis y sin registro para tu web, WiFi, WhatsApp, contacto (vCard), email, SMS o ubicación. Elige colores y forma, añade un emoji y descarga en PNG o SVG. No caducan.">
+<meta property="og:title" content="Generador de códigos QR gratis: individuales y etiquetas para imprimir">
+<meta property="og:description" content="Crea códigos QR gratis para web, WiFi, WhatsApp o contacto. Genera hasta 30 etiquetas QR a la vez para imprimir o descarga tu código en PNG o SVG.">
 <meta property="og:url" content="https://ivanmiazoso.github.io/generador-codigo-qr/">
 <meta property="og:image" content="https://ivanmiazoso.github.io/generador-codigo-qr/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0078bf">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de códigos QR", "url": "https://ivanmiazoso.github.io/generador-codigo-qr/", "description": "Crea códigos QR gratis y sin registro para tu web, WiFi, WhatsApp, contacto (vCard), email, SMS o ubicación. Elige colores y forma, añade un emoji y descarga en PNG o SVG. No caducan.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador de códigos QR", "url": "https://ivanmiazoso.github.io/generador-codigo-qr/", "description": "Crea códigos QR gratis para web, WiFi, WhatsApp o contacto. Genera hasta 30 etiquetas QR a la vez para imprimir o descarga tu código en PNG o SVG.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es gratis y sin registro?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El código QR se crea en tu navegador con una librería de código abierto (qrcode-generator, licencia MIT). No pedimos registro ni guardamos lo que escribes."}}, {"@type": "Question", "name": "¿Los códigos QR caducan?", "acceptedAnswer": {"@type": "Answer", "text": "No. Son códigos QR estáticos: el contenido va dentro del propio dibujo, así que funcionan para siempre y no dependen de ningún servidor. Si cambia la web o la contraseña, tendrás que crear un QR nuevo."}}, {"@type": "Question", "name": "¿Cómo hago un QR para la red WiFi?", "acceptedAnswer": {"@type": "Answer", "text": "Elige «WiFi», escribe el nombre de la red y la contraseña y el tipo de seguridad. Al escanearlo, la mayoría de móviles Android e iPhone recientes ofrecen conectarse directamente."}}, {"@type": "Question", "name": "¿Qué es el nivel de corrección de errores?", "acceptedAnswer": {"@type": "Answer", "text": "Es la parte del código que puede dañarse o taparse sin que deje de leerse: L (aprox. 7 %), M (15 %), Q (25 %) y H (30 %). Si añades un emoji en el centro usamos H automáticamente."}}, {"@type": "Question", "name": "¿Puedo cambiar los colores?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, pero deja siempre el dibujo más oscuro que el fondo y con buen contraste. Si el contraste es bajo te avisamos, porque muchos lectores no lo leerían."}}, {"@type": "Question", "name": "¿En qué formato lo descargo?", "acceptedAnswer": {"@type": "Answer", "text": "En PNG (imagen, ideal para compartir) o en SVG (vectorial, ideal para imprimir en grande sin perder calidad)."}}]}</script>
 <style>
 @font-face {
@@ -131,7 +131,7 @@ input[type=range]{accent-color:var(--pink);width:100%}
 <body class="themed custom t-generador-codigo-qr "><!--custom-design-->
 
 <header class="top"><div class="wrap topin"><a class="logo" href="./"><span class="lq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>QR<b>Riso</b></a><span class="tag">Gratis · sin registro · no caduca</span></div></header>
-<section class="hero wrap"><h1>Generador de <span class="r1">códigos</span> <span class="r2">QR</span></h1><p>Web, WiFi, WhatsApp, contacto, email, ubicación… Personalízalo y descárgalo en PNG o SVG.</p></section>
+<section class="hero wrap"><h1>Generador de <span class="r1">códigos</span> <span class="r2">QR</span> y etiquetas</h1><p>Web, WiFi, WhatsApp, contacto, email, ubicación… Personalízalo y descárgalo en PNG o SVG.</p></section>
 <main class="wrap app">
  <section class="form card">
   <div class="types" role="tablist"><button type="button" data-t="url" class=on>🔗 Web</button><button type="button" data-t="text">📝 Texto</button><button type="button" data-t="wifi">📶 WiFi</button><button type="button" data-t="wa">💬 WhatsApp</button><button type="button" data-t="vcard">👤 Contacto</button><button type="button" data-t="mail">✉️ Email</button><button type="button" data-t="tel">📞 Teléfono</button><button type="button" data-t="sms">📱 SMS</button><button type="button" data-t="geo">📍 Ubicación</button></div>
@@ -150,7 +150,65 @@ input[type=range]{accent-color:var(--pink);width:100%}
   <div class="dl"><button type="button" id="png">⬇️ PNG</button><button type="button" id="svg">⬇️ SVG</button><button type="button" id="cp">📋 Copiar imagen</button></div>
   <p class="tiny">Escanéalo con la cámara de tu móvil antes de imprimirlo.</p>
  </section>
-</main>
+<section class="extra02" id="extra02"><h2>Crea varias etiquetas QR para imprimir</h2>
+<p>Escribe una etiqueta por línea con el formato <strong>nombre | enlace o texto</strong>. Puedes crear hasta 30 códigos a la vez para cajas, clases, inventario o eventos.</p>
+<label>Lista de etiquetas<textarea id="q02input" rows="5" placeholder="Caja 1 | Libros de invierno&#10;Caja 2 | Decoración"></textarea></label>
+<div class="row02"><button type="button" class="primary02" id="q02make">Generar etiquetas</button><button type="button" id="q02example">Usar un ejemplo</button><button type="button" id="q02print" disabled>Imprimir hoja</button><button type="button" id="q02download" disabled>Descargar hoja HTML</button></div>
+<p id="q02out" role="status" aria-live="polite"></p><div class="grid02" id="q02grid"></div></section><style>
+.extra02{background:#fffdf7;color:#222b35;border:1px solid rgba(80,80,80,.3);border-radius:18px;padding:1.2rem;margin:1.5rem auto;max-width:100%;box-sizing:border-box;text-align:left}
+.extra02 *{box-sizing:border-box}.extra02 h2{margin:0 0 .5rem;font-size:1.4rem;line-height:1.2;color:inherit}.extra02 p{margin:.4rem 0 .8rem}
+.extra02 .row02{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end;margin:.8rem 0}
+.extra02 label{display:flex;flex-direction:column;gap:.3rem;flex:1 1 140px;min-width:0;font-weight:700}
+.extra02 input,.extra02 select,.extra02 textarea{width:100%;font:inherit;padding:.6rem;border:1px solid #999;border-radius:9px;background:#fff;color:#222}
+.extra02 button{border:2px solid #334155;background:#fff;color:#222b35;border-radius:99px;padding:.5rem .95rem;font:inherit;font-weight:700;font-size:.9rem;max-width:100%;cursor:pointer}
+.extra02 button.primary02{background:#27364f;color:#fff}.extra02 button:disabled{opacity:.45;cursor:not-allowed}
+.extra02 .grid02{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:.7rem;margin-top:1rem}
+.extra02 .label02{background:#fff;color:#111;border:1px dashed #777;padding:.6rem;text-align:center;overflow-wrap:anywhere;break-inside:avoid}
+.extra02 .label02 svg{display:block;width:100%;max-width:200px;height:auto;margin:auto}.extra02 .label02 strong{display:block;margin-top:.3rem}
+.extra02 .reader02{min-height:180px;display:flex;align-items:center;justify-content:center;background:#172b3a;color:#fff;border-radius:14px;padding:1rem;margin:1rem 0;text-align:center;font-size:1.8rem;line-height:1.3;overflow-wrap:anywhere;word-break:normal}
+.extra02 .reader02 span{max-width:100%;overflow-wrap:anywhere}
+.extra02 progress{width:100%;height:14px;accent-color:#176b5b}
+@media print{
+body.printing02 *{visibility:hidden!important}
+body.printing02 #q02grid,body.printing02 #q02grid *{visibility:visible!important}
+body.printing02 #q02grid{position:absolute;left:0;top:0;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;background:#fff}
+body.printing02 .label02 svg{max-width:100%}
+}
+</style><script>
+document.addEventListener('DOMContentLoaded',function(){
+const g=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function make(data){
+ if(window.qrcode.stringToBytesFuncs&&window.qrcode.stringToBytesFuncs.UTF8)window.qrcode.stringToBytes=window.qrcode.stringToBytesFuncs.UTF8;
+ let q=null;
+ for(let n=1;n<=40;n++){try{const a=window.qrcode(n,'M');a.addData(data,'Byte');a.make();q=a;break;}catch(e){}}
+ if(!q)throw Error('El contenido es demasiado largo');
+ const n=q.getModuleCount(),m=4,size=n+m*2;let path='';
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))path+='M'+(x+m)+' '+(y+m)+'h1v1h-1z';
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+size+' '+size+'" shape-rendering="crispEdges" role="img" aria-label="Código QR"><rect width="'+size+'" height="'+size+'" fill="#fff"/><path d="'+path+'" fill="#000"/></svg>';
+}
+function reset(){g('q02grid').innerHTML='';g('q02print').disabled=true;g('q02download').disabled=true;}
+g('q02example').onclick=()=>{g('q02input').value='Caja de libros | Libros de invierno\nCaja de cocina | Vasos y platos\nWeb | https://ivanmiazoso.github.io/';g('q02make').click();};
+g('q02input').addEventListener('input',()=>{reset();g('q02out').textContent='';});
+g('q02make').onclick=()=>{
+ reset();const lines=g('q02input').value.split(/\r?\n/).map((s,i)=>({s:s.trim(),i:i+1})).filter(x=>x.s);
+ if(!lines.length){g('q02out').textContent='Escribe al menos una etiqueta.';return;}
+ if(lines.length>30){g('q02out').textContent='Has escrito '+lines.length+' etiquetas. El máximo es 30 por hoja.';return;}
+ try{
+ const out=lines.map(x=>{const k=x.s.indexOf('|');const name=k<0?'Etiqueta '+x.i:x.s.slice(0,k).trim();const data=k<0?x.s:x.s.slice(k+1).trim();
+ if(!data)throw Error('Falta el contenido en la línea '+x.i+'.');
+ try{return '<div class="label02">'+make(data)+'<strong>'+esc(name||'Etiqueta '+x.i)+'</strong></div>';}catch(e){throw Error('No se puede generar la línea '+x.i+': acorta su contenido.');}});
+ g('q02grid').innerHTML=out.join('');g('q02print').disabled=false;g('q02download').disabled=false;g('q02out').textContent=lines.length+(lines.length===1?' etiqueta creada.':' etiquetas creadas.');
+ }catch(e){reset();g('q02out').textContent=e.message;}
+};
+g('q02print').onclick=()=>{if(!g('q02grid').children.length)return;document.body.classList.add('printing02');window.print();};
+window.addEventListener('afterprint',()=>document.body.classList.remove('printing02'));
+g('q02download').onclick=()=>{
+ const doc='<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Etiquetas QR</title><style>body{font-family:sans-serif}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}.label02{border:1px dashed #777;padding:4mm;text-align:center;break-inside:avoid;overflow-wrap:anywhere}svg{display:block;width:100%;max-width:55mm;margin:auto}strong{display:block;margin-top:2mm}@media(max-width:500px){.grid{grid-template-columns:repeat(2,1fr)}}</style><div class="grid">'+g('q02grid').innerHTML+'</div></html>';
+ const u=URL.createObjectURL(new Blob([doc],{type:'text/html;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='etiquetas-qr.html';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+};
+});
+</script></main>
 
 <section class="seo wrap" id="info"><article class="seo-card"><h2>Generador de códigos QR gratis: web, WiFi, WhatsApp, contacto y más</h2>
 <p>Crea un código QR en segundos para tu web, tu carta del restaurante, la red WiFi de casa, un número de WhatsApp, una tarjeta de contacto (vCard), un correo, un SMS o una ubicación. Personaliza los colores, la forma de los puntos y añade un emoji en el centro, y descárgalo en PNG o SVG para imprimir.</p>

@@ -1,0 +1,1 @@
+Calcula y compara el precio por kilo, litro o unidad de varios productos. Aplica descuentos, 3x2 y segunda unidad, y descubre cuánto puedes ahorrar.

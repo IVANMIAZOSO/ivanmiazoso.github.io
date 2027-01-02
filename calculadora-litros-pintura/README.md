@@ -1,0 +1,1 @@
+Calcula los litros de pintura según las medidas de tus habitaciones. Descuenta puertas y ventanas, añade techos e imprimación y compara precios de botes.

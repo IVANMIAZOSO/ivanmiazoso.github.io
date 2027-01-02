@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Teko';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/d0201-teko.woff) format('woff');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(fonts/d0201-barlow.woff) format('woff');
+}

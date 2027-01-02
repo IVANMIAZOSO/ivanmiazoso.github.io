@@ -1,0 +1,1 @@
+Calcula tus horas de trabajo semanales descontando descansos. Admite jornada partida y turnos nocturnos, estima el salario bruto y descarga tus registros en CSV.
